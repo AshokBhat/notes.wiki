@@ -18,7 +18,7 @@ The bits are laid out as follows:
 
 Contrast to an [[Single-precision floating-point format|IEEE 754 single-precision]] 32-bit float:
 
-[[Image:Float example.svg]]
+[[https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Float_example.svg/1180px-Float_example.svg.png]]
 
 ===References===
 <references/>
