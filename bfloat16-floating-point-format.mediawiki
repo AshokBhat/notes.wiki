@@ -4,5 +4,21 @@ It preserves the approximate dynamic range of 32-bit floating-point numbers by r
 
 The bfloat16 format is utilized in upcoming Intel AI processors, such as [[Nervana Systems|Nervana]] NNP-L1000, Xeon processors, and Intel FPGAs, Google Cloud [[Tensor processing unit|TPU]]s, and [[TensorFlow]].
 
+== bfloat16 floating-point format ==
+'''bfloat16''' has the following format:
+* [[Sign bit]]: 1 bit
+* [[Exponent]] width: 8 bits
+* [[Significand]] [[precision (arithmetic)|precision]]: 8 bits (7 explicitly stored), as opposed to 24 bits in a classical single-precision floating-point format
+
+The bfloat16 format, being a truncated [[Single-precision floating-point format|IEEE 754 single-precision]] 32-bit float, allows for fast [[Type conversion|conversion]] to and from an IEEE 754 single-precision 32-bit float; in conversion to the bfloat16 format, the exponent bits are preserved while the significand field can be reduced by truncation (thus corresponding to [[IEEE 754#Rounding rules|round toward 0]]), ignoring the [[NaN]] special case. Preserving the exponent bits maintains the 32-bit float's range of ≈ 10<sup>−38</sup> to ≈ 3 × 10<sup>38</sup>.<ref name="googleio18-day1-time2575">{{Cite web | title = Livestream Day 1: Stage 8 (Google I/O '18) - YouTube | author =  | work = Google | date = 2018-05-08 | accessdate = 2018-05-23 | url = https://www.youtube.com/watch?v=vm67WcLzfvc&t=2555 | language =   | quote = In many models this is a drop-in replacement for float-32 }}</ref>
+
+The bits are laid out as follows:
+
+[[https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Bfloat16_format.svg/520px-Bfloat16_format.svg.png|Structure of the bfloat16 floating-point format|upright=1.2|frameless]]
+
+Contrast to an [[Single-precision floating-point format|IEEE 754 single-precision]] 32-bit float:
+
+[[Image:Float example.svg]]
+
 ===References===
 <references/>
