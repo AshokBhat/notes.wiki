@@ -1,0 +1,8 @@
+Intel MKL-DNN is a library of DNN performance primitives optimized for Intel architectures. This is a set of highly optimized building blocks intended to accelerate compute-intensive parts of deep learning applications, particularly DNN frameworks such as Caffe, Tensorflow, Theano and Torch. 
+
+The library is distributed as source code via a GitHub repository and is licensed under the Apache 2.0 license. 
+
+The library is implemented in C++ and provides both C++ and C APIs,  which allow the functionality to be used from a wide range of high-level languages, such as Python or Java.
+
+===Why open source?===
+From Intel Website "As we introduced DNN extensions to Intel MKL 2017, we realized that the area was changing very rapidly. Now we would like to bring the collaboration to the new level with launch of Intel MKL-DNN, an open source performance library for deep learning. We invite researchers, framework developers and production software developers to work together on accelerating deep learning workloads on Intel® architectures."
