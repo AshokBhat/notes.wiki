@@ -8,5 +8,5 @@ It originated as a Fortran library in 1979 and its interface was standardized by
 
 Most libraries that offer linear algebra routines conform to the BLAS interface, allowing library users to develop programs that are agnostic of the BLAS library being used. Examples of BLAS libraries include: [[AMD Core Math Library]] (ACML), [[Automatically Tuned Linear Algebra Software|ATLAS]], [[Intel Math Kernel Library]] (MKL), and [[OpenBLAS]]. ACML is no longer supported by its producer. ATLAS is a portable library that automatically optimizes itself for an arbitrary architecture. MKL is a freeware and proprietary vendor library optimized for x86 and x86-64 with a performance emphasis on [[Intel]] processors. OpenBLAS is an open-source library that is hand-optimized for many of the popular architectures. The [[LINPACK benchmarks]] rely heavily on the BLAS routine <code>[[General Matrix Multiply|gemm]]</code> for its performance measurements.
 
-===References==
+===References===
 <references/>
