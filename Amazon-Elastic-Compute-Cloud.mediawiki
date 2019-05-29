@@ -1,17 +1,10 @@
-'''Amazon Elastic Compute Cloud''' ('''EC2''') forms a central part of [[Amazon.com]]'s [[cloud-computing]] platform, [[Amazon Web Services]] (AWS), by allowing users to rent [[virtual computer]]s on which to run their own computer applications. EC2 encourages scalable deployment of applications by providing a [[web service]] through which a user can boot an [[Amazon Machine Image]] (AMI) to configure a [[Virtual Machine|virtual machine]], which Amazon calls an "instance", containing any software desired. A user can create, launch, and terminate [[Server (computing)|server]]-instances as needed, paying by the second for active servers{{snd}}hence the term "elastic". EC2 provides users with control over the geographical location of instances that allows for [[latency (disambiguation)|latency]] optimization and high levels of [[Redundancy (engineering)|redundancy]].<ref>{{cite web
- |url=http://www.news.com/8301-10784_3-9904091-7.html
- |title=Amazon Web Services adds 'resiliency' to EC2 compute service
- |first=Martin
- |last=LaMonica
- |work=[[CNET]]
- |date=March 27, 2008
- |accessdate=August 1, 2009
-}}
-</ref>
+'''Amazon Elastic Compute Cloud''' ('''EC2''') forms a central part of Amazon's cloud-computing platform, [[Amazon Web Services]] (AWS), by allowing users to rent virtual computers on which to run their own computer applications. 
 
-In November 2010, Amazon switched its own retail website to use EC2 and AWS.<ref>
-{{Cite AV media|title=AWS Cloud Tour 2011 {{!}} Australia: Event Highlights|URL=https://www.youtube.com/watch?v=uf07L1RUOW4|medium=video}}
-</ref>
+EC2 encourages scalable deployment of applications by providing a [[web service]] through which a user can boot an [[Amazon Machine Image]] (AMI) to configure a [[Virtual Machine|virtual machine]], which Amazon calls an "instance", containing any software desired. A user can create, launch, and terminate [[Server (computing)|server]]-instances as needed, paying by the second for active servers, hence the term "elastic". 
+
+EC2 provides users with control over the geographical location of instances that allows for latency optimization and high levels of redundancy.
+
+In November 2010, Amazon switched its own retail website to use EC2 and AWS.
 
 ==History==
 {{see also|Timeline of Amazon Web Services}}
