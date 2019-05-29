@@ -1,0 +1,13 @@
+The Arm Compute Library contains a comprehensive collection of software functions implemented for the Arm Cortex-A family of CPU processors and the Arm Mali family of GPUs. It is a convenient repository of low-level optimized functions that developers can source individually or use as part of complex pipelines in order to accelerate their algorithms and applications.
+
+The library’s collection of functions includes:
+
+* Basic arithmetic, mathematical, and binary operator functions
+* Color manipulation (conversion, channel extraction, and more)
+* Convolution filters (Sobel, Gaussian, and more)
+* Canny Edge, Harris corners, optical flow, and more
+* Pyramids (such as Laplacians)
+* HOG (Histogram of Oriented Gradients)
+* SVM (Support Vector Machines)
+* H/SGEMM (Half and Single precision General Matrix Multiply)
+* Convolutional Neural Networks building blocks (Activation, Convolution, Fully connected, Locally connected, Normalization, Pooling, Soft-max)
