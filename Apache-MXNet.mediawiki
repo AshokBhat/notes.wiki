@@ -1,4 +1,4 @@
-'''Apache MXNet''' is an open source [[deep learning]] software framework, used to train, and deploy [[deep neural network]]s. It is scalable, allowing for fast [[Training, test, and validation sets|model training]], and supports a flexible programming model and multiple programming languages (including C++, Python Python, Julia, Matlab, JavaScript, Go, R, Scala, Perl, and Wolfram Language.)
+'''Apache MXNet''' is an open source deep learning software framework, used to train, and deploy deep neural networks. It is scalable, allowing for fast model training, and supports a flexible programming model and multiple programming languages (including C++, Python Python, Julia, Matlab, JavaScript, Go, R, Scala, Perl, and Wolfram Language.)
 
 The MXNet [[Library (computing)|library]] is [[Software portability|portable]] and can [[scalability|scale]] to multiple [[graphics processing unit|GPUs]] and multiple machines. MXNet is supported by [[public cloud]] providers including [[Amazon Web Services]] (AWS) and [[Microsoft Azure]]. Amazon has chosen MXNet as its deep learning framework of choice at AWS. Currently, MXNet is supported by [[Intel]], Dato, [[Baidu]], [[Microsoft]], [[Wolfram Research]], and research institutions such as [[Carnegie Mellon University|Carnegie Mellon]], [[Massachusetts Institute of Technology|MIT]], the [[University of Washington]], and the [[Hong Kong University of Science and Technology]].
 
@@ -6,7 +6,7 @@ The MXNet [[Library (computing)|library]] is [[Software portability|portable]] a
 Apache MXNet is a lean, flexible, and ultra-scalable deep learning framework that supports state of the art in deep learning models, including [[Convolutional neural network|convolutional neural networks]] (CNNs) and [[long short-term memory]] networks (LSTMs).
 
 ===Scalable===
-MXNet is designed to be distributed on dynamic [[cloud infrastructure]], using a [[Distributed computing|distributed]] parameter server (based on research at [[Carnegie Mellon University]], [[Baidu]], and [[Google], and can achieve almost linear scale with multiple GPUs or [[CPU]]s.
+MXNet is designed to be distributed on dynamic cloud infrastructure, using a [[Distributed computing|distributed]] parameter server (based on research at Carnegie Mellon University, Baidu, and Google, and can achieve almost linear scale with multiple GPUs or CPUs.
 
 ===Flexible===
 MXNet supports both imperative and symbolic programming, which makes it easier for developers that are used to imperative programming to get started with deep learning. It also makes it easier to track, debug, save checkpoints, modify [[Hyperparameter (machine learning)|hyperparameters]], such as [[learning rate]] or perform [[early stopping]].
