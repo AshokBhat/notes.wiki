@@ -1,0 +1,16 @@
+MLPerf is a broad ML benchmark suite for measuring the performance of ML software frameworks, ML hardware accelerators, and ML cloud platforms.
+
+The MLPerf effort aims to build a common set of benchmarks that enables the [[machine learning]] (ML) field to measure system performance for both training and inference from mobile devices to cloud services. We believe that a widely accepted benchmark suite will benefit the entire community, including researchers, developers, builders of machine learning frameworks, cloud service providers, hardware manufacturers, application providers, and end users.
+
+==Supporting companies==
+Alibaba, AMD, Arm, Baidu, Cadence, Cerebras, Cisco, Cray, Dividiti, Enflame Tech, Esperanto, Facebook, Google, Groq, Habana, Huawei, Iluvatar, Intel, In-Q-Tel, MediaTek, Mentor Graphics, Microsoft, Myrtle, Mythic, NetApp, NVIDIA, One Convergence, Qualcomm, Rpa2ai, Sambanova, Samsung S.LSI, Sigopt, Synopsys, Tencent, Tensyr, Teradyne, VMware, Wave Computing, WekaIO, Xilinx
+
+==Contributions by researchers==
+* Harvard University
+* Stanford University
+* University of Arkansas, Littlerock
+* University of California, Berkeley
+* University of Illinois, Urbana Champaign
+* University of Minnesota
+* University of Texas, Austin
+* University of Toronto
