@@ -1,4 +1,4 @@
-An '''Amazon Machine Image''' ('''AMI''') is a special type of [[virtual appliance]] that is used to create a [[virtual machine]] within the [[Amazon EC2|Amazon Elastic Compute Cloud ("EC2")]]. It serves as the basic unit of deployment for services delivered using EC2.<ref>{{cite web|url=http://aws.amazon.com/ec2/#functionality|title=Amazon EC2 Functionality|author=Amazon}}</ref>
+An '''Amazon Machine Image''' ('''AMI''') is a special type of [[virtual appliance]] that is used to create a [[virtual machine]] within the [[Amazon Elastic Compute Cloud|Amazon EC2]]. It serves as the basic unit of deployment for services delivered using EC2.<ref>{{cite web|url=http://aws.amazon.com/ec2/#functionality|title=Amazon EC2 Functionality|author=Amazon}}</ref>
 
 == Contents ==
 
