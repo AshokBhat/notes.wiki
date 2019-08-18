@@ -1,8 +1,11 @@
-====ARMv8.1-A====
-In December 2014, ARMv8.1-A,<ref>{{cite web |url=https://community.arm.com/groups/processors/blog/2014/12/02/the-armv8-a-architecture-and-its-ongoing-development |title=The ARMv8-A architecture and its ongoing development |first=David |last=Brash |date=2 December 2014 |accessdate=23 January 2015}}</ref> an update with "incremental benefits over v8.0", was announced. The enhancements fell into two categories: changes to the instruction set, and changes to the exception model and memory translation.
+==Timeline==
+In December 2014, ARMv8.1-A,<ref>{{cite web |url=https://community.arm.com/groups/processors/blog/2014/12/02/the-armv8-a-architecture-and-its-ongoing-development |title=The ARMv8-A architecture and its ongoing development |first=David |last=Brash |date=2 December 2014 |accessdate=23 January 2015}}</ref> an update with "incremental benefits over v8.0", was announced. 
 
+==Changes==
+The enhancements fell into two categories: changes to the instruction set, and changes to the exception model and memory translation.
+
+==Instruction set changes==
 Instruction set enhancements included the following:
-
 * A set of AArch64 atomic read-write instructions.
 * Additions to the Advanced SIMD instruction set for both AArch32 and AArch64 to enable opportunities for some library optimizations:
 ** Signed Saturating Rounding Doubling Multiply Accumulate, Returning High Half.
@@ -11,6 +14,7 @@ Instruction set enhancements included the following:
 * A set of AArch64 load and store instructions that can provide memory access order that is limited to configurable address regions.
 * The optional CRC instructions in v8.0 become a requirement in ARMv8.1.
 
+== Exception model and memory translation system changes ==
 Enhancements for the exception model and memory translation system included the following:
 
 * A new Privileged Access Never (PAN) state bit provides control that prevents privileged access to user data unless explicitly enabled.
