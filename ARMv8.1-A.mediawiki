@@ -6,12 +6,15 @@ The enhancements fell into two categories: changes to the instruction set, and c
 
 ==Instruction set changes==
 Instruction set enhancements included the following:
+* A set of AArch64 load and store instructions that can provide memory access order that is limited to configurable address regions.
+=== LSE instructions ===
 * A set of AArch64 atomic read-write instructions.
+=== Advanced SIMD instructions===
 * Additions to the Advanced SIMD instruction set for both AArch32 and AArch64 to enable opportunities for some library optimizations:
 ** Signed Saturating Rounding Doubling Multiply Accumulate, Returning High Half.
 ** Signed Saturating Rounding Doubling Multiply Subtract, Returning High Half.
 ** The instructions are added in vector and scalar forms.
-* A set of AArch64 load and store instructions that can provide memory access order that is limited to configurable address regions.
+===CRC instruction changes==
 * The optional CRC instructions in v8.0 become a requirement in ARMv8.1.
 
 == Exception model and memory translation system changes ==
