@@ -19,9 +19,10 @@ Instruction set enhancements included the following:
 
 == Exception model and memory translation system changes ==
 Enhancements for the exception model and memory translation system included the following:
-
-* A new Privileged Access Never (PAN) state bit provides control that prevents privileged access to user data unless explicitly enabled.
 * An increased VMID range for virtualization; supports a larger number of virtual machines.
 * Optional support for hardware update of the page table access flag, and the standardization of an optional, hardware updated, dirty bit mechanism.
-* The Virtualization Host Extensions (VHE). These enhancements improve the performance of Type 2 hypervisors by reducing the software overhead associated when transitioning between the Host and Guest operating systems. The extensions allow the Host OS to execute at EL2, as opposed to EL1, without substantial modification.
 * A mechanism to free up some translation table bits for operating system use, where the hardware support is not needed by the OS.
+=== Privileged Access Never (PAN) ===
+* A new Privileged Access Never (PAN) state bit provides control that prevents privileged access to user data unless explicitly enabled.
+===Virtualization Host Extensions (VHE)===
+* The Virtualization Host Extensions (VHE). These enhancements improve the performance of Type 2 hypervisors by reducing the software overhead associated when transitioning between the Host and Guest operating systems. The extensions allow the Host OS to execute at EL2, as opposed to EL1, without substantial modification.
