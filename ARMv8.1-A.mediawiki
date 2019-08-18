@@ -25,4 +25,5 @@ Enhancements for the exception model and memory translation system included the 
 === Privileged Access Never (PAN) ===
 * A new Privileged Access Never (PAN) state bit provides control that prevents privileged access to user data unless explicitly enabled.
 ===Virtualization Host Extensions (VHE)===
-* The Virtualization Host Extensions (VHE). These enhancements improve the performance of Type 2 hypervisors by reducing the software overhead associated when transitioning between the Host and Guest operating systems. The extensions allow the Host OS to execute at EL2, as opposed to EL1, without substantial modification.
+* These enhancements improve the performance of Type 2 hypervisors by reducing the software overhead associated when transitioning between the Host and Guest operating systems. 
+* The extensions allow the Host OS to execute at EL2, as opposed to EL1, without substantial modification.
