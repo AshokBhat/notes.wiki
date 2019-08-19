@@ -12,18 +12,24 @@ ARMv8.1-LSE introduces a set of atomic instructions:
 * Compare and Swap instructions, CAS and CASP.
 * Atomic memory operation instructions, LD&lt;OP> and ST&lt;OP>, where &lt;OP> is one of ADD, CLR, EOR, SET, SMAX, SMIN, UMAX, and UMIN.
 * Swap instruction, SWP.
-These instructions are only added to the A64 instruction set. This feature is mandatory in Armv8.1 implementations.
+
+Only added to the A64 instruction set. 
+Mandatory in Armv8.1 implementations.
+
 === ARMv8.1-RDMA, Armv8.1 Advanced SIMD instructions ===
 ARMv8.1-RDMA introduces Rounding Double Multiply Add/Subtract Advanced SIMD instructions.
+
 A64 instruction set additions
 * SQRDMLAH (by element)
 * SQRDMLAH (vector)
 * SQRDMLSH (by element)
 * SQRDMLSH (vector)
+
 T32 and A32 instruction set additions
 * VQRDMLAH
 * VQRDMLSH
-This feature is mandatory in Armv8.1 implementations.
+
+Mandatory in Armv8.1 implementations.
 
 ===CRC instruction changes===
 * The optional CRC instructions in v8.0 become a requirement in ARMv8.1.
