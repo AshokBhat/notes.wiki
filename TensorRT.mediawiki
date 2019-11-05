@@ -1,4 +1,3 @@
-Accelerating Inference In TF-TRT User Guide
 ==About TensorRT==
 TensorRT is a high-performance neural network inference optimizer and runtime engine for production deployment.
 
