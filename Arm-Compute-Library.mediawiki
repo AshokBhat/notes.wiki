@@ -4,7 +4,7 @@
 
 ==Contents==
 The library’s collection of functions includes:
-
+=== Generic functions===
 * Basic arithmetic, mathematical, and binary operator functions
 * Color manipulation (conversion, channel extraction, and more)
 * Convolution filters (Sobel, Gaussian, and more)
@@ -12,5 +12,7 @@ The library’s collection of functions includes:
 * Pyramids (such as Laplacians)
 * HOG (Histogram of Oriented Gradients)
 * SVM (Support Vector Machines)
+
+=== ML related functions ===
 * H/SGEMM (Half and Single precision General Matrix Multiply)
 * Convolutional Neural Networks building blocks (Activation, Convolution, Fully connected, Locally connected, Normalization, Pooling, Soft-max)
