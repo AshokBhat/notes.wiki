@@ -15,4 +15,11 @@ The library’s collection of functions includes:
 
 === ML related functions ===
 * H/SGEMM (Half and Single precision General Matrix Multiply)
-* Convolutional Neural Networks building blocks (Activation, Convolution, Fully connected, Locally connected, Normalization, Pooling, Soft-max)
+* Convolutional Neural Networks building blocks 
+** Activation
+** Convolution
+** Fully connected
+** Locally connected
+** Normalization
+** Pooling
+** Soft-max
