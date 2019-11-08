@@ -8,7 +8,7 @@ CAFFE (Convolutional Architecture for Fast Feature Embedding) is a deep learning
 == Features == 
 * Supports many different types of deep learning architectures geared towards image classification and image segmentation.
 * Supports CNN, RCNN, LSTM and fully connected neural network designs.
-* Supports GPU- and CPU-based acceleration computational kernel libraries such as NVIDIA cuDNN and Intel MKL
+* Supports GPU- and CPU-based acceleration computational kernel libraries such as NVIDIA [[cuDNN]] and Intel MKL
 
 == Applications == 
 * Being used in academic research projects, startup prototypes, and even large-scale industrial applications in vision, speech, and multimedia. 
