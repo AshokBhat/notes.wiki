@@ -16,4 +16,4 @@ CAFFE (Convolutional Architecture for Fast Feature Embedding) is a deep learning
 
 == Caffe2 == 
 * In April 2017, Facebook announced Caffe2, which includes new features such as Recurrent Neural Networks. 
-* At the end of March 2018, Caffe2 was merged into PyTorch.
+* At the end of March 2018, Caffe2 was merged into [[PyTorch]].
