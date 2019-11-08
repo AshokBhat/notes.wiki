@@ -7,7 +7,7 @@
 ==Contents of 1.0==
 
 * Deep Convolution Solvers  optimized for both forward and backward propagation
-* Optimized Convolutions including Winograd and FFT transformations
+* Optimized Convolutions including [[Winograd]] and FFT transformations
 * Optimized GEMM’s for Deep Learning
 * Pooling, Softmax, Activations, Gradient Algorithms Batch Normalization, and LR Normalization
 * MIOpen describes data as 4-D tensors ‒ Tensors 4D NCHW format
