@@ -1,4 +1,6 @@
-MLPerf is a broad ML benchmark suite for measuring the performance of ML software frameworks, ML hardware accelerators, and ML cloud platforms.
+==About==
+* A broad ML benchmark suite
+* for measuring the performance of ML software frameworks, ML hardware accelerators, and ML cloud platforms.
 
 The MLPerf effort aims to build a common set of benchmarks that enables the [[machine learning]] (ML) field to measure system performance for both training and inference from mobile devices to cloud services. We believe that a widely accepted benchmark suite will benefit the entire community, including researchers, developers, builders of machine learning frameworks, cloud service providers, hardware manufacturers, application providers, and end users.
 == Goals ==
