@@ -1,6 +1,7 @@
 ==About==
 * By AMD
 * Collection of software - Drivers, Runtimes, Libraries, Developer tools
+* Open Source, Available on GitHub
 
 == Components == 
 * ROCm Core Components - ROCk Kernel Driver, ROCr Runtime, ROCt Thunk Interface
