@@ -11,7 +11,7 @@ For optimization, linear algebra, integration, interpolation, special functions,
 * Builds on the NumPy array object
 * Part of the NumPy stack 
 ** Stack includes tools like Matplotlib, pandas and SymPy, and more
-** Has similar users to other applications such as MATLAB, GNU Octave, and Scilab. 
+** Alternative to MATLAB, GNU Octave, and Scilab. 
 
 == Community ==
 * Open community of developers
