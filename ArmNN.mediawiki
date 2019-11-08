@@ -4,3 +4,5 @@
 * Efficient translation of existing neural network frameworks, such as TensorFlow and Caffe, allowing them to run efficiently, without modification, across Arm Cortex-A CPUs, Arm Mali GPUs and Arm Ethos NPUs.
 * Free of charge.
 
+== Architecture==
+* Runs on top of [[Arm Compute Library]]
