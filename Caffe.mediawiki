@@ -15,4 +15,5 @@ CAFFE (Convolutional Architecture for Fast Feature Embedding) is a deep learning
 * Yahoo! has also integrated Caffe with Apache Spark to create CaffeOnSpark, a distributed deep learning framework
 
 == Caffe2 == 
-In April 2017, Facebook announced Caffe2, which includes new features such as Recurrent Neural Networks. At the end of March 2018, Caffe2 was merged into PyTorch.
+* In April 2017, Facebook announced Caffe2, which includes new features such as Recurrent Neural Networks. 
+* At the end of March 2018, Caffe2 was merged into PyTorch.
