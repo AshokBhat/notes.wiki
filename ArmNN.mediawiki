@@ -1,0 +1,6 @@
+==About==
+* An inference engine for Arm's CPUs, GPUs and NPUs
+* Bridges the gap between existing NN frameworks and the underlying IP. 
+* Efficient translation of existing neural network frameworks, such as TensorFlow and Caffe, allowing them to run efficiently, without modification, across Arm Cortex-A CPUs, Arm Mali GPUs and Arm Ethos NPUs.
+* Free of charge.
+
