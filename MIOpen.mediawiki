@@ -2,7 +2,7 @@
 * From AMD
 * Foundation for Deep Learning acceleration
 * Support for Convolution Neural Network acceleration
-* Built to run on top of the ROCm software stack!
+* Built to run on top of the [[ROCm]] software stack!
 
 ==Contents of 1.0==
 
@@ -13,5 +13,7 @@
 * MIOpen describes data as 4-D tensors ‒ Tensors 4D NCHW format
 * Support for OpenCL and HIP enabled frameworks
 * MIOpen Driver enables to testing forward/backward network of any particular layer in MIOpen.
+
+== Availablity==
 * Binary Package support for Ubuntu  16.04 and Fedora 24
 * Source code at ROCm Software Platform Github site
