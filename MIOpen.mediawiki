@@ -19,4 +19,5 @@
 * Source code at ROCm Software Platform Github site
 
 == Further information == 
-* Paper https://arxiv.org/pdf/1910.00078.pdf 
+* Paper [[MIOpen: An Open Source Library For
+Deep Learning Primitives | https://arxiv.org/pdf/1910.00078.pdf ]]
