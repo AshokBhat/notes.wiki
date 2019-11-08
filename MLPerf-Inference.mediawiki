@@ -15,7 +15,7 @@
 * Metric: Maximum number of inferences per query supported
 === Server===
 * For servers where requests come in with bursts and lulls
-* How : New queries according to a Poisson distribution
+* How: New queries according to a Poisson distribution
 * Metric: How much throughput is achieved at what latency thresholds
 * Example: Users searching the internet or getting recommendations with these bursts of activity
 === Offline ===
@@ -28,7 +28,7 @@
 ** Same models, data sets, and quality targets to ensure comparability across wildly different architectures. 
 * Open division - For fostering innovation
 ** Innovation in ML systems, algorithms, optimization, and hardware/software co-design. 
-** Same ML task but can may change the model architecture and the quality targets
+** Same ML task but can change the model architecture and the quality targets
 
 == Further information == 
 * [[ MLPerf Inference Benchmark Paper | https://edge.seas.harvard.edu/files/edge/files/mlperf_inference.pdf]]
