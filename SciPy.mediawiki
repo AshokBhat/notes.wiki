@@ -6,7 +6,7 @@
 
 == Modules ==
 * Optimization
-* Linear algebra
+* [[Linear algebra]]
 * Integration, interpolation, special functions
 * FFT, signal and image processing
 * ODE solvers 
