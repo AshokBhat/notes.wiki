@@ -2,7 +2,13 @@
 * A broad ML benchmark suite
 * for measuring the performance of ML software frameworks, ML hardware accelerators, and ML cloud platforms.
 
-== Goals ==
+== MLPerf Inference ==
+* Results published in Nov 2019. 
+
+== MLPerf Training ==
+* Results published in early 2019.
+
+== Overall Goals ==
 Learning from the 40-year history of benchmarks, MLPerf has these primary goals:
 
 * Accelerate progress in ML via fair and useful measurement
