@@ -17,3 +17,6 @@
 == Availablity==
 * Binary Package support for Ubuntu  16.04 and Fedora 24
 * Source code at ROCm Software Platform Github site
+
+== Further information == 
+* Paper https://arxiv.org/pdf/1910.00078.pdf 
