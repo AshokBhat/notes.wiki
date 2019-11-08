@@ -5,7 +5,12 @@
 * BSD license
 
 == Modules ==
-For optimization, linear algebra, integration, interpolation, special functions, FFT, signal and image processing, ODE solvers and other tasks common in science and engineering.
+* Optimization
+* Linear algebra
+* Integration, interpolation, special functions
+* FFT, signal and image processing
+* ODE solvers 
+* and other tasks common in science and engineering.
 
 == Relation to [[NumPy]] == 
 * Builds on the NumPy array object
