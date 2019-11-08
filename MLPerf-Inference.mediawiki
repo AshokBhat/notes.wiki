@@ -1,0 +1,14 @@
+== About == 
+* Inference Benchmark
+
+== Components == 
+* Vision: Image Classification
+** Heavy: RESNET-50 V1.5
+** Light: MOBILENET-V1
+* Vision: Object detection
+** Heavy: SSD-RESNET34
+** Light: SSD-MOBILENET-V1
+* Language: Machine Translation - GNMT
+
+== Further information == 
+* [[ MLPerf Inference Benchmark Paper | https://edge.seas.harvard.edu/files/edge/files/mlperf_inference.pdf]]
