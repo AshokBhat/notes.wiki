@@ -16,3 +16,9 @@ In the above-mentioned probabilities:
 * Using top-1 accuracy, you will count this output as wrong, because it predicted a tiger.
 * Using top-5 accuracy, you count this output as correct, because the cat is among the top-5 guesses.
 
+== Image classification == 
+* [[AlexNet]]: Top-5 Accuracy: 80.3%
+* [[VG]]16: Top-5 Accuracy: 90.0%
+* [[ResNet-50]]: Top-5 Accuracy: 92.9%
+
+
