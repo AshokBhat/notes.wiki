@@ -1,6 +1,8 @@
 == About ==
 * Deep convolutional network for object recognition 
 * Trained by Oxford's renowned Visual Geometry Group (VGG)
+
+== VGG16 Accuracy==
 * Top-1 Accuracy: 70.5%
 * Top-5 Accuracy: 90.0%
 
