@@ -12,14 +12,17 @@
 * Metric: 90th-percentile latency
 * Examples: Typing Autocomplete, Real-Time AR
 === Multiple stream ===
+* Applications with a stream of queries, but each query comprises multiple inferences, reflecting a variety of industrial-automation and remote-sensing applications. For example, many autonomous vehicles analyze frames from six to eight cameras
+that stream simultaneously.
 * Query generation: Arrival Interval With Dropping
 * Metric: Number of streams subject to latency bound
 * Examples: Multicamera Driver Assistance, Large-Scale Automation
 === Server===
-* For servers where requests come in with bursts and lulls
+* For online server applications where query arrival is random and latency is important
 * Query generation: Poisson distribution
-* Metric: Queries per second subject to latency bound
-* Example: Translation Website
+* Metric: Queries per second achievable while meeting the QoS requirement
+* Example: Almost every consumer-facing website
+
 === Offline ===
 * How: All queries at the start (BATCH)
 * Metric: Throughput
