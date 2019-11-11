@@ -3,4 +3,7 @@
 * Used in almost all the [[convolutional neural network]]s or [[deep learning]]
 * Stands for Rectified Linear Unit 
 * Piecewise linear function 
-* Output: input if is positive, zero otherwise
+
+== Function==
+* f(z) = 0, if z < 0 
+* f(z) = z, if z >=0 
