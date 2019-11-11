@@ -1,0 +1,2 @@
+* How many times the correct label is within the top 5 classes predicted by the network.
+* Percentage of the time that the classifier did not include the correct class among its top 5 guesses
