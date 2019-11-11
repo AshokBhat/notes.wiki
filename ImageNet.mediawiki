@@ -9,7 +9,7 @@ More than 14 million images have been hand-annotated by the project to indicate 
 The database of annotations of third-party image URLs is freely available directly from ImageNet, though the actual images are not owned by ImageNet.
 
 == ImageNet Large Scale Visual Recognition Challenge ==
-Since 2010, the ImageNet project runs an annual software contest, the ImageNet Large Scale Visual Recognition Challenge (ILSVRC), where software programs compete to correctly classify and detect objects and scenes. The challenge uses a "trimmed" list of one thousand non-overlapping classes.
+Since 2010, the ImageNet project runs an annual software contest, the ImageNet Large Scale Visual Recognition Challenge ([[ILSVRC]]), where software programs compete to correctly classify and detect objects and scenes. The challenge uses a "trimmed" list of one thousand non-overlapping classes.
 
 
 ===References===
