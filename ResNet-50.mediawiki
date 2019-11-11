@@ -1,6 +1,12 @@
-Benchmark
+== About==
+* A convolutional neural network
+* Trained on more than a million images from the ImageNet database
+* 50 layers deep
+* Can classify images into 1000 object categories, such as a keyboard, mouse, pencil, and many animals
+* Image input size of 224-by-224.
 
-===Originated from the paper "Deep Residual Learning for Image Recognition"===
+=== More Information == 
+* Originated from the paper "Deep Residual Learning for Image Recognition"
 
 Link to the paper - https://arxiv.org/abs/1512.03385
 
