@@ -1,7 +1,10 @@
 == About == 
 * A convolutional neural network
-* Competed in the [[ILSVRC]] on September 30, 2012
-** A top-5 error of 15.3%, more than 10.8 percentage points lower than that of the runner up
+* Winner in the [[ILSVRC]] on September 30, 2012
+
+== Accuracy == 
+* Top-1 Accuracy: 57.0%
+* Top-5 Accuracy: 80.3%
 
 == Significance==
 Showed that
