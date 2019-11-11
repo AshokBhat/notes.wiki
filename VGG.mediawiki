@@ -3,8 +3,8 @@
 * Trained by Oxford's renowned Visual Geometry Group (VGG)
 
 == VGG16 Accuracy==
-* Top-1 Accuracy: 70.5%
-* Top-5 Accuracy: 90.0%
+* [[Top-1 Accuracy]]: 70.5%
+* [[Top-5 Accuracy]]: 90.0%
 
 == Application ==
 * Given image, find object name in the image. 
