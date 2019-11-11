@@ -12,7 +12,7 @@
 * Metric: 90th-percentile latency
 * Examples: Typing Autocomplete, Real-Time AR
 === Multiple stream ===
-* Query generation: A new query every latency constraint
+* Query generation: Arrival Interval With Dropping
 * Metric: Number of streams subject to latency bound
 * Examples: Multicamera Driver Assistance, Large-Scale Automation
 === Server===
