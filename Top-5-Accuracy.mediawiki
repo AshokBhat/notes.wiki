@@ -18,7 +18,7 @@ In the above-mentioned probabilities:
 
 == Image classification == 
 * [[AlexNet]]: Top-5 Accuracy: 80.3%
-* [[VG]]16: Top-5 Accuracy: 90.0%
+* [[VGG]]16: Top-5 Accuracy: 90.0%
 * [[ResNet-50]]: Top-5 Accuracy: 92.9%
 
 
