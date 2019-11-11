@@ -2,27 +2,28 @@
 * Inference Benchmark
 
 == Components == 
-* Vision: Image Classification : ResNet-50 v1.5, MobileNets
+* Vision: Image Classification : [[ResNet-50]] v1.5, [[MobileNets]]
 * Vision: Object detection: SSD-RESNET34, SSD-MOBILENET-V1
 * Language: Machine Translation - GNMT
 
 == Scenarios and Metrics==
 === Single stream===
-* How: Next query as soon as the previous query	is completed
-* Metric: 90 Percentile measured latency
+* Query generation: Sequential
+* Metric: 90th-percentile latency
+* Examples: Typing Autocomplete, Real-Time AR
 === Multiple stream ===
-* How: A new query every latency constraint - Sent if prior query completed, otherwise dropped and counted as one overtime query
-* Metric: Maximum number of inferences per query supported
+* Query generation: A new query every latency constraint
+* Metric: Number of streams subject to latency bound
+* Examples: Multicamera Driver Assistance, Large-Scale Automation
 === Server===
 * For servers where requests come in with bursts and lulls
-* How: New queries according to a Poisson distribution
-* Metric: How much throughput is achieved at what latency thresholds
-* Example: Users searching the internet or getting recommendations with these bursts of activity
+* Query generation: Poisson distribution
+* Metric: Queries per second subject to latency bound
+* Example: Translation Website
 === Offline ===
-* How: All queries at the start
-* Metric: Measured throughput
-* Example: How fast can you run inference during photo tagging
-
+* How: All queries at the start (BATCH)
+* Metric: Throughput
+* Example: Photo Categorization
 == Closed vs Open systems ==
 * Closed division - For comparison of different systems
 ** Same models, data sets, and quality targets to ensure comparability across wildly different architectures. 
