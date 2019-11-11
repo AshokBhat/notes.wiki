@@ -1,4 +1,4 @@
-In the case of top-5 accuracy, you check if the target label is one of your top 5 predictions (the 5 ones with the highest probabilities).
+* If the target label is one of your top 5 predictions (the 5 ones with the highest probabilities).
 
 == Example == 
 Let's say you're applying a machine learning algorithm for object recognition using a neural network. 
