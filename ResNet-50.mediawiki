@@ -5,6 +5,10 @@
 * Can classify images into 1000 object categories, such as a keyboard, mouse, pencil, and many animals
 * Image input size of 224-by-224.
 
+== Accuracy==
+* [[Top-1 Accuracy]]: 75.8%
+* [[Top-5 Accuracy]]: 92.9%
+
 == More Information == 
 * Originated from the paper "Deep Residual Learning for Image Recognition"
 
