@@ -1,6 +1,6 @@
 == About == 
 * A convolutional neural network
-* Competed in the ImageNet Large Scale Visual Recognition Challenge on September 30, 2012
+* Competed in the [[ILSVRC]] on September 30, 2012
 ** A top-5 error of 15.3%, more than 10.8 percentage points lower than that of the runner up
 
 == Significance==
