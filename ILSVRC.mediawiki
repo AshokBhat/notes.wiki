@@ -5,6 +5,6 @@
 
 == History == 
 * 2012 Winner: [[AlexNet]]
-* 2013 Winner: 
-* 2014 Winner: 
+* 2013 Winner: ZFNet
+* 2014 Winner: [[Inception v1]]
 * 2015 Winner: [[ResNet-50]]
