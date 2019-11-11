@@ -1,6 +1,6 @@
 == About== 
 * NCHW is the optimal format to use for NVIDIA cuDNN
-* MKL-DNN does support some optimzed operations with NCHW format. 
+* MKL-DNN does support some optimzed operations with NCHW format, but not all.
 * On GPU, NCHW is faster. But on CPU, NHWC is sometimes faster.
 
 == See Also == 
