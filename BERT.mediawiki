@@ -1,0 +1,5 @@
+== About==
+* Stands for Bidirectional Encoder Representations from Transformers
+* A new method of pre-training language representations
+* Obtains state-of-the-art results on a wide array of Natural Language Processing (NLP) tasks
+
