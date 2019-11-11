@@ -12,3 +12,4 @@ Showed that
 == See Also ==
 * [[ResNet-50]]
 * [[Inception v3]]
+* [[VGG]]
