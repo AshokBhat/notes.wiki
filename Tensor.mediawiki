@@ -1,0 +1,8 @@
+==About==
+* A container that can house data in N dimensions
+* Generalizations of matrices to N-dimensional space
+
+== Variants == 
+* [[Scalar]] : 0-dimensional tensor, Rank of 0
+* [[Vector]] : 1D tensor (aka array), Rank of 1
+* [[Matrix]] : 2D tensor, Rank of 2
