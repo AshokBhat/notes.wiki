@@ -1,5 +1,5 @@
 == About==
-* A convolutional neural network
+* A [[convolutional neural network]]
 * Trained on more than a million images from the ImageNet database
 * 50 layers deep
 * Can classify images into 1000 object categories, such as a keyboard, mouse, pencil, and many animals
