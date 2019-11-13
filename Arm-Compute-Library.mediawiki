@@ -22,4 +22,4 @@ The library’s collection of functions includes:
 ** Locally connected
 ** Normalization
 ** Pooling
-** Soft-max
+** [[Softmax]]
