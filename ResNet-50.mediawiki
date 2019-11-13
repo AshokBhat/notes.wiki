@@ -8,6 +8,9 @@
 == Accuracy==
 * [[Top-1 Accuracy]]: 75.8%
 * [[Top-5 Accuracy]]: 92.9%
+== See Also ==
+* [[AlexNet]]
+* [[VGG]]16
 
 == More Information == 
 * Originated from the paper "Deep Residual Learning for Image Recognition"
