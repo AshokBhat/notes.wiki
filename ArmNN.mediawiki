@@ -1,5 +1,5 @@
 ==About==
-* An inference engine for Arm's CPUs, GPUs and NPUs
+* An [[inference engine]] for Arm's CPUs, GPUs and NPUs
 * Bridges the gap between existing NN frameworks and the underlying IP. 
 * Free of charge.
 
