@@ -8,3 +8,6 @@
 == Key terms == 
 * Derivative or Differential: Change in y-axis w.r.t. change in x-axis.It is also known as slope.
 * Monotonic function: A function that is either entirely non-increasing or non-decreasing.
+
+== See Also ==
+* [[Softmax]]
