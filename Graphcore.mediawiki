@@ -1,6 +1,7 @@
 == About ==
 * A semiconductor company 
 * Accelerators for AI and machine learning
+* Deployed by Microsort [[Azure]]
 
 == Funding ==
 * Founded in 2016, by Simon Knowles and Nigel Toon.
@@ -13,3 +14,7 @@ GC2
 * Massively parallel
 * Mixed-precision floating-point processor
 * Available in 2018
+
+== See Also ==
+* [[Groq]]
+* [[Habana]]
