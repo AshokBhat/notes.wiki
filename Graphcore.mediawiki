@@ -16,4 +16,4 @@ GC2
 
 == See Also ==
 * [[Groq]]
-* [[Habana]]
+* [[Habana Labs]]
