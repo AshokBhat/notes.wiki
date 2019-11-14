@@ -1,0 +1,8 @@
+== About ==
+* AI Processor company founded in 2016
+== Products ==
+* Training - 
+* Inference - 
+== See also == 
+* [[Groq]]
+* [[Graphcore]]
