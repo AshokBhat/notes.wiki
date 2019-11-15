@@ -1,0 +1,9 @@
+== About ==
+* Multi-Level Intermediate Representation for Compiler Infrastructure
+* Part of [[LLVM]] family of projects
+* Designed to be used by any machine learning framework including [[TensorFlow]]
+* Originated by [[Chris Lattner]] at [[Google]] 
+
+
+== See Also ==
+* [[LLVM]]
