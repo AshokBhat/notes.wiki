@@ -6,11 +6,12 @@
 
 == TensorFlow 1.x version ==
 * Last major version - 1.15
-* Deprecated in favor of 2.x version in 2019.
+* Security patches till late 2020.
+* No features to be backported to 1.x branch
 
 == TensorFlow 2.x version ==
-* First launched in 2019
-* Based on [[Keras]] API
+* Cleaned up interface, based on [[Keras]] API
+* First version 2.0 released in 27 Sep 2019
 
 == TensorFlow Lite ==
 * See [[TensorFlow Lite]]
