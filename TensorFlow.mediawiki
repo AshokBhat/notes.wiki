@@ -22,6 +22,8 @@
 * [[Eigen]] based
 * [[TensorRT]] based
 
+== Projects == 
+* [https://github.com/tensorflow/tensorflow | TensorFlow on GitHub]
 == See Also ==
 * [[PyTorch]]
 * [[MXNet]]
