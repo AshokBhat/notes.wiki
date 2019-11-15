@@ -1,5 +1,5 @@
 == About ==
 * Originator of [[LLVM]] and [[MLIR]] projects
-* In [[Google]]
+* Works at [[Google]]
 == See Also == 
 * [[MLIR]
