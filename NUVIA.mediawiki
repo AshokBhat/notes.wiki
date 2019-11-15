@@ -1,6 +1,7 @@
 == About ==
 * Founded in 2019 by former [[Apple]] & [[Google]] chip architects
-* $53M Series A
+* $53M Series A funding
+* Processors for Data centers
 
 == Founders==
 * John Bruno, Manu Gulati and Gerard Williams III 
