@@ -3,5 +3,5 @@
 * Typically contains pre-trained models and related resources
 
 == See Also == 
-* [ONNX Model Zoo](https://github.com/onnx/models)
-* [Model Zoo for Intel Architecture](https://github.com/IntelAI/models)
+* [https://github.com/onnx/models ONNX Model Zoo]
+* [https://github.com/IntelAI/models Model Zoo for Intel Architecture]
