@@ -1,4 +1,4 @@
-== About ==
+== Project Jupyter ==
 * Supports execution environments in several dozen languages
 * Name refers to '''Ju'''lia, '''Pyt'''hon and '''R''
 * Open source
