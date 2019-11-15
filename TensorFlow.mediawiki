@@ -1,4 +1,28 @@
-'''TensorFlow''' is a [[Free software|free]] and [[open-source software|open-source]] [[Library (computing)|software library]] for [[dataflow programming|dataflow]] and [[differentiable programming|differentiable]] programming across a range of tasks. It is a symbolic math library, and is also used for [[machine learning]] applications such as [[neural networks]].<ref name=YoutubeClip>[https://www.youtube.com/watch?v=oZikw5k_2FM "TensorFlow: Open source machine learning"] "It is machine learning software being used for various kinds of perceptual and language understanding tasks" — Jeffrey Dean, minute 0:47 / 2:17 from Youtube clip</ref> It is used for both research and production at [[Google]].{{zwj}}<ref name=YoutubeClip />{{rp|min 0:15/2:17}}&thinsp;<ref name=whitepaper2015 />{{rp|p.2}}&thinsp;<ref name=YoutubeClip />{{rp|0:26/2:17}}
+== About==
+* Most popular [[Machine Learning]] Framework
+* Open Source, Apache 2.0, Developed by [[Google]]
+* Launched in 2015
 
-TensorFlow was developed by the [[Google Brain]] team for internal Google use. It was released under the [[Apache License|Apache 2.0]] [[open-source license]] on November 9, 2015.<ref name="Credits">{{cite web |title = Credits |url = https://tensorflow.org/about |website = TensorFlow.org |accessdate = November 10, 2015 }}</ref><ref name="Metz-Nov9">{{cite web |last1 = Metz |first1 = Cade |title = Google Just Open Sourced TensorFlow, Its Artificial Intelligence Engine |url = https://www.wired.com/2015/11/google-open-sources-its-artificial-intelligence-engine/ |website = [[Wired (website)|Wired]] |accessdate = November 10, 2015 |date = November 9, 2015 }}</ref>
+== TensorFlow 1.x version ==
+* Last major version - 1.15
+* Deprecated in favor of 2.x version in 2019.
 
+== TensorFlow 2.x version ==
+* First launched in 2019
+* Based on [[Keras]] API
+
+== TensorFlow Lite ==
+* See [[TensorFlow Lite]]
+
+== Backends ==
+* [[CUDA]] based
+* [[MKL-DNN]] based
+* [[Eigen]] based
+* [[TensorRT]] based
+
+== See Also ==
+* [[Apache MXNet]]
+* [[PyTorch]]
+* [[ONNX]]
+* [[TensorFlow Lite]]
+* [[TPU]]
