@@ -22,8 +22,8 @@
 * [[TensorRT]] based
 
 == See Also ==
-* [[Apache MXNet]]
 * [[PyTorch]]
+* [[MXNet]]
 * [[ONNX]]
 * [[TensorFlow Lite]]
-* [[TPU]]
+* [[Tensor Processing Unit |TPU]]
