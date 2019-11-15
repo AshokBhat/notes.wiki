@@ -1,12 +1,8 @@
 == About ==
 * Supports execution environments in several dozen languages
-* Name is a reference to the three core programming languages supported - [[Julia]], [[Python]] and [[R]]
+* Name refers to '''Ju'''lia, '''Pyt'''hon and '''R''
 * Open source
-
-== Key products ==
-* Jupyter Notebook
-* JupyterHub
-* JupyterLab
+* Key products - Jupyter Notebook, JupyterHub and JupyterLab
 
 == Jupyter Notebook ==
 * A web-based interactive computational environment for creating Jupyter notebook documents
