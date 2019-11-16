@@ -1,5 +1,5 @@
 ## About
-* GPU microarchitecture, preceding [[Volta| Volta (microarchitecture)]]
+* [[NVIDIA]] GPU microarchitecture, preceding [[Volta| Volta (microarchitecture)]]
 * General purpose
 * Released April 2016
 * TSMC 16 nm and Samsung 14 nm
