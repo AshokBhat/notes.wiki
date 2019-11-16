@@ -1,5 +1,5 @@
 ## About
-* GPU microarchitecture, succeeding [[Pascal| Pascal (microarchitecture)]]
+* [[NVIDIA]] GPU microarchitecture, succeeding [[Pascal| Pascal (microarchitecture)]]
 * For workstation and datacenters
 * Released December 2017
 * Fabrication process	TSMC 12 nm
