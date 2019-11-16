@@ -5,8 +5,7 @@
 * TSMC 12 nm
 
 ## Products using Turing
-* GeForce 16 series
-* GeForce 20 series
+* GeForce 16 series, 20 series
 * Titan RTX
 * Nvidia Quadro
 * Nvidia Tesla T4
