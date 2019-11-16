@@ -2,7 +2,7 @@
 * AI Processor company founded in 2016
 == Products ==
 * Training - Gaudi
-* Inference - Goya
+* Inference - Goya - 15,453 images-per-second throughput on [[ResNet-50]]
 == See also == 
 * [[Groq]]
 * [[Graphcore]]
