@@ -1,5 +1,5 @@
 ## About
-* GPU microarchitecture, succeeding [[Pascal (microarchitecture)| Pascal]]
+* GPU microarchitecture, succeeding [[Pascal| Pascal (microarchitecture)]]
 * For workstation and datacenters
 * Released December 2017
 * Fabrication process	TSMC 12 nm
@@ -9,5 +9,5 @@
 * Volta is the first to feature Tensor cores, specially designed cores that have superior [[deep learning]] performance
 
 ## See also
-* [[Pascal (microarchitecture)]]
-* [[Turing (microarchitecture)]]
+* [[Pascal | Pascal (microarchitecture)]]
+* [[Turing | Turing (microarchitecture)]]
