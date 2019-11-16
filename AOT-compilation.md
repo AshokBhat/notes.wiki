@@ -3,9 +3,9 @@
 * Usually converts VM's intermediate bytecode into machine code.
 
 ### vs other methods
-* JIT compiler compiles the program **during runtime**
-* AOT compiler compiles the program **before it runs**
-* Other compilers compile program at build time
+* AOT compiler: compiles before running
+* JIT compiler: compiles while running
+* Interpreter: runs
 
 ### Examples
 * Android RunTime aka ART
