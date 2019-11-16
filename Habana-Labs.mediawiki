@@ -1,8 +1,8 @@
 == About ==
 * AI Processor company founded in 2016
 == Products ==
-* Training - 
-* Inference - 
+* Training - Gaudi
+* Inference - Goya
 == See also == 
 * [[Groq]]
 * [[Graphcore]]
