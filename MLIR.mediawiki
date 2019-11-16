@@ -1,14 +1,16 @@
 == About ==
-* stands for Multi-Level [[IR|Intermediate Representation]]
-* Part of [[LLVM]] family of projects
-* Designed to be used by any machine learning framework including [[TensorFlow]]
-* Originated by [[Chris Lattner]] at [[Google]] 
+* '''M'''ulti-'''L'''evel '''I'''ntermediate '''R'''epresentation
+* An [[intermediate representation]] (IR) system 
+* Between a language (like C) or library (like [[TensorFlow]]) and the compiler backend (like [[LLVM]])
+* Allows code reuse between compiler stack of different languages
+* Can be used for any language in general.
 
-==Aims==
-* Unify [[TensorFlow]] graph representations and strategies for optimization
-* Explore new code generation approaches
-* Simplify backend compiler integration
-* This, open up an easier path to the support of a variety of hardware accelerators.
+=== TensorFlow connection ===
+* Developed primarily to improve the support of [[TensorFlow]] on different backends 
+
+=== LLVM connection ===
+* Originated by [[Chris Lattner]] at [[Google]] 
+* Part of [[LLVM]] family of projects
 
 == See Also ==
 * [[LLVM]]
