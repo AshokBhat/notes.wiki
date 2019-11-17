@@ -12,5 +12,5 @@
 ## Key services
 * [[AWS SageMaker]]
 
-== See Also ==
+## See Also
 * [[Microsoft Azure]]
