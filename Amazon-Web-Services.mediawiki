@@ -1,9 +1,0 @@
-== About ==
-* Cloud service provider 
-* by [[Amazon]]
-
-== Key services == 
-* [[AWS SageMaker]]
-
-== See Also ==
-* [[Microsoft Azure]]
