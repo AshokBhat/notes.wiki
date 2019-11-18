@@ -35,8 +35,8 @@ From Intel Website "As we introduced DNN extensions to Intel MKL 2017, we realiz
 * Downloads in the GitHub - Linux/Windows/Mac, GNU/ICC/Clang, OpenMP/TBB
 * AWS DL AMI images - 
 * Intel Docker images
-* 
-### 1.x Release directory
+
+### Release contents (1.x series)
 * lib `libmkldnn.so`..
 * include `mkldnn.h`, `mkldnn.hpp`
 * examples - RNN/CNN inference/training FP32/BF16/INT8
