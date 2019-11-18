@@ -32,7 +32,7 @@ From Intel Website "As we introduced DNN extensions to Intel MKL 2017, we realiz
 * 1.1.x series
 
 ### Prebuilt versions
-* Downloads in the GitHub - Linux/Windows/Mac, GNU/ICC/Clang, OpenMP/TBB
+* Downloads in the GitHub - Linux/Windows/Mac, GNU/Visual Studio C/C++ Compiler/ICC/Clang, OpenMP/TBB
 * AWS DL AMI images - 
 * Intel Docker images
 
