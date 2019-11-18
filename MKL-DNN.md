@@ -8,10 +8,38 @@
 ### Why open source?
 From Intel Website "As we introduced DNN extensions to Intel MKL 2017, we realized that the area was changing very rapidly. Now we would like to bring the collaboration to the new level with launch of Intel MKL-DNN, an open source performance library for deep learning. We invite researchers, framework developers and production software developers to work together on accelerating deep learning workloads on Intel® architectures."
 
-### Installation
-
+### Build and Test
+*  Clone repo
+`git clone https://github.com/intel/mkl-dnn.git`
+* Create build directory
+`cd mkl-dnn`
+`mkdir -p build`
+* Build
+`cd build`
+`cmake ..`
+`make -j`
+* Validate the build
+`make test`
 ### Relationship with Intel MKL
-Intel MKL-DNN includes an optimized matrix-matrix multiplication ([[GEMM]]) implementation for modern platforms. The library can also take advantage of GEMM functions from Intel MKL to improve performance with older versions of compilers or on older platforms.
+* Intel MKL-DNN includes an optimized matrix-matrix multiplication ([[GEMM]]) implementation for modern platforms. The library can also take advantage of GEMM functions from Intel MKL to improve performance with older versions of compilers or on older platforms.
+* Dependence on MKL seems to have dropped from 1.x version onwards
+
+### Versions
+* 0.20.x series
+* 0.21.x series
+* 1.0.x series
+* 1.1.x series
+
+### Prebuilt versions
+* Downloads in the GitHub - 
+* AWS DL AMI images
+* Intel Docker images
+* 
+### 1.x Release directory
+* lib `libmkldnn.so`..
+* include `mkldnn.h`, `mkldnn.hpp`
+* examples - RNN/CNN inference/training FP32/BF16/INT8
+* LICENSE, README.md
 
 ### See Also
 * [[cuDNN]]
