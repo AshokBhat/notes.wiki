@@ -37,8 +37,10 @@ From Intel Website "As we introduced DNN extensions to Intel MKL 2017, we realiz
 * Intel Docker images
 
 ### Release contents (1.x series)
-* lib `libmkldnn.so`..
-* include `mkldnn.h`, `mkldnn.hpp`
+Size - 10-15MB  
+Directory structure and contents
+* lib - `libmkldnn.so`..
+* include - `mkldnn.h`, `mkldnn.hpp`...
 * examples - RNN/CNN inference/training FP32/BF16/INT8
 * LICENSE, README.md
 
