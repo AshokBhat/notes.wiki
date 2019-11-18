@@ -20,6 +20,7 @@ From Intel Website "As we introduced DNN extensions to Intel MKL 2017, we realiz
 `make -j`
 * Validate the build
 `make test`
+
 ### Relationship with Intel MKL
 * Intel MKL-DNN includes an optimized matrix-matrix multiplication ([[GEMM]]) implementation for modern platforms. The library can also take advantage of GEMM functions from Intel MKL to improve performance with older versions of compilers or on older platforms.
 * Dependence on MKL seems to have dropped from 1.x version onwards
@@ -31,8 +32,8 @@ From Intel Website "As we introduced DNN extensions to Intel MKL 2017, we realiz
 * 1.1.x series
 
 ### Prebuilt versions
-* Downloads in the GitHub - 
-* AWS DL AMI images
+* Downloads in the GitHub - Linux/Windows/Mac, GNU/ICC/Clang, OpenMP/TBB
+* AWS DL AMI images - 
 * Intel Docker images
 * 
 ### 1.x Release directory
@@ -40,6 +41,10 @@ From Intel Website "As we introduced DNN extensions to Intel MKL 2017, we realiz
 * include `mkldnn.h`, `mkldnn.hpp`
 * examples - RNN/CNN inference/training FP32/BF16/INT8
 * LICENSE, README.md
+
+### Code generation
+* Detects instruction set architecture (ISA) in the runtime 
+* Uses just-in-time (JIT) code generation to deploy the code optimized for the latest supported ISA
 
 ### See Also
 * [[cuDNN]]
