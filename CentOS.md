@@ -1,7 +1,7 @@
 ## About
 * Free community-supported Linux distribution
 * Compatible with [[Red Hat Enterprise Linux (RHEL) | RHEL]]
-* Part of RHEL under a new CentOS governing board
+* Part of [[Red Hat]], but indepdent under a new CentOS governing board
 
 ## Releases
 ### CentOS 8.0-1905
@@ -10,8 +10,7 @@
 * Released on 24 September 2019, 140 days after RHEL release
 
 ## See also
-* [[Red Hat]]
 * [[RHEL]]
-* [[SUSE]]
+* [[SLES]]
 * [[Ubuntu]]
 * [[OpenSUSE]]
