@@ -12,10 +12,12 @@
 * [[NVIDIA Jetson]] - For embedded segments
 
 ### GPU Microarchitectures
-* [[Pascal (microarchitecture)]] - Apr 2016 - For consumer
-* [[Volta (microarchitecture)]] - Dec 2017 - For servers and datacenters
-* [[Turing (microarchitecture)]] - Sep 2018 - General purpose
-* [[Ampere (microarchitecture)]] - 2020?
+| Micro-architecture | Released | Segment|
+|-|-|-|
+|[[Pascal (microarchitecture)]] | Apr 2016 | For consumer|
+|[[Volta (microarchitecture)]] | Dec 2017 | For servers and datacenters|
+|[[Turing (microarchitecture)]] | Sep 2018 | General purpose|
+|[[Ampere (microarchitecture)]] | 2020?| |
 
 ### CPU Microarchitectures
 * Denver - Armv8.0, Launched in 2014
