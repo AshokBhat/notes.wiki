@@ -17,9 +17,9 @@
 
 ### Prebuilt versions
 * Downloads in the GitHub - Linux/Windows/Mac, GNU/Visual Studio C/C++ Compiler/ICC/Clang, OpenMP/TBB
-* AWS DL AMI images
+* [AWS DL AMI images](https://docs.aws.amazon.com/dlami/latest/devguide/deep-learning-containers-images.html) - 1.12 onwards
 * Intel Docker images
-* Google DL containers
+* Google DL containers - 1.14 onwards
 
 ### Release contents (1.x series)
 Size - 10-15MB  
