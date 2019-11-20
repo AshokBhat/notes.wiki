@@ -1,4 +1,4 @@
-##About
+## About
 * Pronounced "Sigh Pie"
 * Free and open-source Python library
 * For scientific computing and technical computing
@@ -20,3 +20,6 @@
 
 ### Community
 * Open community of developers
+
+## See also
+* [[NumPy]]
