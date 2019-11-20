@@ -2,6 +2,7 @@
 * 16-bit floating-point format
 * Format: 1 bit sign, 8 bit exponent, 8 bit mantisaa
 * Suited for [[Deep learning]] than [[FP16]]
+## Illustration
 ![](https://cloud.google.com/tpu/docs/images/bfloat16.png)
 ## Support 
 * By Intel, Arm, NVIDIA and Google TPU
