@@ -8,6 +8,9 @@
 * Tegra, a SoC series for mobile devices
 * Tesla, GPGPU for high-end image generation applications in professional and scientific fields
 
+### Development boards
+* [[NVIDIA Jetson]] - For embedded segments
+
 ### GPU Microarchitectures
 * [[Pascal (microarchitecture)]] - Apr 2016 - For consumer
 * [[Volta (microarchitecture)]] - Dec 2017 - For servers and datacenters
