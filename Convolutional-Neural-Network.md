@@ -10,3 +10,4 @@
 * [[ResNet-50]]
 * [[AlexNet]]
 * [[VGG]]16
+* [[Recurrent neural network]]
