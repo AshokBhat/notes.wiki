@@ -1,5 +1,5 @@
 ## Recurrent neural network (RNN) 
-* A class of artificial neural networks
+* A class of [[artificial neural network]]s
 * Connections between nodes form a directed graph along a temporal sequence
 * Allows it to exhibit temporal dynamic behavior. 
 
