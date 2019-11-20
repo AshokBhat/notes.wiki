@@ -20,5 +20,6 @@ In the above-mentioned probabilities:
 * [[AlexNet]]: Top-5 Accuracy: 80.3%
 * [[VGG]]16: Top-5 Accuracy: 90.0%
 * [[ResNet-50]]: Top-5 Accuracy: 92.9%
+* [[ResNeXt]]50_32x4d: Top-5 Accuracy: 93.7%
 
 
