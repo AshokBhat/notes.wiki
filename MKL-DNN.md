@@ -10,16 +10,17 @@
 * Starting 1.x version ["Intel MKL-DNN does not use Intel MKL anymore"](https://intel.github.io/mkl-dnn/dev_guide_transition_to_v1.html), `MKLDNN_USE_MKL` is not applicable anymore.
 
 ### Versions
-* 0.20.x series
 * 0.21.x series
 * 1.0.x series - Removed dependency to MKL
 * 1.1.x series - Renamed to DNNL
 
+### Prebuilt containers with frameworks and DNNL
+* [AWS DL AMI images](https://docs.aws.amazon.com/dlami/latest/devguide/deep-learning-containers-images.html) - TF 1.12 onwards
+* [Intel Docker Hub images](https://hub.docker.com/r/intelaipg/intel-optimized-tensorflow)
+* [Google DL containers](https://cloud.google.com/ai-platform/deep-learning-containers/docs/choosing-container) - TF 1.14 onwards
+
 ### Prebuilt versions
 * Downloads in the GitHub - Linux/Windows/Mac, GNU/Visual Studio C/C++ Compiler/ICC/Clang, OpenMP/TBB
-* [AWS DL AMI images](https://docs.aws.amazon.com/dlami/latest/devguide/deep-learning-containers-images.html) - 1.12 onwards
-* Intel Docker images
-* Google DL containers - 1.14 onwards
 
 ### Release contents (1.x series)
 Size - 10-15MB  
