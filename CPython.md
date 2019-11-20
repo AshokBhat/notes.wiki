@@ -1,5 +1,5 @@
 ## About
-* Reference implementation of the Python programming language
+* Reference implementation of the [[Python]] programming language
 * Default and most widely-used implementation
 * Interpreter + Compiler - Compiles Python code into bytecode before interpreting it
 
