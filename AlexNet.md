@@ -1,5 +1,5 @@
 ## About 
-* A convolutional neural network
+* A [[convolutional neural network]]
 * Winner in the [[ILSVRC]] on September 30, 2012
 
 ### Accuracy
