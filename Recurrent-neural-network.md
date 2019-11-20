@@ -2,9 +2,7 @@
 * A class of [[artificial neural network]]s
 * Connections between nodes form a directed graph along a temporal sequence
 * Allows it to exhibit temporal dynamic behavior. 
-
-### vs feedforward neural network
-* RNNs can use their internal state (memory) to process sequences of inputs. 
+* Unlike feedforward neural network, RNNs can use their internal state (memory) to process sequences of inputs. 
 
 ### Applications
 * Unsegmented, connected handwriting recognition
