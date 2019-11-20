@@ -33,7 +33,8 @@ Directory structure and contents
 * Detects instruction set architecture (ISA) in the runtime 
 * Uses just-in-time (JIT) code generation to deploy the code optimized for the latest supported ISA
 ### Why open source?
-From Intel Website "As we introduced DNN extensions to Intel MKL 2017, we realized that the area was changing very rapidly. Now we would like to bring the collaboration to the new level with launch of Intel MKL-DNN, an open source performance library for deep learning. We invite researchers, framework developers and production software developers to work together on accelerating deep learning workloads on Intel® architectures."
+["As we introduced DNN extensions to Intel MKL 2017, we realized that the area was changing very rapidly...we would like to...launch of Intel MKL-DNN, an open-source performance library for deep learning..."](https://01.org/mkl-dnn/overview)
+
 
 ### Build and Test
 *  Clone repo
