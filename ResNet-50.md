@@ -15,3 +15,4 @@
 ## See also
 * [[AlexNet]]
 * [[VGG]]16
+* [[ResNeXt]]
