@@ -1,5 +1,5 @@
 ## About
-* A class of [[deep neural networks]]
+* A class of [[deep neural network]]s
 * Most commonly applied to analyzing visual imagery
 ## Applications
 * Image and video recognition
