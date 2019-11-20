@@ -7,7 +7,7 @@
 
 ### Relationship with Intel MKL
 * Intel MKL-DNN includes an optimized matrix-matrix multiplication ([[GEMM]]) implementation for modern platforms. The library can also take advantage of GEMM functions from Intel MKL to improve performance with older versions of compilers or on older platforms.
-* Starting 1.x version ["Intel MKL-DNN does not use Intel MKL anymore"](https://intel.github.io/mkl-dnn/dev_guide_transition_to_v1.html), MKLDNN_USE_MKL is not applicable anymore.
+* Starting 1.x version ["Intel MKL-DNN does not use Intel MKL anymore"](https://intel.github.io/mkl-dnn/dev_guide_transition_to_v1.html), `MKLDNN_USE_MKL` is not applicable anymore.
 
 ### Versions
 * 0.20.x series
