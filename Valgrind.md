@@ -1,6 +1,6 @@
 ## About
 * A programming tool for memory debugging, memory leak detection, and profiling.
-* Also a generic framework for creating dynamic analysis tools such as checkers and profilers.
+* A generic framework for creating dynamic analysis tools such as checkers and profilers.
 * GNU General Public License 
 * Original author - Julian Seward
 ## Releases
