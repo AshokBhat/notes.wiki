@@ -1,6 +1,6 @@
 ## About 
 * 16-bit floating-point format
-* Format: 1 bit sign, 8 bit exponent, 7 bit mantisaa
+* Format: 1 bit sign, 8 bit exponent, 7 bit mantissa
 * Suited for [[Deep learning]] than [[FP16]]
 ## Illustration
 ![](https://cloud.google.com/tpu/docs/images/bfloat16.png)
