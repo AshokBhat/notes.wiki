@@ -1,6 +1,6 @@
 ## About
 * Pronounced "Sigh Pie"
-* Free and open-source Python library
+* Free and open-source [[Python]] library
 * For scientific computing and technical computing
 * BSD license
 
