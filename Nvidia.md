@@ -20,8 +20,10 @@
 |[[Ampere (microarchitecture)]] | 2020?| |
 
 ### CPU Microarchitectures
-* Denver - Armv8.0, Launched in 2014
-* Carmel - Armv8.2, 8 cores, Launched in Jan 2018, TSMC 12nm
+|CPU|Architecture|Launched| Process |
+|-|-|-|-|
+| Denver | Armv8.0| 2014 ||
+| Carmel | Armv8.2| 2018| TSMC 12nm|
 
 ## See Also
 * [[TensorFlow]]
