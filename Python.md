@@ -15,3 +15,5 @@
 * [[CPython]]
 * [[Anaconda]] Python Distribution
 * [[PIP (package manager)]]
+* [[NumPy]]
+* [[SciPy]]
