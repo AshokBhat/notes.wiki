@@ -28,8 +28,8 @@ From Intel Website "As we introduced DNN extensions to Intel MKL 2017, we realiz
 ### Versions
 * 0.20.x series
 * 0.21.x series
-* 1.0.x series
-* 1.1.x series
+* 1.0.x series - Removed dependency to MKL
+* 1.1.x series - Renamed to DNNL
 
 ### Prebuilt versions
 * Downloads in the GitHub - Linux/Windows/Mac, GNU/Visual Studio C/C++ Compiler/ICC/Clang, OpenMP/TBB
