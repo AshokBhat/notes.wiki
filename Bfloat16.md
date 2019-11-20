@@ -5,7 +5,7 @@
 ## Illustration
 ![](https://cloud.google.com/tpu/docs/images/bfloat16.png)
 ## Support 
-* By Intel, Arm, NVIDIA and Google TPU
+* By [[Intel]], [[Arm]], [[NVIDIA]] and [[Google]] [[TPU|Tensor Processing Unit]]
 
 ## See Also 
 * [[FP16]]
