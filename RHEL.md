@@ -8,11 +8,12 @@
 ![](https://access.redhat.com/sites/default/files/images/rhel_8_life_cycle_8_0919_releases.png)
 ### Life cycle
 ![](https://access.redhat.com/sites/default/files/images/rhel_8_life_cycle_8_0919_phases_v2.png)
-## RHEL 7
-### For Arm
-* Released November 13, 2017
-* End of Life -	November 30, 2020
-* Last release - RHEL 7.6
+## RHEL status
+
+|Version | GA | End of Full Support |	End of Maintenance Support 1 | Product retirement| Last Minor Release|
+|------- |--- | ---                 |                            --- |                ---|                ---|
+|7 (ARM) |    	November 13, 2017|	November 30, 2020|	N/A	|N/A|7.6|
+
 ## See also
 * [[CentOS]]
 * [[SLES]]
