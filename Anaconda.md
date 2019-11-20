@@ -5,4 +5,4 @@
 * Package versions are managed by [[Conda]] packaging manager
 ## See also
 * [[Conda]]
-* [[pip]]
+* [[pip (package manager)]]
