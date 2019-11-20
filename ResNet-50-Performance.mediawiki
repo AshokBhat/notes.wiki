@@ -68,3 +68,6 @@
 |NVIDIA  ||66,250.40||Intel(R) Xeon(R) 8268||2||NVIDIA TITAN RTX|| 4||TensorRT 6.0, CUDA 10.1, cuDNN 7.6.3
 |-
 |}
+
+== See also
+* [[ResNet-50]
