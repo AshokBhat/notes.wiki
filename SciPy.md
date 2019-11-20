@@ -15,8 +15,8 @@
 ### Relation to [[NumPy]]
 * Builds on the NumPy array object
 * Part of the NumPy stack 
-** Stack includes tools like Matplotlib, pandas and SymPy, and more
-** Alternative to MATLAB, GNU Octave, and Scilab. 
+* Stack includes tools like Matplotlib, pandas and SymPy, and more
+* Alternative to MATLAB, GNU Octave, and Scilab. 
 
 ### Community
 * Open community of developers
