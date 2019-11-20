@@ -1,15 +1,15 @@
-==About==
+## About
 * A broad ML benchmark suite
 * for measuring the performance of ML software frameworks, ML hardware accelerators, and ML cloud platforms.
 
-== MLPerf Inference ==
+## MLPerf Inference
 * Results published in Nov 2019. 
 * Details in [[MLPerf Inference]]
-== MLPerf Training ==
+##  MLPerf Training
 * Results published in early 2019.
 * Details in [[MLPerf Training]]
 
-== Overall Goals ==
+## Overall Goals
 Learning from the 40-year history of benchmarks, MLPerf has these primary goals:
 
 * Accelerate progress in ML via fair and useful measurement
@@ -18,15 +18,6 @@ Learning from the 40-year history of benchmarks, MLPerf has these primary goals:
 * Enforce replicability to ensure reliable results
 * Keep benchmarking effort affordable so all can participate
 
-==Supporting companies==
-Alibaba, AMD, Arm, Baidu, Cadence, Cerebras, Cisco, Cray, Dividiti, Enflame Tech, Esperanto, Facebook, Google, Groq, Habana, Huawei, Iluvatar, Intel, In-Q-Tel, MediaTek, Mentor Graphics, Microsoft, Myrtle, Mythic, NetApp, NVIDIA, One Convergence, Qualcomm, Rpa2ai, Sambanova, Samsung S.LSI, Sigopt, Synopsys, Tencent, Tensyr, Teradyne, VMware, Wave Computing, WekaIO, Xilinx
-
-==Contributions by researchers==
-* Harvard University
-* Stanford University
-* University of Arkansas, Littlerock
-* University of California, Berkeley
-* University of Illinois, Urbana Champaign
-* University of Minnesota
-* University of Texas, Austin
-* University of Toronto
+## See also
+* [[MLPerf Inference]]
+* [[MLPerf Training]]
