@@ -12,6 +12,6 @@
 ### Performance
 * [[ResNet-50 Performance]]
 
-### See also
+## See also
 * [[AlexNet]]
 * [[VGG]]16
