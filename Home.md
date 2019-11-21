@@ -1,5 +1,5 @@
 ### Machine Learning Concepts
-* Types: [[Supervised Learning]], [[Unsupervised Learning]]
+* Types: [[Supervised Learning]], [[Unsupervised Learning]], [[Reinforcement learning]]
 * Networks: [[Convolutional Neural Network]], [[Recurrent Neural Network]]
 ### ML benchmarks
 * Image classification: [[ResNet-50]], [[VGG]]16, [[Inception v3]], [[MobileNets]]
