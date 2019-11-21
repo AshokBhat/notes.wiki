@@ -32,4 +32,4 @@
 * [[Container]]s: [[Docker]], [[Kubernetes]]
 
 ## General Benchmarks
-* [SPEC] - [SPEC CPU 2017], [SPEC OMP 2012], [SPEC MPI 2007]
+* [[SPEC]] - [[SPEC CPU 2017]], [[SPEC OMP 2012]], [[SPEC MPI 2007]]
