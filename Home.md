@@ -16,6 +16,7 @@
 * Frameworks: [[TensorFlow]], [[PyTorch]], [[MXNET]], [[Keras]]
 * Inference engines: [[ArmNN]], [[OpenVINO]], [[TensorRT]], [[TensorFlow Lite]], [[Core ML]]
 * Libraries: [[cuDNN]], [[MKL-DNN]], [[Arm Compute Library]]
+* BLAS libraries: [[Eigen]], [[OpenBLAS]], [[MKL]]
 * Compiler tech: [[MLIR]], [[TensorFlow XLA]], [[TVM]]
 
 ### [[Python]] related
