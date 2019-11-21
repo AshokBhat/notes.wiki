@@ -1,4 +1,4 @@
-== About == 
+## About
 * NVIDIA [[CUDA]] Deep Neural Network library
 * A GPU-accelerated library of primitives for deep neural networks
 * Highly tuned implementations for standard routines such as 
@@ -7,5 +7,5 @@
 ** normalization
 ** activation layers.
 
-== See Also == 
+## See also
 * [[MKL-DNN]]
