@@ -18,5 +18,16 @@
 * Libraries: [[cuDNN]], [[MKL-DNN]], [[Arm Compute Library]]
 * Compiler tech: [[MLIR]], [[TensorFlow XLA]], [[TVM]]
 
-### Cloud vendors
-* [[AWS]], [[Microsoft Azure]], [[Google Cloud]]
+### [[Python]] related
+* Interpreters: [[CPython]]
+* Packaging: [[pip (package manager)]], [[Conda]]
+* Distributions: [[Anaconda]]
+* Repository: [[PyPi]]
+* Libraries: [[NumPy]], [[SciPy]]
+
+### Cloud
+* Vendors: [[AWS]], [[Microsoft Azure]], [[Google Cloud]]
+* Linux distributions: [[RHEL]], [[SLES]], [[CentOS]], [[OpenSUSE]], [[Ubuntu]], [[Amazon Linux 2]]
+* [[Container]]s: [[Docker]], [[Kubernetes]]
+
+
