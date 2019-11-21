@@ -1,0 +1,8 @@
+## About
+* SPEC CPU 2006
+
+## See also
+* [[SPEC]]
+* [[SPEC CPU 2017]]
+* [[SPEC OMP 2012]]
+* [[SPEC MPI 2007]]
