@@ -9,7 +9,7 @@
 ### ML hardware companies
 * CPU : [[Intel]], [[Arm]], [[AMD]]
 * GPU : [[AMD]], [[NVIDIA]]
-* Acclelerators: [[GraphCore]], [[Habana Labs]], [[Groq]]
+* Accelerators: [[GraphCore]], [[Habana Labs]], [[Groq]]
 
 ### ML Software
 * Frameworks: [[TensorFlow]], [[PyTorch]], [[MXNET]]
