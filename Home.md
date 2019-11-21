@@ -15,3 +15,6 @@
 * Frameworks: [[TensorFlow]], [[PyTorch]], [[MXNET]]
 * Inference engines: [[ArmNN]], [[OpenVINO]], [[TensorRT]]
 * Libraries: [[cuDNN]], [[MKL-DNN]], [[Arm Compute Library]]
+
+### Cloud vendors
+* [[AWS]], [[Microsoft Azure]], [[Google Cloud]]
