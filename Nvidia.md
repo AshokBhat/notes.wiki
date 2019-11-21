@@ -1,5 +1,5 @@
 ## About 
-* [[GPU]]/[[GPUGPU]] company
+* [[GPU]]/[[GPGPU]] company
 
 ### Products
 * GeForce, consumer-oriented graphics processing products
