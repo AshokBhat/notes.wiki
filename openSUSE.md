@@ -1,6 +1,6 @@
 ## About
 * Free Linux distribution 
-* Developed by openSUSE Project
+* Developed by openSUSE Project, sponsored by [[SUSE]]
 
 ## Variants
 ### openSUSE Leap
