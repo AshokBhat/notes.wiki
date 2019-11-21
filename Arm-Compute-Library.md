@@ -1,10 +1,9 @@
-==Overview==
+## Overview
 * A comprehensive collection of software functions
 * Hand optimized for Cortex-A and MALI GPU
 
-==Contents==
-The library’s collection of functions includes:
-=== Generic functions===
+## Contents
+### Generic functions
 * Basic arithmetic, mathematical, and binary operator functions
 * Color manipulation (conversion, channel extraction, and more)
 * [[Convolution]] filters (Sobel, Gaussian, and more)
@@ -13,9 +12,9 @@ The library’s collection of functions includes:
 * HOG (Histogram of Oriented Gradients)
 * SVM (Support Vector Machines)
 
-=== ML related functions ===
+### ML related functions 
 * H/S[[GEMM]] (Half and Single precision General Matrix Multiply)
-* [[Convolutional Neural Networks]] building blocks 
+* [[Convolutional Neural Network]] building blocks 
 ** [[Activation Function]]
 ** [[Convolution]]
 ** Fully connected
