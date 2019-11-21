@@ -13,7 +13,7 @@
 
 ### ML Software
 * Frameworks: [[TensorFlow]], [[PyTorch]], [[MXNET]]
-* Inference engines: [[ArmNN]], [[OpenVINO]], [[TensorRT]]
+* Inference engines: [[ArmNN]], [[OpenVINO]], [[TensorRT]], [[TensorFlow Lite]], [[Core ML]]
 * Libraries: [[cuDNN]], [[MKL-DNN]], [[Arm Compute Library]]
 
 ### Cloud vendors
