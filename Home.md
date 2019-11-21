@@ -27,7 +27,7 @@
 * Libraries: [[NumPy]], [[SciPy]]
 
 ### Cloud
-* Vendors: [[AWS]], [[Microsoft Azure]], [[Google Cloud Platform]]
+* Vendors: [[AWS]], [[Microsoft Azure]], [[Google Cloud]]
 * Linux distributions: [[RHEL]], [[SLES]], [[CentOS]], [[OpenSUSE]], [[Ubuntu]], [[Amazon Linux 2]]
 * [[Container]]s: [[Docker]], [[Kubernetes]]
 
