@@ -2,6 +2,13 @@
 * Products targeted at stream processing or [[GPGPU]]
 * Programmable using the [[CUDA]] or [[OpenCL]] [[API]]s.
 
+## Products
+
+| Product | uArch | CUDA Cores | Tensor Cores | FP32 TOPS | Power |
+|---------|-------|------------|--------------|-----------|-------|
+| NVIDIA TESLA T4| Turing | 2560 | 320 | 8.1 TFLOPS |70 W|
+| Tesla V100 for PCIe| Turing | 5120| | 14 TFLOPS |250 W|
+
 ## See also
 * [[NVIDIA]]
 * [[NVIDIA Jetson]]
