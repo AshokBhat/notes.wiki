@@ -4,4 +4,4 @@
 
 ## See also
 * [[AWS]]
-* [[Microsoft-Azure]]
+* [[Microsoft Azure]]
