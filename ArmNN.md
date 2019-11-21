@@ -10,6 +10,7 @@
 * ArmNN vs TFLite for [[RESNET-50]] Inference (Stream Latency - Lower is better)
 
 |System  |Stream Latency (ms)| SoC |Cores|Software|
+|------  |-------------------| --- |-----|------|
 |Firefly-RK3399 (firefly)|391.02 | Rockchip RK3399| 2xA72+4xA53|ArmNN v19.08 (Neon)|
 |Firefly-RK3399 (firefly)|695.11  |Rockchip RK3399 |2xA72+4xA53|TFLite v1.15.0-rc2|
 |Raspberry Pi 4 (rpi4)|448.31  |Broadcom BCM2711B0  |4xA72  @ 1.5 GHz|ArmNN v19.08 (Neon)|
