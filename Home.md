@@ -13,7 +13,7 @@
 * Accelerators: [[GraphCore]], [[Habana Labs]], [[Groq]]
 
 ### ML Software
-* Frameworks: [[TensorFlow]], [[PyTorch]], [[MXNET]]
+* Frameworks: [[TensorFlow]], [[PyTorch]], [[MXNET]], [[Keras]]
 * Inference engines: [[ArmNN]], [[OpenVINO]], [[TensorRT]], [[TensorFlow Lite]], [[Core ML]]
 * Libraries: [[cuDNN]], [[MKL-DNN]], [[Arm Compute Library]]
 * Compiler tech: [[MLIR]], [[TensorFlow XLA]], [[TVM]]
