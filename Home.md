@@ -31,4 +31,5 @@
 * Linux distributions: [[RHEL]], [[SLES]], [[CentOS]], [[OpenSUSE]], [[Ubuntu]], [[Amazon Linux 2]]
 * [[Container]]s: [[Docker]], [[Kubernetes]]
 
-
+## General Benchmarks
+* [SPEC] - [SPEC CPU 2017], [SPEC OMP 2012], [SPEC MPI 2007]
