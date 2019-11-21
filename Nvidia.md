@@ -6,7 +6,7 @@
 * Quadro, computer-aided design and digital content creation workstation graphics processing products
 * NVS, multi-display business graphics solution
 * Tegra, a SoC series for mobile devices
-* Tesla, GPGPU for high-end image generation applications in professional and scientific fields
+* [[Tesla|NVidia Tesla]], GPGPU for high-end image generation applications in professional and scientific fields
 
 ### Development boards
 * [[NVIDIA Jetson]] - For embedded segments
