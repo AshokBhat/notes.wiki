@@ -8,3 +8,4 @@
 * [[OpenSUSE]]
 * [[SLES]]
 * [[Ubuntu]]
+* [[CentOS]
