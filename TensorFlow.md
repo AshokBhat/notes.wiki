@@ -31,4 +31,4 @@
 * [[MXNet]]
 * [[ONNX]]
 * [[TensorFlow Lite]]
-* [[Tensor Processing Unit |TPU]]
+* [[TPU|Tensor Processing Unit]]
