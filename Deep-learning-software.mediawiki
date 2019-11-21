@@ -1,2 +1,0 @@
-==Open-soure==
-* [[Caffe]]
