@@ -1,5 +1,5 @@
 ## About 
-* GPU/GPUGPU company
+* [[GPU]]/[[GPUGPU]] company
 
 ### Products
 * GeForce, consumer-oriented graphics processing products
@@ -22,8 +22,8 @@
 ### CPU Microarchitectures
 |CPU|Architecture|Launched| Process |
 |-|-|-|-|
-| Denver | Armv8.0| 2014 ||
-| Carmel | Armv8.2| 2018| TSMC 12nm|
+| Denver | [[Armv8.0]]| 2014 ||
+| Carmel | [[Armv8.2]]| 2018| TSMC 12nm|
 
 ## See Also
 * [[TensorFlow]]
