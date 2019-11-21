@@ -1,6 +1,6 @@
 ## About
+* [[Amazon]] Web Services
 * Cloud service provider 
-* by [[Amazon]]
 
 ### EC2 Instances
 * General Purpose - A, T and M Series
