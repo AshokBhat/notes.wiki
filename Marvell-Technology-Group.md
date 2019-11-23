@@ -1,5 +1,16 @@
 ## About
-* Marvell Technology Group
+* Fabless semiconductor company
+
+## Arm server products
+| Name | #Cores| Architecture | Process | Availablity|
+|-|-|-|-|-|
+|Thunder X1|48 cores|[[Armv8.0]]|28nm|2014|
+|Thunder X2|16-32 cores|[[Armv8.1]]|14nm-16nm|2018|
+|Thunder X3|?|?|7nm|2020|
+|Thunder X4|-|?|-|2022|
+
+Sources:
+* [Marvell lays out Arm server roadmap](https://fuse.wikichip.org/news/2956/marvell-lays-out-arm-server-roadmap/)
 
 ## See also
 * [[NVIDIA]]
