@@ -5,4 +5,4 @@
 * TSMC 28 nm
 
 ## See also
-*  [[Maxwell| Maxwell (microarchitecture)]] | [[Pascal| Pascal (microarchitecture)]] |[[Volta| Volta (microarchitecture)]] | [[Turing | Turing (microarchitecture)]] | [[Ampere | Ampere (microarchitecture)]] |
+*  [[Maxwell| Maxwell (microarchitecture)]] | [[Pascal| Pascal (microarchitecture)]] | [[Volta| Volta (microarchitecture)]] | [[Turing | Turing (microarchitecture)]] | [[Ampere | Ampere (microarchitecture)]] 
