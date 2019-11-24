@@ -14,6 +14,8 @@
 |   [[Arm]] |   Cortex-A75  |   2017    |   [[ARMv8.2-A]]   |
 |   [[Arm]] |   Cortex-A76  |   2018    |   [[ARMv8.2-A]]   |
 |   [[Arm]] |   Cortex-A77  |   2019    |   [[ARMv8.2-A]]   |
+|   [[Arm]] |   Hercules    |   ?   |  ?    |
+|   [[Arm]] |   Matterhorn  |   ?   |  ?    |
 |   [[Nvidia]]  |   Denver  |   2014    |   [[ARMv8.0-A]] |
 |   [[Nvidia]]  |   Denver 2|   2016    |   [[ARMv8.0-A]] |
 |   [[Nvidia]]  |   Carmel  |   2018    |   [[ARMv8.2-A]]   |
