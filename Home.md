@@ -3,7 +3,7 @@
 * Networks: [[Convolutional Neural Network]], [[Recurrent Neural Network]]
 ### ML benchmarks
 * Image classification: [[ResNet-50]], [[VGG]]16, [[Inception v3]], [[MobileNets]], [[AlexNet]], [[ResNeXt]]
-* NLP: [[Bert]]
+* NLP: [[BERT]]
 * [[MLPerf]] - [[MLPerf Inference]], [[MLPerf Training]]
 * Data sets - [[MNIST database]], [[ImageNet]]
 
