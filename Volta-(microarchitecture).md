@@ -8,6 +8,5 @@
 ### Tensor Cores
 * Volta is the first to feature Tensor cores, specially designed cores that have superior [[deep learning]] performance
 
-## See also
-* [[Pascal | Pascal (microarchitecture)]]
-* [[Turing | Turing (microarchitecture)]]
+## NVIDIA Microarchitectures
+*  [[Maxwell| Maxwell (microarchitecture)]] | [[Pascal| Pascal (microarchitecture)]] | [[Volta| Volta (microarchitecture)]] | [[Turing | Turing (microarchitecture)]] | [[Ampere | Ampere (microarchitecture)]] 
