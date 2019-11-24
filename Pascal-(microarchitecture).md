@@ -6,6 +6,5 @@
 * First to feature - High Bandwidth Memory, Unified Memory, and NVLink
 * Products : [[Tesla P100|NVIDIA Tesla]]
 
-## See also
-* [[Volta| Volta (microarchitecture)]]
-* [[Turing | Turing (microarchitecture)]]
+## NVIDIA Microarchitectures
+*  [[Maxwell| Maxwell (microarchitecture)]] | [[Pascal| Pascal (microarchitecture)]] | [[Volta| Volta (microarchitecture)]] | [[Turing | Turing (microarchitecture)]] | [[Ampere | Ampere (microarchitecture)]] 
