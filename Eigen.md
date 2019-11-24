@@ -21,8 +21,39 @@ make install
 ```
 * Test main.cpp [StackOverflow example](https://stackoverflow.com/questions/51656818/benchmarking-matrix-multiplication-performance-c-eigen-is-much-slower-than)
 ```
+#include <iostream>
+#include <Dense>
+#include <time.h>
+
+using namespace Eigen;
+using namespace std;
+
+int main(int argc, const char * argv[]) {
+    //RNG generator
+    unsigned int seed = clock();
+    srand(seed);
+
+    int Msize=1000, Nloops=10;
+
+    MatrixXd m1=MatrixXd::Random(Msize,Msize);
+    MatrixXd m2=MatrixXd::Random(Msize,Msize);
+    MatrixXd m3=MatrixXd::Random(Msize,Msize);
+
+    cout << "Starting matrix multiplication test with " << Msize << 
+    "matrices" << endl;
+    clock_t start=clock();
+    for (int i=0; i<Nloops; i++)
+        m3=m1*m2;
+    start = clock() - start;
+
+    cout << "time elapsed for 1 multiplication: " << start / ((double) 
+CLOCKS_PER_SEC * (double) Nloops) << " seconds" <<endl;
+return 0;
+}
+```
+
+```
 cd ../my_examples
-cat > main.cpp
 g++ -I $HOMEDIR/eigen-eigen-323c052e1731/install/include/eigen3/Eigen/ main.cpp -o my_exec -O3
 ./my_exec
 ```
