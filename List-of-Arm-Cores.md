@@ -12,6 +12,15 @@
 |	Cortex-M33	|	2016	|	ARMv8-M Mainline	|
 |	Cortex-M35P	|	2018	|	ARMv8-M Mainline	|
 
+### Cortex-R cores
+|	Core	|	Released	|	Architecture	|
+|	--	|	--	|	--	|
+|	Cortex-R4	|	2011	|	ARMv7-R	|
+|	Cortex-R5	|	2011	|	ARMv7-R	|
+|	Cortex-R7	|	2011	|	ARMv7-R	|
+|	Cortex-R8	|	2016	|	ARMv7-R	|
+|	Cortex-R52	|	2016	|	ARMv8-R	|
+
 ### Server cores
 |   Vendor  |   Core    |   Released    |   Architecture    |
 |   ------  |   ------  |   ----------  |   ----------------|
