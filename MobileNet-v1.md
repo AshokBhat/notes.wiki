@@ -7,5 +7,6 @@ vs ResNet-50 v1.5
 * Reduces operations by 6.8x
 
 ## See also
+* [[MobileNets]]
 * [[ResNet-50]]
 * [[ResNext]]
