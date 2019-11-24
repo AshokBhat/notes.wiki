@@ -2,4 +2,4 @@
 * 64-bit Armv8-A 
 
 ## See also
-* [[Armv8.1-A]]
+* [[Armv8.0-A]]
