@@ -10,7 +10,5 @@
 * Nvidia Quadro
 * Nvidia Tesla T4
 
-## See also
-* [[Pascal | Pascal (microarchitecture)]]
-* [[Volta | Volta (microarchitecture)]]
-* [[Ampere | Ampere (microarchitecture)]]
+## NVIDIA Microarchitectures
+*  [[Maxwell| Maxwell (microarchitecture)]] | [[Pascal| Pascal (microarchitecture)]] | [[Volta| Volta (microarchitecture)]] | [[Turing | Turing (microarchitecture)]] | [[Ampere | Ampere (microarchitecture)]] 
