@@ -1,4 +1,17 @@
 ## List of Arm Cores
+### Microcontroller cores
+|	Core	|	Released	|	Architecture	|
+|	--	|	--	|	--	|
+|	Cortex-M3	|	2004	|	ARMv7-M	|
+|	Cortex-M1	|	2007	|	ARMv6-M	|
+|	Cortex-M0	|	2009	|	ARMv6-M	|
+|	Cortex-M4	|	2010	|	ARMv7E-M	|
+|	Cortex-M0+	|	2012	|	ARMv6-M	|
+|	Cortex-M7	|	2014	|	ARMv7E-M	|
+|	Cortex-M23	|	2016	|	ARMv8-M Baseline	|
+|	Cortex-M33	|	2016	|	ARMv8-M Mainline	|
+|	Cortex-M35P	|	2018	|	ARMv8-M Mainline	|
+
 ### Server cores
 |   Vendor  |   Core    |   Released    |   Architecture    |
 |   ------  |   ------  |   ----------  |   ----------------|
