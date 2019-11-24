@@ -19,7 +19,7 @@ cmake -DCMAKE_INSTALL_PREFIX:PATH=$HOMEDIR/eigen-eigen-323c052e1731/install/ ..
 make -j
 make install
 ```
-* Test main.cpp [StackOverflow example](https://stackoverflow.com/questions/51656818/benchmarking-matrix-multiplication-performance-c-eigen-is-much-slower-than)
+* Example code main.cpp [StackOverflow example](https://stackoverflow.com/questions/51656818/benchmarking-matrix-multiplication-performance-c-eigen-is-much-slower-than)
 ```
 #include <iostream>
 #include <Dense>
@@ -51,7 +51,7 @@ CLOCKS_PER_SEC * (double) Nloops) << " seconds" <<endl;
 return 0;
 }
 ```
-
+* Run the example code
 ```
 cd ../my_examples
 g++ -I $HOMEDIR/eigen-eigen-323c052e1731/install/include/eigen3/Eigen/ main.cpp -o my_exec -O3
