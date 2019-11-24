@@ -14,6 +14,7 @@
 ### GPU Microarchitectures
 | Micro-architecture | Released | Segment|
 |-|-|-|
+|[[Maxwell (microarchitecture)]] | Apr 2014 | General purpose|
 |[[Pascal (microarchitecture)]] | Apr 2016 | For consumer|
 |[[Volta (microarchitecture)]] | Dec 2017 | For servers and datacenters|
 |[[Turing (microarchitecture)]] | Sep 2018 | General purpose|
@@ -22,8 +23,8 @@
 ### CPU Microarchitectures
 |CPU|Architecture|Launched| Process |
 |-|-|-|-|
-| Denver | [[Armv8.0]]| 2014 ||
-| Carmel | [[Armv8.2]]| 2018| TSMC 12nm|
+| Denver | [[ARMv8.0-A]]| 2014 ||
+| Carmel | [[ARMv8.2-A]]| 2018| TSMC 12nm|
 
 ## See Also
 * [[TensorFlow]]
