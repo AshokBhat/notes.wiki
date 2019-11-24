@@ -11,16 +11,17 @@ cd $WORKDIR
 wget http://bitbucket.org/eigen/eigen/get/3.3.7.tar.bz2
 tar xf 3.3.7.tar.bz2
 ```
+* Setup `$EIGENDIR` (in this case `eigen-eigen-323c052e1731`)
 * Build and install
 ```
-cd $WORKDIR/eigen-eigen-323c052e1731/
+cd $WORKDIR/$EIGENDIR/
 mkdir build install my_examples
 cd build
-cmake -DCMAKE_INSTALL_PREFIX:PATH=$HOMEDIR/eigen-eigen-323c052e1731/install/ ..
+cmake -DCMAKE_INSTALL_PREFIX:PATH=$WORKDIR/$EIGENDIR/install/ ..
 make -j
 make install
 ```
-* Example code `$WORKDIR/<eigendir>/my_examples/main.cpp` from [StackOverflow](https://stackoverflow.com/questions/51656818/benchmarking-matrix-multiplication-performance-c-eigen-is-much-slower-than)
+* Example code `$WORKDIR/$EIGENDIR/my_examples/main.cpp` from [StackOverflow](https://stackoverflow.com/questions/51656818/benchmarking-matrix-multiplication-performance-c-eigen-is-much-slower-than)
 ```
 #include <iostream>
 #include <Dense>
@@ -54,9 +55,8 @@ return 0;
 ```
 * Run the example code
 ```
-cd $WORKDIR/eigen-eigen-323c052e1731/
-cd my_examples
-g++ -I $WORKDIR/eigen-eigen-323c052e1731/install/include/eigen3/Eigen/ main.cpp -o my_exec -O3
+cd $WORKDIR/$EIGENDIR/my_examples
+g++ -I $WORKDIR/$EIGENDIR/install/include/eigen3/Eigen/ main.cpp -o my_exec -O3
 ./my_exec
 ```
 ## See Also 
