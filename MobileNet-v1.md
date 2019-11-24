@@ -1,2 +1,11 @@
 ## About  
-MobileNets-v1 224 (Howard et al.,2017), is built around smaller, depth-wise-separable convolutions to reduce the model complexity and computational burden. MobileNets is a family of models that offer varying compute and accuracy options—we selected the full-width, full-resolution MobileNet-v1-1.0-224. This network reduces the parameters by 6.1x and the operations by 6.8x compared with ResNet-50 v1.5.
+* Built around smaller, depth-wise-separable convolutions
+* Reduced model complexity and computational burden
+
+vs ResNet-50 v1.5
+* Reduces the parameters by 6.1x 
+* Reduces operations by 6.8x
+
+## See also
+* [[ResNet-50]]
+* [[ResNext]]
