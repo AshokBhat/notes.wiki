@@ -13,5 +13,5 @@
 * 5 captions per image
 * 250,000 people with keypoints
 
-## See also
-* [[ImageNet]]
+## Other datasets
+* [[ImageNet]] | [[PASCAL VOC]] | [[COCO]]
