@@ -8,3 +8,4 @@ Since 2010, the ImageNet project runs an annual software contest, the ImageNet L
 
 ## See also
 * [[ILSVRC]]
+* [[COCO]]
