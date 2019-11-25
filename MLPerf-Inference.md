@@ -3,28 +3,28 @@
 
 ## Components  
 * Vision: Image Classification : [[ResNet-50]] v1.5, [[MobileNets]]
-* Vision: Object detection: SSD-RESNET34, SSD-MOBILENET-V1
+* Vision: Object detection: [[SSD]]-RESNET34, [[SSD]]-MOBILENET-V1
 * Language: Machine Translation - GNMT
 
 ## Scenarios and Metrics
-=## Single stream=
+### Single stream
 * Represents one inference query stream with a query sample size of one, reflecting the many client applications where responsiveness is critical.
 * Query generation: Sequential
 * Metric: 90th-percentile latency
 * Examples: Typing Autocomplete, Real-Time AR
-=## Multiple stream =
+### Multiple stream 
 * Applications with a stream of queries, but each query comprises multiple inferences
 * Typical industrial-automation and remote-sensing applications
 * For example, many autonomous vehicles analyze frames from six to eight cameras that stream simultaneously.
 * Query generation: A new query comprising N input samples at a fixed time interval
 * Metric: Number of streams that the system supports while meeting the QoS requirement
-=## Server=
+### Server
 * For online server applications where query arrival is random and latency is important
 * Query generation: Poisson distribution
 * Metric: Queries per second achievable while meeting the QoS requirement
 * Example: Almost every consumer-facing website
 
-=## Offline =
+### Offline
 * Batch-processing applications where all the input data is immediately available and latency is unconstrained.
 * How: All queries at the start (BATCH)
 * Metric: Throughput
