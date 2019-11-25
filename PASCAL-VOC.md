@@ -1,5 +1,5 @@
 ## About 
-### PASCAL VOC project
+### PASCAL VOC(Visual Object Classes) project
 * Provides standardised image data sets for object class recognition
 * Provides a common set of tools for accessing the data sets and annotations
 * Enables evaluation and comparison of different methods 
