@@ -31,11 +31,12 @@
 * Example: Photo Categorization
 
 ## Closed vs Open systems 
-* Closed division - For comparison of different systems
-** Same models, data sets, and quality targets to ensure comparability across wildly different architectures. 
-* Open division - For fostering innovation
-** Innovation in ML systems, algorithms, optimization, and hardware/software co-design. 
-** Same ML task but can change the model architecture and the quality targets
+Closed division - For comparison of different systems
+* Same models, data sets, and quality targets to ensure comparability across wildly different architectures. 
+
+Open division - For fostering innovation
+* Innovation in ML systems, algorithms, optimization, and hardware/software co-design. 
+* Same ML task but can change the model architecture and the quality targets
 
 ## Further information  
 * [[ MLPerf Inference Benchmark Paper | https://edge.seas.harvard.edu/files/edge/files/mlperf_inference.pdf]]
