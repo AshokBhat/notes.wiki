@@ -1,7 +1,7 @@
 ## About
 * From [[AMD]]
 * Foundation for Deep Learning acceleration
-* Support for [[Convolution Neural Network]] acceleration
+* Support for [[Convolutional Neural Network]] acceleration
 * Built to run on top of the [[ROCm]] software stack!
 
 ### Contents of 1.0
