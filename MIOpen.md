@@ -10,7 +10,7 @@
 * Optimized Convolutions including [[Winograd]] and FFT transformations
 * Optimized [[GEMM]]’s for Deep Learning
 * Pooling, [[Softmax]], Activations, Gradient Algorithms Batch Normalization, and LR Normalization
-* MIOpen describes data as 4-D tensors ‒ Tensors 4D NCHW format
+* MIOpen describes data as 4-D tensors ‒ Tensors 4D [[NCHW]] format
 * Support for [[OpenCL]] and HIP enabled frameworks
 * MIOpen Driver enables to testing forward/backward network of any particular layer in MIOpen.
 
