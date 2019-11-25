@@ -2,7 +2,7 @@
 * Inference Benchmark
 
 ## Components  
-* Vision: Image Classification : [[ResNet-50]] v1.5, [[MobileNets]]
+* Vision: Image Classification : [[ResNet-50]] v1.5, MobileNet-v1
 * Vision: Object detection: [[SSD]]-RESNET34, [[SSD]]-MOBILENET-V1
 * Language: Machine Translation - GNMT
 
@@ -40,3 +40,7 @@ Open division - For fostering innovation
 
 ## Further information  
 * [[ MLPerf Inference Benchmark Paper | https://edge.seas.harvard.edu/files/edge/files/mlperf_inference.pdf]]
+
+## See also 
+* [[MLPerf Training]]
+* [[ResNet-50]] | [[MobileNets]] | [[SSD]]
