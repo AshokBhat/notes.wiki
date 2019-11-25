@@ -12,28 +12,12 @@
 
 
 ## Scenarios and Metrics
-### Single stream
-* Represents one inference query stream with a query sample size of one, reflecting the many client applications where responsiveness is critical.
-* Query generation: Sequential
-* Metric: 90th-percentile latency
-* Examples: Typing Autocomplete, Real-Time AR
-### Multiple stream 
-* Applications with a stream of queries, but each query comprises multiple inferences
-* Typical industrial-automation and remote-sensing applications
-* For example, many autonomous vehicles analyze frames from six to eight cameras that stream simultaneously.
-* Query generation: A new query comprising N input samples at a fixed time interval
-* Metric: Number of streams that the system supports while meeting the QoS requirement
-### Server
-* For online server applications where query arrival is random and latency is important
-* Query generation: Poisson distribution
-* Metric: Queries per second achievable while meeting the QoS requirement
-* Example: Almost every consumer-facing website
-
-### Offline
-* Batch-processing applications where all the input data is immediately available and latency is unconstrained.
-* How: All queries at the start (BATCH)
-* Metric: Throughput
-* Example: Photo Categorization
+|Scenario| Query Generation| Metric |Samples/Query| Examples|
+| -- | -- | -- | -- | -- | 
+|Single-Stream (SS) |Sequential| 90th-Percentile Latency| 1 | Typing Autocomplete, Real-Time AR|
+|Multistream (MS) |Arrival Interval With Dropping|Number Of Streams, Subject To Latency Bound |N|Multicamera Driver Assistance, Large-Scale Automation|
+|Server (S) |Poisson Distribution|Queries Per Second Subject To Latency Bound|1| Translation Website|
+|Offline (O) |Batch| Throughput |At Least 24,576| Photo Categorization|
 
 ## Closed vs Open systems 
 Closed division - For comparison of different systems
