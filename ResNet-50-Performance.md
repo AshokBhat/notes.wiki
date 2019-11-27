@@ -19,7 +19,7 @@
 |dividiti | Raspberry Pi 4 (rpi4) | 1,916.65 | Broadcom BCM2711B0   | 1 | None | None | TFLite v1.15.0-rc2
 
 ### Server
-|Server QPS | Processor | Sockets | Accelerator | Num | Software
+|Server QPS | Processor | Sockets | Accelerator | Num | Software|
 |-|-|-|-|-|-|
 |4850.62 | Intel® Xeon® Platinum 9282 Processor | 2 | None | None | PyTorch Caffe2
 |16014.29 | Intel Skylake | 2 | TPU v3 | 4 | TensorFlow, TPU 1.15.dev
@@ -28,14 +28,15 @@
 |60030.57 | Intel(R) Xeon(R) 8268 | 2 | NVIDIA TITAN RTX | 4 | | | TensorRT 6.0, CUDA 10.1, cuDNN 7.6.3
 |103532.10 | Intel(R) Xeon(R) Platinum 8280 CPU @ 2.70GHz | 2 | NVIDIA Tesla T4 | 20 | TensorRT 6.0, CUDA 10.1, cuDNN 7.6.3
 
-###Offline
-|Submitter | Offline | Processor | Num | Accelerator | Num | Software
-|-|-|-|-|-|-|
-|NVIDIA | 2,158.93 | NVIDIA Carmel (ARMv8.2) | 1 | NVIDIA Xavier | 1 | TensorRT 6.0, Jetpack 4.3-DP, CUDA 10.0, cuDNN 7.6.3
-|Alibaba Cloud | 5,540.10 | Intel Xeon Platinum 8163 | 1 | Nvidia Tesla T4 | 1 | TensorRT 6.0, CUDA 10.1, cuDNN 7.6.3
-|Intel | 5,965.62 | Intel® Xeon® Platinum 9282 Processor | 2 | None | None | PyTorch Caffe2
-|Dell EMC | 22,438.00 | Intel(R) Xeon(R) Gold 6154 | 2 | Nvidia T4 | 4 | NGC19.09 TensorRT
-|NVIDIA | 66,250.40 | Intel(R) Xeon(R) 8268 | 2 | NVIDIA TITAN RTX | 4 | TensorRT 6.0, CUDA 10.1, cuDNN 7.6.3
+### Offline
+
+|Submitter | Offline | Processor | Num | Accelerator | Num | Software | 
+|-|-|-|-|-|-|-|
+|NVIDIA | 2,158.93 | NVIDIA Carmel (ARMv8.2) | 1 | NVIDIA Xavier | 1 | TensorRT 6.0, Jetpack 4.3-DP, CUDA 10.0, cuDNN 7.6.3|
+|Alibaba Cloud | 5,540.10 | Intel Xeon Platinum 8163 | 1 | Nvidia Tesla T4 | 1 | TensorRT 6.0, CUDA 10.1, cuDNN 7.6.3|
+|Intel | 5,965.62 | Intel® Xeon® Platinum 9282 Processor | 2 | None | None | PyTorch Caffe2|
+|Dell EMC | 22,438.00 | Intel(R) Xeon(R) Gold 6154 | 2 | Nvidia T4 | 4 | NGC19.09 TensorRT|
+|NVIDIA | 66,250.40 | Intel(R) Xeon(R) 8268 | 2 | NVIDIA TITAN RTX | 4 | TensorRT 6.0, CUDA 10.1, cuDNN 7.6.3|
 
 
 ## See also 
