@@ -21,12 +21,10 @@
 * Foreign passport copy
 * Minors - Parent’s passport copy
 * Surrender certificate (original)
-* Indian passport
+* Indian passport (copy)
 * Adults - Marriage certificate
 * Naturalisation Certificate (Original) along with the copy.
 * Adults - Employer letter (duly signed) letter - job description, mentioning clearly the nature of the job and the post held
-* Original Birth Certificate issued from Indian Municipality or Panchayat
-* School Leaving Certificate (in original)
 
 ## Minor children
 * Marriage Certificate (original and copy) of the parents
