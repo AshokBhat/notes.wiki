@@ -18,15 +18,18 @@
 * Printed application form (Filled via https://ociservices.gov.in)
 * Signed copy of the declaration form
 * Two photographs
-* Foreign passport copy
+* Current Passport copy
+* Indian Origin Proof
+* Previous Indian Passport Copy
 * Minors - Parent’s passport copy
 * Surrender certificate (original)
-* Indian passport (copy)
 * Adults - Marriage certificate
 * Naturalisation Certificate (Original) along with the copy.
 * Adults - Employer letter (duly signed) letter - job description, mentioning clearly the nature of the job and the post held
 
 ## Minor children
+* Parent’s Marriage Certificate
+* Birth Certificate using option Relationship certificate
 * Marriage Certificate (original and copy) of the parents
 * Full version birth certificate of the child (original and copy).
 * Photocopies of the Parent’s passports
