@@ -15,6 +15,8 @@
 ## Fees per application
 * VFS Service fee - £7.44 
 * OCI fees - £194.00
+* If not careful, extra SMS fees will be charged. Needs to be explicitly canceled.
+* Payable via Cash, Debit Card... No credit card
 
 ## Time needed
 * Minimum 4-6 weeks
