@@ -16,3 +16,13 @@
 
 ## Time needed
 * Minimum 4-6 weeks
+
+## Jurisdiction information
+* Applicants wish to submit their applications at any of the two offices in London (Goswell Road and Hounslow), Cardiff and Belfast must select UK- London as Jurisdiction, while filling the OCI Online Application.
+
+* Applicants wish to submit their applications at offices in Birmingham, Leicester, Manchester, Liverpool and Bradford must select UK- Birmingham as Jurisdiction, while filling the OCI Online Application.
+
+## Collection Procedure for OCI Cards and Documents:
+* Delivered by Post/Courier only once approved and ready. 
+* Two options - Provide one self-addressed Special Delivery envelope (Silver Royal Mail Envelope) OR use the courier service offered at the centre.
+
