@@ -14,25 +14,29 @@
 * All photocopies need to be self-attested.
 * Applicants are now required to upload all supporting documents on the application form
 
-## Documents needed
+## Adults (who were previously Indian citizens)
 * Printed application form (Filled via https://ociservices.gov.in)
 * Signed copy of the declaration form
 * Two photographs
 * Current Passport copy
-* Indian Origin Proof
 * Previous Indian Passport Copy
-* Minors - Parent’s passport copy
-* Surrender certificate (original)
-* Adults - Marriage certificate
+* Surrender certificate (original + copy)
+* Marriage certificate
 * Naturalisation Certificate (Original) along with the copy.
-* Adults - Employer letter (duly signed) letter - job description, mentioning clearly the nature of the job and the post held
+* Employer letter (duly signed) letter - job description, mentioning clearly the nature of the job and the post held
 
-## Minor children
+## Under 18 (who were previously Indian citizens)
+* Printed application form (Filled via https://ociservices.gov.in)
+* Signed copy of the declaration form
+* Two photographs
+* Current Passport copy
+* Previous Indian Passport Copy
+* Parent’s passport copy
+* Surrender certificate (original)
 * Parent’s Marriage Certificate
 * Birth Certificate using option Relationship certificate
-* Marriage Certificate (original and copy) of the parents
 * Full version birth certificate of the child (original and copy).
-* Photocopies of the Parent’s passports
+* Naturalisation Certificate (Original) along with the copy.
 * Original consent letter signed by both parent
 * Both parents need to self-attest all the photocopies along with parent’s passport photocopies
 * Signatures - In a box - Left thumb impression for child below 5 years,  > 5 years - write their name or sign. 
