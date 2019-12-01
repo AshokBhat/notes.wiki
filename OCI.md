@@ -12,6 +12,7 @@
 * Originals + A set of photocopies of the originals
 * Originals will be returned once the High Commission of India and its respective Consulates are satisfied with the documents provided. 
 * All photocopies need to be self-attested.
+* Applicants are now required to upload all supporting documents on the application form
 
 ## Documents needed
 * Printed application form (Filled via https://ociservices.gov.in)
