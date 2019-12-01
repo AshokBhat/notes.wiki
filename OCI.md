@@ -18,11 +18,11 @@
 * Printed application form (Filled via https://ociservices.gov.in)
 * Signed copy of the declaration form
 * Two photographs
-* Current Passport copy
-* Previous Indian Passport Copy
+* Current Passport (copy)
+* Previous Indian Passport (original + copy)
 * Surrender certificate (original + copy)
-* Marriage certificate
-* Naturalisation Certificate (Original) along with the copy.
+* Marriage certificate (original + copy)
+* Naturalisation Certificate (original + copy)
 * Employer letter (duly signed) letter - job description, mentioning clearly the nature of the job and the post held
 
 ## Under 18 (who were previously Indian citizens)
@@ -30,18 +30,22 @@
 * Signed copy of the declaration form
 * Two photographs
 * Current Passport copy
-* Previous Indian Passport Copy
+* Previous Indian Passport (original + copy)
 * Parent’s passport copy
-* Surrender certificate (original)
-* Parent’s Marriage Certificate
+* Surrender certificate (original + copy)
+* Parent’s Marriage Certificate (original + copy)
 * Birth Certificate using option Relationship certificate
-* Full version birth certificate of the child (original and copy).
-* Naturalisation Certificate (Original) along with the copy.
+* Full version birth certificate of the child (original + copy)
+* Naturalisation Certificate (original + copy)
 * Original consent letter signed by both parent
-* Both parents need to self-attest all the photocopies along with parent’s passport photocopies
-* Signatures - In a box - Left thumb impression for child below 5 years,  > 5 years - write their name or sign. 
+* Signatures - Left thumb impression for child below 5 years,  name or sign for child above 5 years
 * Signature/thumb impression - Part B of the application form 
 * Parents signature in part ‘B’ 
+
+## Attestation of copies
+* Adult - Selt attested
+* Under 18 - Both parents need to self-attest all the photocopies
+
 
 ## Fees per application
 * VFS Service fee - £7.44 
