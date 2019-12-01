@@ -34,7 +34,7 @@
 * Photocopies of the Parent’s passports
 * Original consent letter signed by both parent
 * Both parents need to self-attest all the photocopies along with parent’s passport photocopies
-* Signatures - In a box - Thumb impression (right hand in case of a boy) for child below 5 years,  > 5 years - write their name or sign. 
+* Signatures - In a box - Left thumb impression for child below 5 years,  > 5 years - write their name or sign. 
 * Signature/thumb impression - Part B of the application form 
 * Parents signature in part ‘B’ 
 
