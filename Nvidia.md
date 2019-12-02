@@ -27,4 +27,4 @@
 | Carmel | [[ARMv8.2-A]]| 2018| TSMC 12nm|
 
 ## Other hardware companies
-* [[Intel]] | [[AMD]] | [[Arm]] 
+* [[Intel]] | [[AMD]] | [[Arm]] | [[NVIDIA]]
