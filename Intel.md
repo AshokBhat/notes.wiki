@@ -19,4 +19,4 @@
 ![Process Roadmap](https://images.anandtech.com/doci/14314/intel-process-roadmap_575px.png)
 
 ## Other hardware companies
-* [[Intel]] | [[AMD]] | [[Arm]] 
+* [[Intel]] | [[AMD]] | [[Arm]] | [[NVIDIA]]
