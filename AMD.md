@@ -1,6 +1,4 @@
 ## About
 
 ## See Also
-* [[Intel]]
-* [[Arm]]
-* [[Nvidia]]
+* [[Intel]] | [[AMD]] | [[Arm]] | [[NVIDIA]]
