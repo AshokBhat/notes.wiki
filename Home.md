@@ -5,7 +5,7 @@
 * Image classification: [[ResNet-50]], [[VGG]]16, [[Inception v3]], [[MobileNets]], [[AlexNet]], [[ResNeXt]]
 * NLP: [[BERT]]
 * [[MLPerf]] - [[MLPerf Inference]], [[MLPerf Training]]
-* Data sets - [[MNIST database]], [[ImageNet]]
+* Data sets - [[MNIST database]], [[ImageNet]], [[COCO]], [[PASCAL VOC]]
 
 ### ML hardware companies
 * CPU : [[Intel]], [[Arm]], [[AMD]]
