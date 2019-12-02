@@ -28,3 +28,6 @@
 
 ## See Also
 * [[TensorFlow]]
+
+## Other hardware companies
+* [[Intel]] | [[AMD]] | [[Arm]] 
