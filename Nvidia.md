@@ -26,8 +26,5 @@
 | Denver | [[ARMv8.0-A]]| 2014 ||
 | Carmel | [[ARMv8.2-A]]| 2018| TSMC 12nm|
 
-## See Also
-* [[TensorFlow]]
-
 ## Other hardware companies
 * [[Intel]] | [[AMD]] | [[Arm]] 
