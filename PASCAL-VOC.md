@@ -6,5 +6,5 @@
 * Ran challenges evaluating performance on object class recognition (from 2005-2012, now finished)
 ### Pascal VOC data sets
 * Data sets from the VOC challenges are available
-## Other data sets
-* [[ImageNet]] | [[PASCAL VOC]] | [[COCO]]
+## Other datasets
+* [[ImageNet]] | [[PASCAL VOC]] | [[COCO]] | [[MNIST database]]
