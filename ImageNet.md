@@ -9,4 +9,4 @@ Since 2010, the ImageNet project runs an annual software contest, the ImageNet L
 ## See also
 * [[ILSVRC]]
 ## Other datasets
-* [[ImageNet]] | [[PASCAL VOC]] | [[COCO]]
+* [[ImageNet]] | [[PASCAL VOC]] | [[COCO]] | [[MNIST database]]
