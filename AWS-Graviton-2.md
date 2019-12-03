@@ -1,3 +1,25 @@
+### M5g vs A1
+| Area | Graviton A1 | Graviton 2|
+|-|-|-|
+|Instances|a1|m6g, c6g, r6g|
+|vCPUs|16|64|
+|Process|16nm|7nm|
+|Transistors|~5 billion|~30 billion|
+|Core|Cortex A72|Neoverse N1|
+|Memory channels||8 DDR4-3200 channels|
+|L2 cache per core | | 1MB|
+|L3 cache| | 32MB|
+
+### Performance comparison
+| Area | Graviton A1 | Graviton 2|
+|-|-|-|
+| Overall|1x|7x|
+|Per Core|1x|2x|
+|Memory|1x|5x||
+
+
+
+
 ### Graviton series
 ![AWS Graviton](https://zdnet3.cbsistatic.com/hub/i/2019/11/30/409055f2-7b8c-4fad-9eea-9c1722533f23/bc28fb5ae4deebc398beab60facdef3e/aws-gravitron-4.png)
 ### SPEC CPU 2017 
