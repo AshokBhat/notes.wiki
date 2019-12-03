@@ -1,0 +1,6 @@
+### Graviton series
+![AWS Graviton](https://zdnet3.cbsistatic.com/hub/i/2019/11/30/409055f2-7b8c-4fad-9eea-9c1722533f23/bc28fb5ae4deebc398beab60facdef3e/aws-gravitron-4.png)
+### Performance
+![SPEC CPU 2017](https://zdnet1.cbsistatic.com/hub/i/2019/11/30/3d951e9e-d550-4fb0-8ea4-dd74ee8627e6/17ba97951b8e4876f35ebadf1d31e10d/aws-graviton-spec1.png)
+## See also
+* Hardware - [[Arm]] | [[Intel]] | [[AMD]]
