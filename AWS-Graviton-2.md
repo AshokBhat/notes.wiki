@@ -1,3 +1,7 @@
+## About
+* Second generation Graviton processor
+* Target segments
+> "We're going big for our customers and our internal workloads," said Raj Pai, vice president of AWS EC2.
 ## Graviton 1 vs 2
 | Area | Graviton A1 | Graviton 2|
 |-|-|-|
