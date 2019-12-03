@@ -1,4 +1,4 @@
-### M5g vs A1
+## Graviton 1 vs 2
 | Area | Graviton A1 | Graviton 2|
 |-|-|-|
 |Instances|a1|m6g, c6g, r6g|
