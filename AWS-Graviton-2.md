@@ -9,7 +9,7 @@
 |Memory channels||8 DDR4-3200 channels|
 |L2 cache per core | | 1MB|
 |L3 cache| | 32MB|
-
+|PCIe lanes| | 64 PCIe4 |
 ### Performance comparison
 | Area | Graviton A1 | Graviton 2|
 |-|-|-|
