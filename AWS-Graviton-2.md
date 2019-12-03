@@ -10,6 +10,10 @@
 |L2 cache per core | | 1MB|
 |L3 cache| | 32MB|
 |PCIe lanes| | 64 PCIe4 |
+|EBS bandwidth||18Gbps|
+|Networking bandwidth||25Gbps |
+|Memory||up to 512GB|
+
 ### Performance comparison
 | Area | Graviton A1 | Graviton 2|
 |-|-|-|
@@ -18,6 +22,7 @@
 |Memory|1x|5x||
 
 
+## EC2 instances
 
 
 ### Graviton series
