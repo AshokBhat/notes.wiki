@@ -3,6 +3,8 @@
 
 ### Target segments
 > "We're going big for our customers and our internal workloads," said Raj Pai, vice president of AWS EC2.
+
+> Ed Hunter, Director of Performance and operating systems at Netflix. “We tested the new M6g instances using industry standard LMbench and certain Java benchmarks and saw up to 50% improvement over M5 instances. We’re excited about the introduction of AWS Graviton2-based Amazon EC2 instances.”
 ### Graviton 1 vs 2 Specification
 | Area | Graviton A1 | Graviton 2|
 |-|-|-|
@@ -12,12 +14,12 @@
 |Transistors|~5 billion|~30 billion|
 |Core|Cortex A72|Neoverse N1|
 |Memory channels||8 DDR4-3200 channels|
-|L2 cache per core | | 1MB|
+|L2 cache per core |0.5MB? | 1MB|
 |L3 cache| | 32MB|
 |PCIe lanes| | 64 PCIe4 |
-|EBS bandwidth||18Gbps|
-|Networking bandwidth||25Gbps |
-|Memory||up to 512GB|
+|EBS bandwidth|3.5Gbps|18Gbps|
+|Networking bandwidth|10Gbps|25Gbps |
+|Memory| up to 32GB |up to 512GB|
 
 ### Performance comparison
 | Area | Graviton A1 | Graviton 2|
