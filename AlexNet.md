@@ -12,7 +12,8 @@ Showed that
 * Computationally expensive
 * Feasible due to the utilization of graphics processing units (GPUs) during training
 
+### Network
+![AlexNet CNN layers](jeremyjordan.me/content/images/2018/04/AlexNet-CNN-architecture-layers.png)
+
 ## See also
-* [[ResNet-50]]
-* [[Inception v3]]
-* [[VGG]]
+* [[ResNet-50]] | [[Inception v3]] | [[VGG]] | [[AlexNet]]
