@@ -3,5 +3,4 @@
 ## Illustration
 * TBD
 ## See also
-* [[Unsupervised learning]]
-* [[Reinforcement learning]]
+* [[Supervised Learning]] | [[Unsupervised Learning]] | [[Reinforcement learning]]
