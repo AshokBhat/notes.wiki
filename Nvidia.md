@@ -8,6 +8,17 @@
 * Tegra, a SoC series for mobile devices
 * [[Tesla|NVidia Tesla]], GPGPU for high-end image generation applications in professional and scientific fields
 
+### Revenue per segment
+Nov 2019 - Quarterly update
+
+|Segment | Revenue | Trend (yoy)|
+|-|-|-|
+|Overall|$2.56 billion|-8%|
+|Gaming|$1.66 billion|-6%|
+|Data center|$726 million|-8%|
+|Professional Visualisation Segment |$324 million|+6%|
+|Automotive|$162 million||
+
 ### Development boards
 * [[NVIDIA Jetson]] - For embedded segments
 
