@@ -5,5 +5,4 @@
 ![](https://miro.medium.com/max/624/1*qc2AIj9eqdHq7QQBjFho7A.png)
 
 ## See also
-* [[Supervised learning]]
-* [[Unsupervised learning]]
+* * [[Supervised Learning]] | [[Unsupervised Learning]] | [[Reinforcement learning]]
