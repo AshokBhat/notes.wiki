@@ -5,6 +5,7 @@
 * For accelerating [[convolutional neural network]] on x86
 * Four new instructions
 * First available in Cascade Lake series for servers
+
 |Instruction | Description|
 |-|-|
 |VPDPBUSD|Multiply and add unsigned and signed bytes|
