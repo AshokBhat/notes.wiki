@@ -6,4 +6,4 @@
 * Cluster Analysis
 
 ### See also
-* [[Supervised Learning]] | [[Reinforced Learning]]
+* [[Supervised Learning]] | [[Unsupervised Learning]] | [[Reinforcement learning]]
