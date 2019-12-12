@@ -1,8 +1,8 @@
 ## About  
-* Inference Benchmark
+* Training Benchmark
 
 ## Further information  
-* [[ MLPerf Inference Benchmark Paper | https://edge.seas.harvard.edu/files/edge/files/mlperf_inference.pdf]]
+* [[ MLPerf Training Benchmark Paper | https://arxiv.org/pdf/1910.01500.pdf]]
 
 ## See also 
 * [[MLPerf Inference]]
