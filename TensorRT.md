@@ -1,5 +1,5 @@
-##About TensorRT
-TensorRT is a high-performance neural network inference optimizer and runtime engine for production deployment. 
+## About
+* A high-performance neural network inference optimizer and runtime engine for production deployment. 
 ## Contents
 * A C++ library with Python and C++ API
 * Facilitates high-performance inference on NVIDIA graphics processing units (GPUs). 
@@ -9,7 +9,7 @@ TensorRT is a high-performance neural network inference optimizer and runtime en
 * As a part of [[TensorFlow]], which has have integrated TensorRT
 * As a library within a user application. 
 
-##TensorFlow with TensorRT (TF-TRT)
+## TensorFlow with TensorRT (TF-TRT)
 
 [[TensorFlow]] with TensorRT (TF-TRT) optimizations
 * Layers with unused output are eliminated
