@@ -1,9 +1,9 @@
 ## About
 * A high-performance neural network inference optimizer and runtime engine for production deployment. 
 ## Contents
-* A C++ library with Python and C++ API
-* Facilitates high-performance inference on NVIDIA graphics processing units (GPUs). 
-* Designed to work in a complementary fashion with training frameworks such as [[TensorFlow]], MXNet, etc
+* A C++ library with [[Python]] and C++ API
+* Facilitates high-performance inference on [[NVIDIA]] graphics processing units (GPUs). 
+* Designed to work in a complementary fashion with training frameworks such as [[TensorFlow]], [[MXNet]], etc
 
 ## Usage
 * As a part of [[TensorFlow]], which has have integrated TensorRT
