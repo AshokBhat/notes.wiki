@@ -12,6 +12,9 @@
 * Latest: 19.10 ("Eoan Ermine")
 * LTS: 18.04 LTS ("Bionic Beaver")
 
+## Support status
+![Release support](https://assets.ubuntu.com/v1/ac31b45e-release-chart-desktop-big.png)
+
 ## See also
 * [[Canonical]]
 * [[RHEL]]
