@@ -4,8 +4,5 @@
 * [[Ubuntu]]
 
 ## See also
-* [[RHEL]]
-* [[OpenSUSE]]
-* [[SLES]]
-* [[Ubuntu]]
-* [[CentOS]]
+* [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[Ubuntu]]
+* [[Red Hat]] | [[SUSE]] | [[Canonical]] | [[Amazon]]

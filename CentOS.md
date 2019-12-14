@@ -13,5 +13,5 @@
 * [[Amazon Linux 2]]
 
 ## See also
-* [[Red Hat]] 
-* [[RHEL]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[CentOS]] | [[Ubuntu]] | [[Amazon Linux 2]]
+* [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[Ubuntu]]
+* [[Red Hat]] | [[SUSE]] | [[Canonical]] | [[Amazon]]
