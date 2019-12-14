@@ -1,7 +1,7 @@
 ## About
 * Pronounced as uu-BUUN-too
 * Linux distribution based on [[Debian]]
-* Three editions: Desktop, Server,] and Core] (for [[IoT]] devices and robots)
+* Three editions: Desktop, Server, and Core (for [[IoT]] devices and robots)
 * Popular operating system for cloud computing
 
 ## Release cycle
