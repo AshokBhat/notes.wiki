@@ -16,6 +16,5 @@
 * Unstable rolling development codebase for Tumbleweed
 
 ## See also
-* [[CentOS]]
-* [[Debian]]
-* [[Ubuntu]]
+* [[SUSE]] 
+* [[RHEL]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[CentOS]] | [[Ubuntu]] | [[Amazon Linux 2]]
