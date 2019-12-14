@@ -1,7 +1,7 @@
 ## About
 * Free community-supported Linux distribution
 * Compatible with [[Red Hat Enterprise Linux (RHEL) | RHEL]]
-* Part of [[Red Hat]], but independent under a new CentOS governing board
+* Part of [[Red Hat]], but independent under a CentOS governing board
 
 ## Releases
 ### CentOS 8.0-1905
@@ -13,7 +13,5 @@
 * [[Amazon Linux 2]]
 
 ## See also
-* [[Ubuntu]]
-* [[OpenSUSE]]
-* [[Debian]]
-* [[Amazon Linux 2]]
+* [[Red Hat]] 
+* [[RHEL]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[CentOS]] | [[Ubuntu]] | [[Amazon Linux 2]]
