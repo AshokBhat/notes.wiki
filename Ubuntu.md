@@ -17,4 +17,4 @@
 
 ## See also
 * [[Canonical]] 
-* [[RHEL]] | [[OpenSUSE]] | [[SLES]] | [[Debian]]
+* [[RHEL]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[CentOS]]
