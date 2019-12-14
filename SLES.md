@@ -7,7 +7,6 @@
 * Minor versions (called "Service Packs") are released about every 12 months
 
 ## See also
-* [[RHEL]]
-* [[CentOS]]
-* [[OpenSUSE]]
-* [[Ubuntu]]
+* [[SUSE]] | [[Red Hat]] | [[Canonical]] | [[Amazon]]
+* [[RHEL]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[CentOS]] | [[Ubuntu]] | [[Amazon Linux 2]]
+
