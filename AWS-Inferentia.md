@@ -5,4 +5,4 @@
 * Multiple ML frameworks: [[TensorFlow]], [[MXNet]], [[PyTorch]], [[ONNX]]
 ## See Also 
 * [[Groq]] | [[Habana Labs]] | [[Graphcore]]
-* Google [[Tensor Processing Unit | TPU]]
+* Google [[TPU|Tensor Processing Unit]]
