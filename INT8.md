@@ -1,5 +1,5 @@
 ## About
-* 8-bit fixed-point format
+* 8-bit integer type
 
 ### Comparison
 ![](https://cloud.google.com/tpu/docs/images/bfloat16.png)
