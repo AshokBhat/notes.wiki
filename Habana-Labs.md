@@ -1,6 +1,6 @@
 ## About 
 * AI Processor company founded in 2016
-* Acquired by Intel in 2019 Dec for $2 billion
+* Acquired by [[Intel]] in 2019 Dec for $2 billion
 ### Gaudi - For Training
 * [[ResNet-50]] training: A single card dissipating 140 Watts, delivers 1,650 images/second training throughput.
 ### Goya - For Inference
