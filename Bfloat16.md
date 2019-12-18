@@ -8,5 +8,4 @@
 * By [[Intel]], [[Arm]], [[NVIDIA]] and [[Google]] [[TPU|Tensor Processing Unit]]
 
 ## See Also 
-* [[FP16]]
-* [[FP32]]
+* [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
