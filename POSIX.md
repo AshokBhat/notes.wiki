@@ -9,7 +9,7 @@
 * Utility interfaces
 * ...
 
-## OS stutus
+## OS status
 ### POSIX-certified
 * macOS (since 10.5 Leopard)
 * Solaris
