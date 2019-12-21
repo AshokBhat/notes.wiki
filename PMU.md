@@ -19,6 +19,15 @@
 * `sched`: tracing/measuring of scheduler actions and latencies
 * `list`: list available events
 
+## LTTng
+* Linux Trace Toolkit Next Generation (LTTng)
+* System software package for correlated tracing of kernel, applications and libraries
 
 ## OProfile
 * Most commonly used performance counter profiling tools on Linux
+* Profiles everything running on the Linux system, including hard-to-profile programs such as interrupt handlers and the kernel itself.	
+* Sampling profiler for Linux that counts cache misses, stalls, memory fetches, etc
+
+## PAPI
+* Performance Application Programming Interface (PAPI)
+* Library for hardware performance counters on modern microprocessors
