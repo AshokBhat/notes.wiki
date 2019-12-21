@@ -5,6 +5,20 @@
 ## Release cycle
 * Major versions are released at an interval of 3–4 years
 * Minor versions (called "Service Packs") are released about every 12 months
+## SLES support
+|Service Pack Release|    FCS Date|    General Ends|    LTSS Ends|
+|-|-|-|-|
+|SLES 12 |27 Oct 2014 |30 June 2016    |01 July 2019|
+|SLES 12 SP1 |15 Dec 2015 |31 May 2017 |31 May 2020|
+|SLES 12 SP2 |08 Nov 2016 |31 Mar 2018 |31 Mar 2021|
+|SLES 12 SP3 |07 Sep 2017 |30 Jun 2019 |30 Jun 2022|
+|SLES 12 SP4 |12 Dec 2018 |30 Jun 2020 |30 Jun 2023|
+|SLES 12 SP5 |09 Dec 2019 |31 Oct 2024 |31 Oct 2027|
+
+|Service Pack Release|    FCS Date|    General Ends|    LTSS Ends|
+|-|-|-|-|
+|SLES 15 |16 Jul 2018 |31 Dec 2019 |31 Dec 2022|
+|SLES 15 SP1 |24 Jun 2019 |6 months after SLES 15 SP2 release  |TBD|
 
 ## See also
 * [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[Ubuntu]]
