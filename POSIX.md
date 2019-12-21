@@ -1,7 +1,7 @@
 ## About
 * Portable Operating System Interface (POSIX)
-* by the IEEE Computer Society 
-* Family of standards for maintaining compatibility between UNIX like operating systems 
+* Family of standards by the IEEE Computer Society 
+* For maintaining compatibility between UNIX like operating systems 
 
 ## Contents
 * Application programming interface (API)
