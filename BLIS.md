@@ -2,7 +2,5 @@
 * [[BLAS]]-like Library Instantiation Software
 
 ## See also
-* [[OpenBLAS]]
-* [[Eigen]]
-* [[MKL]]
+* [[Eigen]] | [[BLIS]] | [[MKL]] | [[OpenBLAS]]
 * [[BLAS]]

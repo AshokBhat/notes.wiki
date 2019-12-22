@@ -2,4 +2,5 @@
 * Dense Convolutional Network
 
 ## See also
-* [[ResNets]] | [[MobileNets]] | [[AlexNet]] | [[VGG]]
+* [[ResNet-50]] | [[Inception v3]] | [[VGG]] | [[AlexNet]] | [[ResNext]]
+* [[MobileNets]] | [[DenseNet]]
