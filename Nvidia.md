@@ -7,6 +7,7 @@
 * NVS, multi-display business graphics solution
 * Tegra, a SoC series for mobile devices
 * [[Tesla|NVidia Tesla]], GPGPU for high-end image generation applications in professional and scientific fields
+* Nvidia DGX - Nvidia produced servers and workstations - GPGPU to accelerate deep learning applications
 
 ### Revenue per segment
 Nov 2019 - Quarterly update
