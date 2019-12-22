@@ -19,8 +19,9 @@
 |[[DenseNet-250]]|201||||15.3 million|
 |[[DenseNet-190]]|201||||40 million|
 
+![Top-1 chart](https://www.topbots.com/wp-content/uploads/2017/03/cnn_accuracy_comparison_600px_web.png)
 ![Complexity](https://www.topbots.com/wp-content/uploads/2017/03/cnn_operations_600px_web.png)
 
 ## See Also 
-* [[ResNet-50]] | [[AlexNet]] | [[VGG]]16 
+* [[ResNet-50]] | [[Inception v3]] | [[VGG]] | [[AlexNet]] | [[ResNext]]
 * [[Recurrent neural network]]
