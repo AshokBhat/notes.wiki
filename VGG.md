@@ -19,8 +19,6 @@ Built using:
 * Total 16 layers
 
 ##  See also 
-* [[ResNet-50]]
-* [[AlexNet]]
-* [[Inception v3]]
+* [[ResNet-50]] | [[Inception v3]] | [[VGG]] | [[AlexNet]] | [[ResNext]]
 * [[MobileNets]]
 

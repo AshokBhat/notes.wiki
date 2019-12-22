@@ -16,4 +16,4 @@ Loss is computed via [[Softmax]].
 * Based on paper "Rethinking the Inception Architecture for Computer Vision" by Szegedy, et. al.
 
 ## See also
-* [[ResNet-50]]
+* [[ResNet-50]] | [[Inception v3]] | [[VGG]] | [[AlexNet]] | [[ResNext]]
