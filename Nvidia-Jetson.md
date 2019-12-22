@@ -11,5 +11,8 @@
 | Jetson AGX Xavier | Xavier | 8-core Carmel|512-Core Volta|2018|
 | Jetson Nano | Tegra X1 |4xA57 |128-core Maxwell|2019|
 | Jetson Xavier NX|Xavier|6-core Carmel|384-core Volta|2020|
+
 ## See also
-* [[Nvidia]]
+* [[Nvidia]] | [[AMD]] | [[Intel]]
+* [[Nvidia DGX]] | [[Nvidia Jetson]] | [[Nvidia Tesla]]
+* [[CUDA]] | [[OpenCL]]

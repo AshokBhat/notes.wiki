@@ -21,7 +21,7 @@ Nov 2019 - Quarterly update
 |Automotive|$162 million||
 
 ### Development boards
-* [[NVIDIA Jetson]] - For embedded segments
+* [[Nvidia Jetson]] - For embedded segments
 
 ### GPU Microarchitectures
 | Micro-architecture | Released | Segment|
@@ -40,3 +40,4 @@ Nov 2019 - Quarterly update
 
 ## Other hardware companies
 * [[Intel]] | [[AMD]] | [[Arm]] | [[NVIDIA]]
+* [[Nvidia DGX]] | [[Nvidia Jetson]] | [[Nvidia Tesla]]

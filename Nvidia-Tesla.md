@@ -12,7 +12,6 @@
 | Tesla K80 for PCIe| Kepler| 4992| | 8.3 TFLOPS |300 W|
 
 ## See also
-* [[NVIDIA]]
-* [[NVIDIA Jetson]]
-* [[CUDA]]
 * [[AMD Radeon Instinct]]
+* [[Nvidia DGX]] | [[Nvidia Jetson]] | [[Nvidia Tesla]]
+* [[CUDA]] | [[OpenCL]]

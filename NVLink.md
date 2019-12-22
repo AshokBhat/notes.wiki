@@ -4,6 +4,7 @@
 * Between CPUs and GPUs and solely between GPUs
 * Proprietary 
 * Developed by [[Nvidia]]
+
 ### Performance
 |Interconnect|Transfer Rate|Eff. Payload Rate per Lane per Direction|
 |-|-|-|
@@ -14,5 +15,7 @@
 |PCIe 5.0    |32 GT/s|~4 GB/s |
 |NVLink 1.0  |20 GT/s|~2.5 GB/s|   
 |NVLink 2.0  |25 GT/s|~3.125 GB/s| 
+
 ## See also
 * [[PCIe]]
+* [[Nvidia DGX]] | [[Nvidia Jetson]] | [[Nvidia Tesla]]
