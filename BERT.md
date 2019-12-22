@@ -1,9 +1,11 @@
 ## About
-* Stands for **B**idirectional **E**ncoder **R**epresentations from **T**ransformers
-* A new method of pre-training language representations
-* Technique for NLP pre-training developed by Google
-* Created and published in 2018 by Jacob Devlin and Ming-Wei Chang from Google
-* Obtains state-of-the-art results on a wide array of [[Natural Language Processing]] (NLP) tasks
+* `B`idirectional `E`ncoder `R`epresentations from `T`ransformers (BERT)
+* Neural network-based technique for [[Natural Language Processing]] (NLP) pre-training
+* Open-sourced in 2018 by [[Google]]
+
+## Deployements
+* Google - better discern the context of words in search queries
+* [[Microsoft]] - `Bing` has been using `BERT` to improve the quality of search results since April 2019
 
 ## See more 
 * [Google Research BERT Repo](https://github.com/google-research/bert)
