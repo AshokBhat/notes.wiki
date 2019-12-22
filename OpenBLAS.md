@@ -2,12 +2,16 @@
 * Open source implementation of the [[BLAS]] API with many hand-crafted optimizations for specific processor types
 
 ## Releases
-* 3.15.0 - (12 April 2019)
-* 3.14.0 - ( 9 October 2018)
-* 3.13.0 - (15 June 2017)
-* 3.12.0 - (20 October 2016)
-* 3.11.0 - (22 September 2015)
-* 3.10.1 - (25 November 2014)
+* v0.3.7 - Aug 11, 2019
+* v0.3.6 - Apr 29, 2019
+* v0.3.5 - Dec 31, 2018
+* v0.3.4 - Dec 2, 2018
+* v0.3.3 - Aug 30, 2018
+* v0.3.2 - Jul 30, 2018
+* v0.3.1 - Jul 1, 2018  
+* v0.3.0 - May 23, 2018 
+* v0.2.20 - Jul 24, 2017 
+* v0.2.19 - Sep 1, 2016  
 
 ## See also
 * [[Eigen]] | [[BLIS]] | [[MKL]] | [[OpenBLAS]]
