@@ -1,7 +1,6 @@
 ||DGX-2|DGX-1| DGX-1|
 |-|-|-|-|
 |GPU|16x Tesla V100 |8x Tesla V100| 8x Tesla P100|
-|GPU Memory| 512 GB total|256 GB total|128 GB total|
 |Performance| 2 petaFLOPS|1 petaFLOPS|170 teraFLOPS|
 |CUDA Cores| 81920|40960|28672|
 |Tensor Cores| 10240|5120||
