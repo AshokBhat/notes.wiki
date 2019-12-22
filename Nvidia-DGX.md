@@ -1,6 +1,6 @@
 ## About
 * [[NVIDIA]] produced server line
-* GPGPU for machine learning
+* [[GPGPU]] for [[machine learning]]
 ## Configuration
 ||DGX-2|DGX-1 (gen2)| DGX-1 (gen1)|
 |-|-|-|-|
