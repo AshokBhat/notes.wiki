@@ -21,5 +21,4 @@
 |PCIe 5.0    |2019|32 GT/s|~4 GB/s |
 
 ## See also
-* [[PCIe]] | [[NVLink]]
-
+* [[PCIe]] | [[NVLink]] | [[Infiniband]]

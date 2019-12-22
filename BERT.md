@@ -1,5 +1,5 @@
 ## About
-* `B`idirectional `E`ncoder `R`epresentations from `T`ransformers (BERT)
+* Bidirectional Encoder Representations from Transformers (BERT)
 * Neural network-based technique for [[Natural Language Processing]] (NLP) pre-training
 * Open-sourced in 2018 by [[Google]]
 
