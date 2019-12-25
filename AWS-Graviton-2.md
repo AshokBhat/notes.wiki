@@ -40,4 +40,7 @@
 ### Machine Learning
 ![ML](https://zdnet3.cbsistatic.com/hub/i/2019/11/30/907edb6a-fc9b-4629-9ef2-29ba30a784c1/804e95f2459dd42460353d4d3482a12d/aws-graviton-spec-5.png)
 ## See also
-* Hardware - [[Arm]] | [[Intel]] | [[AMD]]
+* [[Arm]] | [[Intel]] | [[AMD]]
+* [[AWS SageMaker]] | [[AWS Lambda]]
+* [[AWS EC2]] | [[AWS Elastic Inference]]
+* [[AWS Graviton 2]] | [[AWS Inferentia]]

@@ -22,4 +22,4 @@
 
 ## See also
 * [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[Ubuntu]]
-* [[Red Hat]] | [[SUSE]] | [[Canonical]] | [[Amazon]]
+* [[Red Hat]] | [[SUSE]] | [[Canonical]] | [[AWS]]

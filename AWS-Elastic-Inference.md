@@ -1,4 +1,3 @@
-
 ## AWS Elastic Inference
 * Pay only for the accelerator hours you use. 
 * No upfront costs or minimum fees. 
@@ -16,4 +15,6 @@
 |eia1.xlarge|4|32|4GB|
 
 ## See also
-* [[AWS SageMaker]]
+* [[AWS SageMaker]] | [[AWS Lambda]]
+* [[AWS EC2]] | [[AWS Elastic Inference]]
+* [[AWS Graviton 2]] | [[AWS Inferentia]]

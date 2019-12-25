@@ -23,3 +23,7 @@ Amazon has their own [[Linux distribution]] [[Amazon Linux 2]] based on [[Red Ha
 * '''Paid''': a for-pay AMI that is registered with Amazon DevPay and can be used by anyone who subscribes for it. DevPay allows developers to mark-up Amazon's usage fees and optionally add monthly subscription fees.
 * '''Shared''': a private AMI that can only be used by Amazon EC2 users who are allowed access to it by the developer.
 
+## See also
+* [[AWS SageMaker]] | [[AWS Lambda]]
+* [[AWS EC2]] | [[AWS Elastic Inference]]
+* [[AWS Graviton 2]] | [[AWS Inferentia]]
