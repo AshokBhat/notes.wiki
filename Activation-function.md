@@ -8,7 +8,5 @@ Transforms the summed weighted input from the node into the activation of the no
 * Linear Activation Function : Linear function like f(x) = x, graph is a line
 * Non-linear Activation Function: Graph is not a line. 
 
-
-
 ## See also
-* [[Softmax]]
+* [[Softmax]] | [[ReLU]]

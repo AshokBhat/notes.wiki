@@ -6,4 +6,6 @@
 ## Usage  
 * Deep learning classification
 
+## Illustration
+![Softmax Layer](https://developers.google.com/machine-learning/crash-course/images/SoftmaxLayer.svg)
 

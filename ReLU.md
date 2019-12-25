@@ -9,5 +9,7 @@
 * f(z) = z, if z >=0 
 ## Illustration
 ![](http://www.ashukumar27.io/assets/relu.png)
+
 ## See also
-* [[Activation function]]
+* [[Activation function]] 
+* [[SoftMax]]
