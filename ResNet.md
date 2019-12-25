@@ -1,17 +1,10 @@
 ## About
 * A [[convolutional neural network]]
-* Trained on more than a million images from the [[ImageNet]] database
-* [[Resnet-50]] achieved a top-5 error rate of 3.57% in 2015 which beats human-level performance on [[ImageNet]] dataset
+* Winner of 2015 ILSVRC classification
+* Achieved a top-5 error rate of 3.57% in 2015 which beats human-level performance on [[ImageNet]] dataset
 
 ### Variants
-* Resnet-18
-* Resnet-34
-* [[Resnet-50]]
-* Resnet-101
-* Resnet-152
-
-### Performance
-* [[ResNet-50 Performance]]
+* Resnet-18 | Resnet-34 | [[Resnet-50]] | Resnet-101 | Resnet-152
 
 ## Paper
 * Title - Deep Residual Learning for Image Recognition
@@ -28,3 +21,4 @@
 ## See also
 * [[ResNet]] | [[Inception]] | [[VGG]] | [[AlexNet]] | [[DenseNet]] | [[MobileNets]]
 * [[ResNext]]
+* [[ResNet-50 Performance]]
