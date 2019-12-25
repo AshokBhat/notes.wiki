@@ -13,10 +13,5 @@ Sources:
 * [Marvell lays out Arm server roadmap](https://fuse.wikichip.org/news/2956/marvell-lays-out-arm-server-roadmap/)
 
 ## See also
-* [[NVIDIA]]
-* [[Ampere computing]]
-* [[Huawei]]
-* [[Fujitsu]]
-* [[Intel]]
-* [[AMD]]
-* [[Arm]]
+* x86 CPU : [[Intel]] | [[AMD]]
+* [[Arm]] CPU: [[AWS]] | [[Marvell Technology Group]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere Computing]]

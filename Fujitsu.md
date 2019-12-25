@@ -2,10 +2,5 @@
 * Fujitsu
 
 ## See also
-* [[NVIDIA]]
-* [[Ampere computing]]
-* [[Huawei]]
-* [[Marvell Technology Group]]
-* [[Intel]]
-* [[AMD]]
-* [[Arm]]
+* x86 CPU : [[Intel]] | [[AMD]]
+* [[Arm]] CPU: [[AWS]] | [[Marvell Technology Group]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere Computing]]

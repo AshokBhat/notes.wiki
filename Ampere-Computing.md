@@ -12,12 +12,7 @@ Source: [Ampere Gears Up to Launch 7nm, 80-Core Arm Chip for Cloud Data Centers]
 * Sampling end of 2019
 * 45W to 200W
 ## See also
-* [[NVIDIA]]
-* [[Marvell Technology Group]]
-* [[Huawei]]
-* [[Fujitsu]]
-* [[Intel]]
-* [[AMD]]
-* [[Arm]]
+* x86 CPU : [[Intel]] | [[AMD]]
+* [[Arm]] CPU: [[AWS]] | [[Marvell Technology Group]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere Computing]]
 
 [1]:https://www.datacenterknowledge.com/hardware/ampere-gears-launch-7nm-80-core-arm-chip-cloud-data-centers

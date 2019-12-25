@@ -26,4 +26,4 @@ Amazon has their own [[Linux distribution]] [[Amazon Linux 2]] based on [[Red Ha
 ## See also
 * [[AWS SageMaker]] | [[AWS Lambda]]
 * [[AWS EC2]] | [[AWS Elastic Inference]]
-* [[AWS Graviton 2]] | [[AWS Inferentia]]
+* [[AWS Graviton]] | [[AWS Inferentia]]

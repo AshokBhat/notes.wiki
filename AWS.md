@@ -7,7 +7,7 @@
 * [[AWS EC2]] | [[AWS Elastic Inference]]
 
 ## Key hardware
-* [[AWS Graviton 2]] | [[AWS Inferentia]]
+* [[AWS Graviton]] | [[AWS Inferentia]]
 
 ## See Also
 * [[Microsoft Azure]]

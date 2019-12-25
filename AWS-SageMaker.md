@@ -6,4 +6,4 @@
 ## See Also 
 * [[AWS SageMaker]] | [[AWS Lambda]]
 * [[AWS EC2]] | [[AWS Elastic Inference]] | [[AWS Inf1]]
-* [[AWS Graviton 2]] | [[AWS Inferentia]]
+* [[AWS Graviton]] | [[AWS Inferentia]]
