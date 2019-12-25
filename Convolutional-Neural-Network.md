@@ -5,19 +5,21 @@
 * Image and video recognition
 * Recommender systems
 * Image classification
-* Natural language processing
+* [[Natural language processing]]
 ## Common architectures
 |Name|Year|Top-1|Top-5|Layers|Parameters|
 |-|-|-|-|-|-|
 |[[AlexNet]]|2012||||60 million|
-|[[VGG-16]]|2014||||138 million|
-|[[Inception V1]]|201||||5 million|
-|[[Inception V3]]|201||||23 million|
+|[[VGG]]-16|2014||||138 million|
+|[[VGG]]-19|?||||? million|
+|[[Inception]] V1|201||||5 million|
+|[[Inception]] V3|201||||23 million|
+|[[Inception]] V4|?||||? million|
 |[[ResNet-50]]|201||||50 million|
 |[[ResNext]]|201||||? million|
-|[[DenseNet-100]]|201||||0.8 million|
-|[[DenseNet-250]]|201||||15.3 million|
-|[[DenseNet-190]]|201||||40 million|
+|[[DenseNet]]-100|201||||0.8 million|
+|[[DenseNet]]-250|201||||15.3 million|
+|[[DenseNet]]-190|201||||40 million|
 
 ![Complexity](https://www.topbots.com/wp-content/uploads/2017/03/cnn_operations_600px_web.png)
 

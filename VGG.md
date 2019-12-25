@@ -1,10 +1,17 @@
 ## About
 * Deep convolutional network for object recognition 
 * Trained by Oxford's renowned Visual Geometry Group (VGG)
+* VGG models computationally very intensive
 
 ## VGG16 Accuracy
 * [[Top-1 Accuracy]]: 70.5%
 * [[Top-5 Accuracy]]: 90.0%
+
+## VGG19
+* Number of layers: 46 
+* Parameter count: 143,667,240
+* [[Top-1 Accuracy]]: 75.2%
+* [[Top-5 Accuracy]]: 92.5%
 
 ## Application
 * Given image, find object name in the image. 

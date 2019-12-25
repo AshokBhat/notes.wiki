@@ -2,18 +2,12 @@
 * A widely-used image recognition model
 * Greater than 78.1% accuracy on the [[ImageNet]] dataset 
 
-## Model components 
-The model has a mixture of symmetric and asymmetric building blocks, including:
-* convolutions
-* average pooling
-* max pooling
-* concats
-* dropouts
-* fully connected layers
-Loss is computed via [[Softmax]].
-
-## More information 
-* Based on paper "Rethinking the Inception Architecture for Computer Vision" by Szegedy, et. al.
+### Variants
+* Inception v1 (Paper: https://arxiv.org/pdf/1409.4842v1.pdf)
+* Inception v2 (Paper: https://arxiv.org/pdf/1512.00567v3.pdf)
+* Inception v3 (Paper: https://arxiv.org/pdf/1512.00567v3.pdf)
+* Inception v4 (Paper: https://arxiv.org/pdf/1602.07261.pdf)
+* Inception-ResNet.
 
 ## See also
 * [[ResNet]] | [[Inception]] | [[VGG]] | [[AlexNet]] | [[DenseNet]] | [[MobileNets]]
