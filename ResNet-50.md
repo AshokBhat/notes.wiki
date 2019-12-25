@@ -16,5 +16,5 @@
 * [[ResNet-50 Performance]]
 
 ## See also
-* [[ResNet-50]] | [[Inception v3]] | [[VGG]] | [[AlexNet]] | [[ResNext]]
-* [[MobileNets]] | [[DenseNet]]
+* [[ResNet]] | [[Inception]] | [[VGG]] | [[AlexNet]] | [[DenseNet]] | [[MobileNets]]
+* [[ResNext]]

@@ -16,5 +16,5 @@ Showed that
 ![AlexNet CNN layers](http://jeremyjordan.me/content/images/2018/04/AlexNet-CNN-architecture-layers.png)
 
 ## See also
-* [[ResNet-50]] | [[Inception v3]] | [[VGG]] | [[AlexNet]] | [[ResNext]]
-* [[MobileNets]] | [[DenseNet]]
+* [[ResNet]] | [[Inception]] | [[VGG]] | [[AlexNet]] | [[DenseNet]] | [[MobileNets]]
+* [[ResNext]]

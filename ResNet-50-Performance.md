@@ -40,4 +40,5 @@
 
 
 ## See also 
-* [[ResNet-50]]
+* [[ResNet]] | [[Inception]] | [[VGG]] | [[AlexNet]] | [[DenseNet]] | [[MobileNets]]
+* [[ResNext]]
