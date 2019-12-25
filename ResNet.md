@@ -13,7 +13,7 @@
 ### Performance
 * [[ResNet-50 Performance]]
 
-## Paper - 
+## Paper
 * Title - Deep Residual Learning for Image Recognition
 * Link - https://arxiv.org/pdf/1512.03385v1.pdf
 ### Abstract
