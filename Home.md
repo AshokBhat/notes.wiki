@@ -2,6 +2,7 @@
 * Types: [[Supervised Learning]] | [[Unsupervised Learning]] | [[Reinforcement learning]]
 * Networks: [[Convolutional Neural Network]] | [[Recurrent Neural Network]]
 * [[Activation function]] | [[ReLU]] | [[SoftMax]] 
+* Data formats - [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
 
 ### ML benchmarks
 * Image classification: [[ResNet]] | [[VGG]] | [[Inception]] | [[MobileNets]] | [[AlexNet]] | [[ResNeXt]]
@@ -9,11 +10,12 @@
 * [[MLPerf]] - [[MLPerf Inference]] | [[MLPerf Training]]
 * Data sets - [[MNIST database]] | [[ImageNet]] | [[COCO]] | [[PASCAL VOC]]
 
-### Hardware companies
+### Hardware
 * x86 CPU : [[Intel]] | [[AMD]]
 * [[Arm]] CPU: [[AWS]] | [[Marvell Technology Group]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere Computing]]
 * [[GPU]] : [[AMD]] | [[NVIDIA]]
 * ML Accelerators: [[GraphCore]] | [[Habana Labs]] | [[Groq]]
+* Connectors: [[PCIe]] | [[NVLink]] | [[Infiniband]] | [[Ethernet]]
 
 ### ML Software
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]]
@@ -33,6 +35,7 @@
 * Compiler - [[GNU Toolchain]] | [[LLVM]] 
 * Others - [[Valgrind]] | [[QEMU]]
 
+
 ### [[Python]] related
 * Interpreters: [[CPython]]
 * Packaging: [[pip (package manager)]] | [[Conda]]
@@ -43,11 +46,11 @@
 ### Cloud
 * Vendors: [[AWS]] | [[Microsoft Azure]] | [[Google Cloud]]
 * Linux distributions: [[RHEL]] | [[SLES]] | [[CentOS]] | [[OpenSUSE]] | [[Ubuntu]] | [[Amazon Linux 2]]
-* [[Container]]s: [[Docker]] | [[Kubernetes]]
+* [[Container]]s: [[Docker]] | [[Kubernetes]] | [[KVM]]
 
 ### AWS
 * [[AWS SageMaker]] | [[AWS Lambda]] | [[AWS EC2]] | [[AWS Elastic Inference]]
-* [[AWS Graviton 2]] | [[AWS Inferentia]]
+* [[AWS Graviton]] | [[AWS Inferentia]]
 
 ### General Benchmarks
 * [[SPEC]] - [[SPEC CPU 2017]] | [[SPEC OMP 2012]] | [[SPEC MPI 2007]]
