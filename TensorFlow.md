@@ -27,8 +27,6 @@
 ###  Source Project
 * [https://github.com/tensorflow/tensorflow TensorFlow on GitHub]
 ##  See also
-* [[PyTorch]]
-* [[MXNet]]
-* [[ONNX]]
-* [[TensorFlow Lite]]
+* Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
+* [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
 * [[TPU|Tensor Processing Unit]]

@@ -2,6 +2,5 @@
 * [[Apple]] ML inference engine
 
 ## See also
-* [[ArmNN]]
-* [[TensorRT]]
-* [[TensorFlow-Lite]]
+* Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
+* [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]

@@ -13,5 +13,5 @@
 * Caffe2 was merged into PyTorch at the end of March 2018.
 
 ## See also
-* [[TensorFlow]]
-* [[MXNet]]
+* Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
+* [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]

@@ -13,8 +13,5 @@
 * Open source project, released by [[Microsoft]]
 
 ## See Also 
-* [[TensorFlow]]
-* [[Microsoft Cognitive Toolkit]]
-* [[MXNet]]
-* [[PyTorch]]
-* [[ArmNN]]
+* Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
+* [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]

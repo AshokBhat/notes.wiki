@@ -15,3 +15,7 @@
 * Layers with unused output are eliminated
 * Convolution, bias, and ReLU layers are fused to form a single layer, wherever possible.
 * Horizontal layer fusion (or layer aggregation) along with the required division of aggregated layers to their respective output. Horizontal layer fusion improves performance by combining layers that take the same source [[tensor]] and apply the same operations with similar parameters. 
+
+## See also
+* Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
+* [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]

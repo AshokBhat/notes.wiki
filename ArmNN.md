@@ -18,3 +18,8 @@
 |Linaro HiKey960 (hikey960)  |494.9|HiSilicon Kirin960  |4xA73+4xA53|ArmNN v19.08 (Neon)|
 |Linaro HiKey960 (hikey960) | 518.07 | HiSilicon Kirin960  |4xA73+4xA53|TFLite v1.15.0-rc2|
 |Huawei Mate 10 Pro (mate10pro)  |494.92  |HiSilicon Kirin970  |4xA73+4xA53|ArmNN v19.08 (Neon)|
+
+## See also
+* Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
+* [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
+

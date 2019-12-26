@@ -18,7 +18,7 @@
 * Connectors: [[PCIe]] | [[NVLink]] | [[Infiniband]] | [[Ethernet]]
 
 ### ML Software
-* Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]]
+* Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
 * [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
 * Libraries: [[cuDNN]] | [[MKL-DNN]] | [[Arm Compute Library]]
 * [[BLAS]] libraries: [[Eigen]] | [[OpenBLAS]] | [[MKL]] | [[BLIS]] | [[cuBLAS]]
