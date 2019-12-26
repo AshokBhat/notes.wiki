@@ -4,11 +4,12 @@
 * Stands for Rectified Linear Unit 
 * Piecewise linear function 
 
-## Function
+### Function
 * f(z) = 0, if z < 0 
 * f(z) = z, if z >=0 
-## Illustration
-![](http://www.ashukumar27.io/assets/relu.png)
+
+### ReLU variants
+![](https://miro.medium.com/max/1600/0*qtfLu9rmtNullrVC.png)
 
 ## See also
 * [[Activation function]] 

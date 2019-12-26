@@ -14,5 +14,5 @@
 * v0.2.19 - Sep 1, 2016  
 
 ## See also
-* [[Eigen]] | [[BLIS]] | [[MKL]] | [[OpenBLAS]]
+* [[Eigen]] | [[BLIS]] | [[MKL]] | [[OpenBLAS]] | [[cuBLAS]]
 * [[BLAS]]

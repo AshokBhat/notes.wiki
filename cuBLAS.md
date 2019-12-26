@@ -2,8 +2,5 @@
 * [[NVIDIA]] [[CUDA]] [[BLAS]]
 
 ## See also
-* [[OpenBLAS]]
-* [[Eigen]]
-* [[MKL]]
+* [[Eigen]] | [[BLIS]] | [[MKL]] | [[OpenBLAS]] | [[cuBLAS]]
 * [[BLAS]]
-* [[BLIS]]

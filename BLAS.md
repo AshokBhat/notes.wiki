@@ -4,4 +4,4 @@
 * Routines include vector addition, scalar multiplication, dot products, linear combinations, and matrix multiplication. 
 
 ## See also
-* [[Eigen]] | [[BLIS]] | [[MKL]] | [[OpenBLAS]]
+* [[Eigen]] | [[BLIS]] | [[MKL]] | [[OpenBLAS]] | [[cuBLAS]]

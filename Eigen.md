@@ -60,5 +60,5 @@ g++ -I $WORKDIR/$EIGENDIR/install/include/eigen3/Eigen/ main.cpp -o my_exec -O3
 ./my_exec
 ```
 ## See Also 
-* [[Eigen]] | [[BLIS]] | [[MKL]] | [[OpenBLAS]]
+* [[Eigen]] | [[BLIS]] | [[MKL]] | [[OpenBLAS]] | [[cuBLAS]]
 * [[BLAS]]
