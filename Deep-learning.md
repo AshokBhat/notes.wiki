@@ -1,9 +1,10 @@
 ## About
-## Terminologies
+
 ### Neuron 
 * Fundamental unit of Neural Network
 * Receives an input, processes it and generates an output
 * Output is either sent to other neurons for further processing or it is the final output.
+![](https://pathmind.com/images/wiki/perceptron_node.png)
 
 ### Weights 
 * When input enters the neuron, it is multiplied by a weight.
