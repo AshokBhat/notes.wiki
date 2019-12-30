@@ -2,7 +2,6 @@
 * Pronounced NUM-py or NUM-pee
 * Open-source library for the [[Python]] Programming Language
 ## Key features 
-- Python Language Extension
 - Allows large, multi-dimensional arrays and matrices
 - A large library of high-level mathematical functions to operate on these arrays
 - Rely on [[BLAS]] and [[LAPACK]] for efficient linear algebra computations
