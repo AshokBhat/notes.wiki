@@ -1,5 +1,6 @@
 ## About
 * Finds patterns based only on input data. 
+* Data is not labeled
 * Useful when you’re not quite sure what to look for
 * Often used for exploratory analysis of raw data.
 ### Types
