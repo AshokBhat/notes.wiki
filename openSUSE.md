@@ -8,7 +8,10 @@
 * Official support for x86-64 and community support for ppc64le and [[aarch64]]
 
 ### openSUSE Tumbleweed
-* Rolling release, in which new stable versions of packages are made available as soon as they are stabilized from Factory. 
+* Rolling release (No periodic releases)
+* Based on Factory, openSUSE's main development codebase. 
+* New stable versions of packages are made available as soon as they are stabilized from openSUSE Factory. 
+* Ready and reliable for daily use.
 * Major versions of [[SLES]] and Leap are re-based on openSUSE Tumbleweed every 3–4 years. 
 * Official support - x86-64, x86, ppc64le and aarch64 architectures
 
