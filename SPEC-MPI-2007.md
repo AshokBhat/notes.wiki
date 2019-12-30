@@ -1,5 +1,5 @@
 ## About
-* SPEC MPI 2007
+* SPEC [[MPI]] 2007
 
 ## See also
 * [[SPEC]] 
