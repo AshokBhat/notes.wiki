@@ -8,7 +8,7 @@
 
 ## Support
 * Major version - 10 years
-* Service pack `SP<N>` - Till 6 more months after `SP<N+1>` is released. 
+* Service Pack `SP<N>` - Till 6 more months after `SP<N+1>` is released. 
 * Customers are expected to upgrade within 6 months of a service pack release. 
 
 ## Current support schedule
