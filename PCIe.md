@@ -1,9 +1,10 @@
 ## About
 * PCI Express (Peripheral Component Interconnect Express) (PCIe)
 * High-speed serial computer expansion bus standard
+* Operates more like a network than a bus.
 * Common motherboard interface for personal computers' peripherals - graphics cards, hard drives, SSDs, Wi-Fi and Ethernet
 
-## Characterstics
+## Characteristics
 * Higher maximum system bus throughput
 * Lower I/O pin count
 * Smaller physical footprint
