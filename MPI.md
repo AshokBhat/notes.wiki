@@ -1,5 +1,5 @@
 ## About
-
+* Message Passing Interface
 ## FAQ
 - What is MPI?
   - Message Passing Interface
