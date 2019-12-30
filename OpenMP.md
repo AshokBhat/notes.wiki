@@ -18,6 +18,7 @@
 - Who drives it?
   - OpenMP Architecture Review Board 
   - A nonprofit technology consortium 
+### Major versions
 - What are the major versions?
   - OpenMP 3.0
     - When was it released? 
