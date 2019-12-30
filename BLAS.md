@@ -3,7 +3,7 @@
 * Defacto standard low-level routines for linear algebra libraries
 * Routines include vector addition, scalar multiplication, dot products, linear combinations, and matrix multiplication. 
 
-## FAQS
+## FAQ
 - **What is BLAS**?
   - Stands for "Basic Linear Algebra Subprograms"
   - **A Specification**
