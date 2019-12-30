@@ -17,10 +17,10 @@
   - Chronological order - Level 1 was defined first
   - Order of complexity - Level 1 is O(n), Level 3 is O(n3)
 - **What is Level 1?**
-  - Only **vector **operations
+  - Only vector operations
   - αx + y; α = scalar , x and y = vector (1D array)
   - O(n)
-  - vector-vector
+  - **vector-vector**
 - **What is Level 2?**
   - **matrix-vector** operations
   - αAx + βy
