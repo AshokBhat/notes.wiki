@@ -20,7 +20,7 @@
 * [Google DL containers](https://cloud.google.com/ai-platform/deep-learning-containers/docs/choosing-container) - TF 1.14 onwards
 
 ### Prebuilt versions
-* Downloads in the GitHub - Linux/Windows/Mac, GNU/Visual Studio C/C++ Compiler/ICC/Clang, OpenMP/TBB
+* Downloads in the GitHub - Linux/Windows/Mac, GNU/Visual Studio C/C++ Compiler/ICC/Clang, [[OpenMP]]/TBB
 
 ### Release contents (1.x series)
 Size - 10-15MB  
