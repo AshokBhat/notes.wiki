@@ -1,3 +1,8 @@
+Semi-supervised
+
+- Is the data labeled? Partially
+- Some data is labeled but most of it is unlabeled and a mixture of supervised and unsupervised techniques can be used.
+
 Semi-supervised learning is a class of machine learning tasks and techniques that also make use of unlabeled data for training – typically a small amount of labeled data with a large amount of unlabeled data. 
 
 Semi-supervised learning falls between unsupervised learning (without any labeled training data) and supervised learning (with completely labeled training data). 
