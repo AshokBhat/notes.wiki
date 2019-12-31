@@ -23,7 +23,7 @@
 ### Neural network
 * Many interconnected neurons
 * They pass data between themselves
-* They have associated weights which are tuned based upon the network’s "experience" 
+* They have associated weights which are tuned based upon the networkâ€™s "experience" 
 * Activation thresholds which, if met by a combination of their associated weights and data passed to them, are fired
 * Combinations of fired neurons result in "learning".
 
@@ -49,6 +49,15 @@
 * Amount of minimization in the cost function in each iteration
 
 ### Epoch
+* A full training pass over the entire dataset such that each example has been seen once
 
+### Classification
+- What is the classification? Process of predicting the class of given data points. Classes are sometimes called as targets/ labels or categories
+- binary classification examples: Is this mail spam or not? Will it rain today or not?
+- multi-class classification: Is this mail spam or important or promotion? Is this picture a cat or a dog or a tiger?
+
+### Regression
+- What is the response we expect? Continuous-response value
+- Examples: What is the price of a house in a specific city? what is the value of the stock? 
 
 ## See also
