@@ -1,0 +1,15 @@
+## About
+* Linux distribution 
+* Developed by the community-supported Fedora Project 
+* Sponsored primarily by [[Red Hat]] Inc. 
+* Upstream source of the commercial RHEL
+
+## Link with RHEL and CentOS
+![fedora-redhat-centos](https://danielmiessler.com/images/fedora-redhat-centos-e1454762810478.png)
+
+### Derivatives
+* [[RHEL]] | [[CentOS]]
+
+## See also
+* [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[Ubuntu]]
+* [[Red Hat]] | [[SUSE]] | [[Canonical]] | [[Amazon]]
