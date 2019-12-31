@@ -10,4 +10,4 @@ Semi-supervised
    - Acquisition of labeled data is expensive
 
 ## See also
-* [[Supervised learning]] | [[Unsupervised learning]] 
+* [[Supervised Learning]] | [[Unsupervised Learning]] | [[Reinforcement learning]]
