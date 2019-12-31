@@ -1,4 +1,4 @@
-## Linux Kernel
+## About
 - Free and open-source, monolithic, Unix-like operating system kernel
 - Conceived and created in 1991 by Linus Torvalds
 - Leading open-source project with contributors world-wide
