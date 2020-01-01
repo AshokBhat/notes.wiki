@@ -6,5 +6,5 @@
 * [choosealicense.com - BSD license](https://choosealicense.com/licenses/bsd-2-clause/)
 
 ## See also
-* [[GPL License]]
-* [[MIT License]]
+* Copyleft - [[GPL License]]
+* Permissive - [[MIT|MIT License]] | [[BSD|BSD License]] | [[Apache License]]
