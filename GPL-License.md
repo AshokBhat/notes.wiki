@@ -14,7 +14,7 @@
 - Conditions: License and copyright notice,  Disclose source,  Same license, State changes
 - Limitations: Liability, Warranty
 ### References
-* [GPL 3.0 license](https://choosealicense.com/licenses/gpl-3.0/)
+* [choosealicense.com - GPL 3.0](https://choosealicense.com/licenses/gpl-3.0/)
 
 ## See also
 * [[GPL License]]
