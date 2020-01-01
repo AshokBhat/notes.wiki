@@ -9,7 +9,7 @@
 - Limitations: Liability, Warranty
 
 ### References
-* ![MIT license](https://choosealicense.com/licenses/mit)
+* [MIT license](https://choosealicense.com/licenses/mit)
 
 ## See also
 * [[GPL License]]
