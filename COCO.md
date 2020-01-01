@@ -14,4 +14,4 @@
 * 250,000 people with keypoints
 
 ## Other datasets
-* [[ImageNet]] | [[PASCAL VOC]] | [[COCO]] | [[MNIST database]]
+* [[ImageNet]] | [[PASCAL VOC]] | [[COCO]] | [[MNIST]]

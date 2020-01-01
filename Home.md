@@ -8,7 +8,7 @@
 * Image classification: [[ResNet]] | [[VGG]] | [[Inception]] | [[MobileNets]] | [[AlexNet]] | [[ResNeXt]]
 * [[NLP|Natural language processing]]: [[BERT]]
 * [[MLPerf]] - [[MLPerf Inference]] | [[MLPerf Training]]
-* Data sets - [[MNIST database]] | [[ImageNet]] | [[COCO]] | [[PASCAL VOC]]
+* Data sets - [[MNIST]] | [[ImageNet]] | [[COCO]] | [[PASCAL VOC]]
 
 ### Hardware
 * x86 CPU : [[Intel]] | [[AMD]]

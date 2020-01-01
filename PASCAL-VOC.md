@@ -7,4 +7,4 @@
 ### Pascal VOC data sets
 * Data sets from the VOC challenges are available
 ## Other datasets
-* [[ImageNet]] | [[PASCAL VOC]] | [[COCO]] | [[MNIST database]]
+* [[ImageNet]] | [[PASCAL VOC]] | [[COCO]] | [[MNIST]]
