@@ -1,9 +1,9 @@
 ## About
 - GNU General Public License (GPL)
-- Widely-used free software license 
+- Widely-usedÂ free software license 
 - Prominent software - [[Linux kernel]] and the [[GNU toolchain]]
-- Originally written by Richard Stallman
-- [[Copyleft]] license
+- Originally written byÂ Richard Stallman
+- [[Copyleft]]Â license
 ### Versions
 * GPLv1 - 
 * GPLv2 - [[Linux kernel]]
@@ -14,7 +14,7 @@
 - Conditions: License and copyright notice,  Disclose source,  Same license, State changes
 - Limitations: Liability, Warranty
 ### References
-* ![GPL 3.0 license](https://choosealicense.com/licenses/gpl-3.0/)
+* [GPL 3.0 license](https://choosealicense.com/licenses/gpl-3.0/)
 
 ## See also
 * [[GPL License]]
