@@ -19,4 +19,5 @@
 ![Process Roadmap](https://images.anandtech.com/doci/14314/intel-process-roadmap_575px.png)
 
 ## Other hardware companies
-* [[Intel]] | [[AMD]] | [[Arm]] | [[NVIDIA]]
+* x86 CPU : [[Intel]] | [[AMD]]
+* [[Arm]] CPU: [[AWS]] | [[Marvell | Marvell Technology Group]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere|Ampere Computing]]

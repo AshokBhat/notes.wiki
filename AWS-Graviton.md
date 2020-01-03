@@ -42,7 +42,11 @@
 > Ed Hunter, Director of Performance and operating systems at Netflix. “We tested the new M6g instances using industry standard LMbench and certain Java benchmarks and saw up to 50% improvement over M5 instances. We’re excited about the introduction of AWS Graviton2-based Amazon EC2 instances.”
 
 ## See also
-* [[Arm]] | [[Intel]] | [[AMD]]
 * [[AWS SageMaker]] | [[AWS Lambda]]
 * [[AWS EC2]] | [[AWS Elastic Inference]]
 * [[AWS Graviton]] | [[AWS Inferentia]]
+
+## Other CPU vendors
+* x86 CPU : [[Intel]] | [[AMD]]
+* [[Arm]] CPU: [[AWS]] | [[Marvell | Marvell Technology Group]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere|Ampere Computing]]
+

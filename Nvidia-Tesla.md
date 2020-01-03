@@ -14,6 +14,6 @@
 
 ## See also
 * [[AMD Radeon Instinct]]
-* [[Nvidia DGX]] | [[Nvidia Jetson]] | [[Nvidia Tesla]]
+* [[Nvidia]] | [[Nvidia DGX]] | [[Nvidia Jetson]] | [[Nvidia Tesla]]
 * [[CUDA]] | [[OpenCL]]
 * [[AWS EC2]]
