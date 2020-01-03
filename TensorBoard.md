@@ -1,6 +1,7 @@
 ## About 
 * [[TensorFlow]]'s visualization toolkit
-* for machine learning experimentation
+* For machine learning experimentation
+
 ##  Key Features 
 * Tracking and visualizing metrics such as loss and accuracy
 * Visualizing the model graph (ops and layers)

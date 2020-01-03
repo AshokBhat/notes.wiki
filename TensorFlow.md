@@ -1,6 +1,6 @@
 ## About
 * Most popular [[Machine Learning]] Framework
-* Open Source, Apache 2.0, Developed by [[Google]]
+* Open Source, [[Apache 2.0|Apache License]], Developed by [[Google]]
 * Launched in 2015
 * For [[training]] and [[inference]]
 
@@ -14,10 +14,14 @@
 * First version 2.0 released in 27 Sep 2019
 
 ### TensorFlow Lite
+* An open-source deep learning framework, for on-device inference
+* For Mobile & IoT
 * See [[TensorFlow Lite]]
+
 ### TensorFlow.js
 * Library for machine learning in [[JavaScript]] 
 * For using directly in the browser or in [[Node.js]].
+
 ###  Backends
 * [[CUDA]] based
 * [[MKL-DNN]] based
@@ -25,7 +29,8 @@
 * [[TensorRT]] based
 
 ###  Source Project
-* [https://github.com/tensorflow/tensorflow TensorFlow on GitHub]
+* [TensorFlow on GitHub](https://github.com/tensorflow/tensorflow)
+
 ##  See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
 * [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]

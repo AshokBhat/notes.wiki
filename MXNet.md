@@ -1,7 +1,7 @@
 ## About 
-* An open-source deep learning software framework
+* An open-source [[deep learning]] software framework
 * To train, and deploy deep neural networks
-* Apache foundation project
+* [[Apache foundation]] project
 
 ## Popularity 
 * Supported by public cloud providers including [[Amazon Web Services]] (AWS) and [[Microsoft Azure]]. 

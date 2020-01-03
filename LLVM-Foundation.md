@@ -5,4 +5,7 @@
     - Increasing diversity with the field of compilers, tools, and the [[LLVM]] project. 
 
 ## See also
-* [[Apache Software Foundation]]
+* [[LLVM Foundation]]
+* [[Linux Foundation]]
+* [[Apache Foundation]]
+* [[FSF|Free Software Foundation]]

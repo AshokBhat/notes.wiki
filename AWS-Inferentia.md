@@ -8,7 +8,7 @@
 ### AWS Neuron SDK
 * SDK to deploy ML inference on `Amazon EC2 Inf1` instances
 * Consists of a compiler, run-time, and profiling tools
-* Pre-installed in `AWS Deep Learning AMIs`, `AWS Deep Learning Containers` and [[Amazon SageMaker]]
+* Pre-installed in `AWS Deep Learning AMIs`, `AWS Deep Learning Containers` and `Amazon SageMaker`
 * Can also be installed in your custom environment without a framework
 
 ### AWS EC2 Inf1
