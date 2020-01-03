@@ -12,6 +12,11 @@
 ### Derivatives
 * [[Amazon Linux 2]]
 
+## Link with RHEL and CentOS
+![fedora-redhat-centos](https://danielmiessler.com/images/fedora-redhat-centos-e1454762810478.png)
+
 ## See also
-* [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[Ubuntu]]
+* [[Fedora]] | [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] 
+* [[OpenSUSE]] | [[SLES]] 
+* [[Debian]] | [[Ubuntu]]
 * [[Red Hat]] | [[SUSE]] | [[Canonical]] | [[Amazon]]

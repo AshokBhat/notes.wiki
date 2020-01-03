@@ -4,11 +4,11 @@
 * Upstream source of the commercial [[RHEL]]
 * Focus on features and functionality rather than stability
 
-## Link with RHEL and CentOS
-![fedora-redhat-centos](https://danielmiessler.com/images/fedora-redhat-centos-e1454762810478.png)
-
 ### Derivatives
 * [[RHEL]] | [[CentOS]]
+
+## Link with RHEL and CentOS
+![fedora-redhat-centos](https://danielmiessler.com/images/fedora-redhat-centos-e1454762810478.png)
 
 ## See also
 * [[Fedora]] | [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] 

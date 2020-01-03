@@ -17,6 +17,10 @@
 ![](https://access.redhat.com/sites/default/files/images/rhel_8_life_cycle_8_0919_releases.png)
 ### Life cycle
 ![](https://access.redhat.com/sites/default/files/images/rhel_8_life_cycle_8_0919_phases_v2.png)
+
+## Link with RHEL and CentOS
+![fedora-redhat-centos](https://danielmiessler.com/images/fedora-redhat-centos-e1454762810478.png)
+
 ## See also
 * [[Fedora]] | [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] 
 * [[OpenSUSE]] | [[SLES]] 
