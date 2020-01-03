@@ -1,10 +1,9 @@
-## About
+## Graviton 1
+* First generation Graviton processor (A1)
+
+## Graviton 2
 * Second generation Graviton processor
 
-### Target segments
-> "We're going big for our customers and our internal workloads," said Raj Pai, vice president of AWS EC2.
-
-> Ed Hunter, Director of Performance and operating systems at Netflix. “We tested the new M6g instances using industry standard LMbench and certain Java benchmarks and saw up to 50% improvement over M5 instances. We’re excited about the introduction of AWS Graviton2-based Amazon EC2 instances.”
 ### Graviton 1 vs 2 Specification
 | Area | Graviton A1 | Graviton 2|
 |-|-|-|
@@ -29,7 +28,7 @@
 |Memory|1x|5x||
 
 
-## EC2 instances
+### EC2 instances
 * m6g - Preview
 * c6g - Coming soon - For compute-optimized workloads - HPC, Machine learning inference
 * r6g - Coming soon - For memory-optimized workloads
@@ -39,8 +38,14 @@
 ![SPEC CPU 2017](https://zdnet1.cbsistatic.com/hub/i/2019/11/30/3d951e9e-d550-4fb0-8ea4-dd74ee8627e6/17ba97951b8e4876f35ebadf1d31e10d/aws-graviton-spec1.png)
 ### Machine Learning
 ![ML](https://zdnet3.cbsistatic.com/hub/i/2019/11/30/907edb6a-fc9b-4629-9ef2-29ba30a784c1/804e95f2459dd42460353d4d3482a12d/aws-graviton-spec-5.png)
+
+### Target segments
+> "We're going big for our customers and our internal workloads," said Raj Pai, vice president of AWS EC2.
+
+> Ed Hunter, Director of Performance and operating systems at Netflix. “We tested the new M6g instances using industry standard LMbench and certain Java benchmarks and saw up to 50% improvement over M5 instances. We’re excited about the introduction of AWS Graviton2-based Amazon EC2 instances.”
+
 ## See also
 * [[Arm]] | [[Intel]] | [[AMD]]
 * [[AWS SageMaker]] | [[AWS Lambda]]
 * [[AWS EC2]] | [[AWS Elastic Inference]]
-* [[AWS Graviton 2]] | [[AWS Inferentia]]
+* [[AWS Graviton] | [[AWS Inferentia]]
