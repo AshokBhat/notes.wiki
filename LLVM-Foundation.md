@@ -8,4 +8,4 @@
 * [[LLVM Foundation]]
 * [[Linux Foundation]]
 * [[Apache Foundation]]
-* [[FSF|Free Software Foundation]]
+* [[Free Software Foundation]]
