@@ -5,7 +5,7 @@
 ## Configuration
 ||DGX-2|DGX-1 (gen2)| DGX-1 (gen1)|
 |-|-|-|-|
-|GPU|16x Tesla V100 |8x Tesla V100| 8x Tesla P100|
+|GPU|16x [[Tesla|NVIDIA Tesla]] V100 |8x [[Tesla|NVIDIA Tesla]] V100| 8x [[Tesla|NVIDIA Tesla]] P100|
 |Performance| 2 petaFLOPS|1 petaFLOPS|170 teraFLOPS|
 |CUDA Cores| 81920|40960|28672|
 |Tensor Cores| 10240|5120||
