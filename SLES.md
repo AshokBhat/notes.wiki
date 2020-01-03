@@ -28,6 +28,8 @@
 |SLES 15 SP1 |24 Jun 2019 |TBD  |TBD|
 
 ## See also
-* [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[Ubuntu]]
+* [[Fedora]] | [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] 
+* [[OpenSUSE]] | [[SLES]] 
+* [[Debian]] | [[Ubuntu]]
 * [[Red Hat]] | [[SUSE]] | [[Canonical]] | [[Amazon]]
 

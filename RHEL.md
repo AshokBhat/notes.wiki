@@ -18,5 +18,7 @@
 ### Life cycle
 ![](https://access.redhat.com/sites/default/files/images/rhel_8_life_cycle_8_0919_phases_v2.png)
 ## See also
-* [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[Ubuntu]]
+* [[Fedora]] | [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] 
+* [[OpenSUSE]] | [[SLES]] 
+* [[Debian]] | [[Ubuntu]]
 * [[Red Hat]] | [[SUSE]] | [[Canonical]] | [[Amazon]]

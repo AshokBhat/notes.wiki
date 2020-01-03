@@ -16,5 +16,7 @@
 ![Release support](https://assets.ubuntu.com/v1/ac31b45e-release-chart-desktop-big.png)
 
 ## See also
-* [[Canonical]] 
-* [[RHEL]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[CentOS]] | [[Ubuntu]] | [[Amazon Linux 2]]
+* [[Fedora]] | [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] 
+* [[OpenSUSE]] | [[SLES]] 
+* [[Debian]] | [[Ubuntu]]
+* [[Red Hat]] | [[SUSE]] | [[Canonical]] | [[Amazon]]

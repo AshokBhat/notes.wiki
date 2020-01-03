@@ -22,5 +22,7 @@
 * Linux kernel 4.19
 
 ## See also
-* [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[Ubuntu]]
-* [[Red Hat]] | [[SUSE]] | [[Canonical]] | [[AWS]]
+* [[Fedora]] | [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] 
+* [[OpenSUSE]] | [[SLES]] 
+* [[Debian]] | [[Ubuntu]]
+* [[Red Hat]] | [[SUSE]] | [[Canonical]] | [[Amazon]]
