@@ -12,5 +12,6 @@
 
 ## Notarization of apps
 * Starting February 3, 2020, all submitted software must meet the original notarization prerequisites. https://developer.apple.com/news/?id=12232019a
+* Beginning in macOS 10.15, all software built after June 1, 2019, and distributed with Developer ID must be notarized. https://developer.apple.com/documentation/xcode/notarizing_macos_software_before_distribution
 
 ## See also
