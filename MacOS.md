@@ -11,9 +11,6 @@
 
 
 ## Notarization of apps
-* Starting February 3, 2020, all submitted software must meet the original notarization prerequisites. [link][1]
+* Starting February 3, 2020, all submitted software must meet the original notarization prerequisites. https://developer.apple.com/news/?id=12232019a
 
 ## See also
-
-
-[1]: https://developer.apple.com/news/?id=12232019a
