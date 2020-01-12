@@ -42,6 +42,7 @@
 * Distributions: [[Anaconda]]
 * Repository: [[PyPi]]
 * Libraries: [[NumPy]] | [[SciPy]]
+* Editors: [[Visual Studio Code]]
 
 ### Cloud
 * Vendors: [[AWS]] | [[Microsoft Azure]] | [[Google Cloud]]
