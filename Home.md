@@ -54,3 +54,11 @@
 
 ### General Benchmarks
 * [[SPEC]] - [[SPEC CPU 2017]] | [[SPEC OMP 2012]] | [[SPEC MPI 2007]]
+
+## Toolchain
+* [[libc]] : [[glibc]] | [[newlib]] | [[musl]] | [[bionic]]
+
+### Licenses
+* [[Copyleft]] - [[GPL License]]
+* [[Permissive|Permissive License]] - [[MIT|MIT License]] | [[BSD|BSD License]] | [[Apache License]]
+
