@@ -4,10 +4,10 @@
 ## Variants
 |Name|License|Target|Maintainer|
 |-|-|-|-|
-|glibc|GNU GPL|Linux|Community|
-|musl|MIT|Embedded Linux|Rich Felker|
+|glibc|[[GPL License]]|Linux|Community|
+|musl|[[MIT License]]|Embedded Linux|Rich Felker|
 |newlib|Mixed|Embedded|Red Hat|
-|bionic|BSD|Android|Google|
+|bionic|[[BSD License]]|Android|Google|
 
 ## See also
 * [[Arm Optimized Routines]]
