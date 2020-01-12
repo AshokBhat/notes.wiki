@@ -1,14 +1,14 @@
 ### Machine Learning Concepts
 * Types: [[Supervised Learning]] | [[Unsupervised Learning]] | [[Reinforcement learning]]
 * Networks: [[Convolutional Neural Network]] | [[Recurrent Neural Network]]
-* [[Activation function]] | [[ReLU]] | [[SoftMax]] 
-* Data formats - [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
+* [[Activation function]]: [[ReLU]] | [[SoftMax]] 
+* Data formats : [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
 
 ### ML benchmarks
 * Image classification: [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] | [[MobileNets]] | [[DenseNet]] | [[ResNeXt]]
 * [[NLP|Natural language processing]]: [[BERT]]
-* [[MLPerf]] - [[MLPerf Inference]] | [[MLPerf Training]]
-* Data sets - [[MNIST]] | [[ImageNet]] | [[COCO]] | [[PASCAL VOC]] | [[CIFAR]]
+* [[MLPerf]] : [[MLPerf Inference]] | [[MLPerf Training]]
+* Data sets : [[MNIST]] | [[ImageNet]] | [[COCO]] | [[PASCAL VOC]] | [[CIFAR]]
 
 ### Hardware
 * x86 CPU : [[Intel]] | [[AMD]]
@@ -25,15 +25,15 @@
 * Compiler tech: [[MLIR]] | [[TensorFlow XLA]] | [[TVM]]
 
 ### Arm Architecture
-* A profile - [[ARMv8.0-A]] | [[ARMv8.1-A]] | [[ARMv8.2-A]] | [[ARMv8.3-A]] | [[ARMv8.4-A]] | [[ARMv8.5-A]] | [[ARMv8.6-A]]
-* R profile - [[ARMv7-R]] | [[ARMv8-R]]
-* M profile - [[ARMv6-M]] | [[ARMv7-M]] | [[ARMv7E-M]] | [[ARMv8-M]]
+* A profile : [[ARMv8.0-A]] | [[ARMv8.1-A]] | [[ARMv8.2-A]] | [[ARMv8.3-A]] | [[ARMv8.4-A]] | [[ARMv8.5-A]] | [[ARMv8.6-A]]
+* R profile : [[ARMv7-R]] | [[ARMv8-R]]
+* M profile : [[ARMv6-M]] | [[ARMv7-M]] | [[ARMv7E-M]] | [[ARMv8-M]]
 
 
 ### Languages and tools
-* Languages - [[Python]] | [[Julia]] | [[R]]
-* Compiler - [[GNU Toolchain]] | [[LLVM]] 
-* Others - [[Valgrind]] | [[QEMU]]
+* Languages : [[Python]] | [[Julia]] | [[R]]
+* Compiler : [[GNU Toolchain]] | [[LLVM]] 
+* Others : [[Valgrind]] | [[QEMU]]
 
 
 ### [[Python]] related
@@ -53,12 +53,12 @@
 * [[AWS Graviton]] | [[AWS Inferentia]]
 
 ### General Benchmarks
-* [[SPEC]] - [[SPEC CPU 2017]] | [[SPEC OMP 2012]] | [[SPEC MPI 2007]]
+* [[SPEC]] : [[SPEC CPU 2017]] | [[SPEC OMP 2012]] | [[SPEC MPI 2007]]
 
 ### Toolchain
 * [[libc]] : [[glibc]] | [[newlib]] | [[musl]] | [[bionic]]
 
 ### Licenses
-* [[Copyleft]] - [[GPL License]]
-* [[Permissive|Permissive License]] - [[MIT|MIT License]] | [[BSD|BSD License]] | [[Apache License]]
+* [[Copyleft]] : [[GPL License]]
+* [[Permissive|Permissive License]] : [[MIT|MIT License]] | [[BSD|BSD License]] | [[Apache License]]
 
