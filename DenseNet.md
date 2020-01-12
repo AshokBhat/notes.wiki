@@ -6,5 +6,5 @@
 * DenseNet-250
 
 ## See also
-* [[ResNet-50]] | [[Inception v3]] | [[VGG]] | [[AlexNet]] | [[ResNext]]
-* [[MobileNets]] | [[DenseNet]]
+* [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] 
+* [[MobileNets]] | [[DenseNet]] | [[ResNeXt]]

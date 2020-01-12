@@ -5,10 +5,10 @@
 * Data formats - [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
 
 ### ML benchmarks
-* Image classification: [[ResNet]] | [[VGG]] | [[Inception]] | [[MobileNets]] | [[AlexNet]] | [[ResNeXt]]
+* Image classification: [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] | [[MobileNets]] | [[DenseNet]] | [[ResNeXt]]
 * [[NLP|Natural language processing]]: [[BERT]]
 * [[MLPerf]] - [[MLPerf Inference]] | [[MLPerf Training]]
-* Data sets - [[MNIST]] | [[ImageNet]] | [[COCO]] | [[PASCAL VOC]]
+* Data sets - [[MNIST]] | [[ImageNet]] | [[COCO]] | [[PASCAL VOC]] | [[CIFAR]]
 
 ### Hardware
 * x86 CPU : [[Intel]] | [[AMD]]
@@ -45,7 +45,7 @@
 
 ### Cloud
 * Vendors: [[AWS]] | [[Microsoft Azure]] | [[Google Cloud]]
-* Linux distributions: [[RHEL]] | [[SLES]] | [[CentOS]] | [[OpenSUSE]] | [[Ubuntu]] | [[Amazon Linux 2]]
+* Linux distributions: [[RHEL]] | [[SLES]] | [[CentOS]] | [[Fedora]] | [[OpenSUSE]] | [[Ubuntu]] | [[Amazon Linux 2]]
 * [[Container]]s: [[Docker]] | [[Kubernetes]] | [[KVM]]
 
 ### AWS
@@ -55,7 +55,7 @@
 ### General Benchmarks
 * [[SPEC]] - [[SPEC CPU 2017]] | [[SPEC OMP 2012]] | [[SPEC MPI 2007]]
 
-## Toolchain
+### Toolchain
 * [[libc]] : [[glibc]] | [[newlib]] | [[musl]] | [[bionic]]
 
 ### Licenses

@@ -8,4 +8,5 @@
 |resnext101_32x8d|79.31%|94.53%|
 
 ## See also
-* [[ResNet]] | [[Inception]] | [[VGG]] | [[AlexNet]] | [[DenseNet]] | [[MobileNets]]
+* [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] 
+* [[MobileNets]] | [[DenseNet]] | [[ResNeXt]]

@@ -26,6 +26,6 @@ Built using:
 * Total 16 layers
 
 ##  See also 
-* [[ResNet]] | [[Inception]] | [[VGG]] | [[AlexNet]] | [[DenseNet]] | [[MobileNets]]
-* [[ResNext]]
+* [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] 
+* [[MobileNets]] | [[DenseNet]] | [[ResNeXt]]
 

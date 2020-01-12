@@ -19,6 +19,6 @@
 > Deep residual nets are foundations of our submissions to ILSVRC & COCO 2015 competitions, where we also won the 1st places on the tasks of ImageNet detection, ImageNet localization, COCO detection, and COCO segmentation.
 
 ## See also
-* [[ResNet]] | [[Inception]] | [[VGG]] | [[AlexNet]] | [[DenseNet]] | [[MobileNets]]
-* [[ResNext]]
-* [[ResNet-50 Performance]]
+* [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] 
+* [[MobileNets]] | [[DenseNet]] | [[ResNeXt]]
+* [[ResNet-50]] | [[ResNet-50 Performance]]
