@@ -1,5 +1,16 @@
 ## About
 * C standard library for [[GNU toolchain]]
+## Releases
+|Date| Version|
+|-|-|
+|2019-08-01| glibc 2.30|
+|2019-01-31| glibc 2.29|
+|2018-08-01| glibc 2.28|
+|2018-02-01| glibc 2.27|
+|2017-08-02| glibc 2.26|
+|2017-02-05| glibc 2.25|
+|2016-08-05| glibc 2.24|
+|2016-02-19| glibc 2.23|
 
 ## See also
 * [[Arm Optimized Routines]]
