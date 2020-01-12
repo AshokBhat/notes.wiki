@@ -9,16 +9,16 @@
 ### Routines
 |Function|Float-Scalar|Double-Scalar|Float-Vector|Double-Vector|
 |-|-|-|-|-|
-|exp|[x]|[x]|[x]|[x]|
-|exp_1u|[]|[]|[x]|[]|
-|exp2|[x]|[x]|[x]|[x]|
-|exp2_1u|[]|[]|[x]|[]|
-|pow|[x]|[x]|[x]|[]|
-|log|[x]|[x]|[x]|[x]|
-|log2|[x]|[x]|[x]|[x]|
-|sin|[x]|[]|[x]|[x]|
-|cos|[x]|[]|[x]|[x]|
-|sincos|[x]|[]|[]|[]|
+|exp|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|exp_1u|||:heavy_check_mark:||
+|exp2|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|exp2_1u|||:heavy_check_mark:||
+|pow|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
+|log|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|log2|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|sin|:heavy_check_mark:||:heavy_check_mark:|:heavy_check_mark:|
+|cos|:heavy_check_mark:||:heavy_check_mark:|:heavy_check_mark:|
+|sincos|:heavy_check_mark:||||
 
 
 ## See also
