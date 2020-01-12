@@ -1,6 +1,7 @@
 ## About
 * GitHub repo https://github.com/ARM-software/optimized-routines
 * Optimized implementations of various library functions for [[ARM]] architecture processors
+* [[MIT License]]
 
 ### Releases
 * Quarterly release YY.MM format.

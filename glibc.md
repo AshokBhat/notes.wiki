@@ -1,6 +1,6 @@
 ## About
-* C standard library for GNU toolchain
+* C standard library for [[GNU toolchain]]
 
 ## See also
 * [[Arm Optimized Routines]]
-* [[glibc]] | [[newlib]] | [[musl]] | [[bionic]]
+* [[libc]] | [[glibc]] | [[newlib]] | [[musl]] | [[bionic]]

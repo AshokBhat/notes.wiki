@@ -1,7 +1,7 @@
 ## About
-* C standard library for Android
-* Developed by Google
-* BSD-license
+* C standard library for [[Android]]
+* Developed by [[Google]]
+* [[BSD license]]
 * Goals: BSD, small size and speed
 
 ## See also
