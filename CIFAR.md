@@ -1,5 +1,5 @@
 ## CIFAR
-* Image datesets
+* Image datasets
 * Colored natural images with 32×32 pixels
 * Training  set - 50000 images
 * Test set - 10000 images
