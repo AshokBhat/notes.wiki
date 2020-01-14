@@ -29,17 +29,15 @@
 * R profile : [[ARMv7-R]] | [[ARMv8-R]]
 * M profile : [[ARMv6-M]] | [[ARMv7-M]] | [[ARMv7E-M]] | [[ARMv8-M]]
 
-
 ### Languages and tools
 * Languages : [[Python]] | [[Julia]] | [[R]]
 * Compiler : [[GNU Toolchain]] | [[LLVM]] 
 * Others : [[Valgrind]] | [[QEMU]]
 
-
 ### [[Python]] related
 * Interpreters: [[CPython]]
 * Packaging: [[pip (package manager)]] | [[Conda]]
-* Distributions: [[Anaconda]]
+* Distributions: [[Anaconda]] | [[ActivePython]]
 * Repository: [[PyPi]]
 * Libraries: [[NumPy]] | [[SciPy]]
 * Editors: [[Visual Studio Code]]

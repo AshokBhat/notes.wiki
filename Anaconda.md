@@ -4,5 +4,5 @@
 * Free and open-source
 * Package versions are managed by [[Conda]] packaging manager
 ## See also
-* [[Conda]]
-* [[pip (package manager)]]
+* [[CPython]] | [[Anaconda]] | [[ActivePython]]
+* [[pip (package manager)]]  | [[Conda]]

@@ -11,9 +11,13 @@
 * Released in 2008
 * Major revision, Not completely backward-compatible
 
+## Key tools
+* Interpreters: [[CPython]]
+* Packaging: [[pip (package manager)]] | [[Conda]]
+* Distributions: [[Anaconda]] | [[ActivePython]]
+* Repository: [[PyPi]]
+* Libraries: [[NumPy]] | [[SciPy]]
+* Editors: [[Visual Studio Code]]
+
 ## See also
-* [[CPython]]
-* [[Anaconda]] Python Distribution
-* [[PIP (package manager)]]
-* [[NumPy]]
-* [[SciPy]]
+* [[Python]] | [[R]] | [[Rust]] | [[Java]] | [[Javascript]] | [[C]] | [[C++]]
