@@ -30,7 +30,7 @@
 * M profile : [[ARMv6-M]] | [[ARMv7-M]] | [[ARMv7E-M]] | [[ARMv8-M]]
 
 ### Languages and tools
-* Languages : [[Python]] | [[Julia]] | [[R]]
+* Languages : [[Python]] | [[R]] | [[Rust]] | [[Java]] | [[Javascript]] | [[C]] | [[C++]] | [[Julia]] 
 * Compiler : [[GNU Toolchain]] | [[LLVM]] 
 * Others : [[Valgrind]] | [[QEMU]]
 
