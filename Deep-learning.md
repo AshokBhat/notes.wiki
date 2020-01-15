@@ -68,6 +68,25 @@
     
 ![Pooling](https://www.researchgate.net/publication/333593451/figure/fig2/AS:765890261966848@1559613876098/Illustration-of-Max-Pooling-and-Average-Pooling-Figure-2-above-shows-an-example-of-max.png)
 
+### Binary classification
+* Binomial classification
+* Task of classifying the elements of a given set into two groups on the basis of a classification rule.
+* Used to predict which group each one belongs to
+* Example - A "pass or fail" test 
 
+### Multiclass classification 
+* Also called multinomial 
+* It is a the problem of classifying instances into one of three or more classes
+
+### Logistic function
+* Common "S" shape (sigmoid curve)
+* Useful in many fields including artificial nueral networks
+
+### Perceptron
+* Binary classifier
+* ![Perceptron equation](https://wikimedia.org/api/rest_v1/media/math/render/svg/c27b30e07934b4fc8f346ec6fafd5b077d0d4efc)
+
+## Sigmoid neuron
+* Activation function is logisitic function as compared to step function for perceptron
 
 ## See also
