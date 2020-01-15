@@ -60,4 +60,14 @@
 - What is the response we expect? Continuous-response value
 - Examples: What is the price of a house in a specific city? what is the value of the stock? 
 
+### Max/Average pool
+* Sample-based discretization process
+* Down-sample an input representation
+    - Reduce dimensions
+    - Make assumptions about features contained in the sub-regions binned
+    
+![Pooling](https://www.researchgate.net/publication/333593451/figure/fig2/AS:765890261966848@1559613876098/Illustration-of-Max-Pooling-and-Average-Pooling-Figure-2-above-shows-an-example-of-max.png)
+
+
+
 ## See also
