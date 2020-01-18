@@ -17,7 +17,8 @@
 ## How it works
 ![LLVM ](https://blog.gopheracademy.com/postimages/advent-2018/llvm-ir-and-go/llvm_compiler_pipeline.png)
 
-## Major Releases
+## Release
+### Major Releases
 |Version|Date|
 |-|-|
 | 9.0.0  | 19 Sep 2019 |
@@ -30,7 +31,7 @@
 | 3.8.0  | 08 Mar 2016 |
 | 3.7.0  | 01 Sep 2015 |
 
-## Minor/update Releases
+### Minor/update Releases
 |Version|Date|
 |-|-|
 | 8.0.1  | 19 Jul 2019 |
