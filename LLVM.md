@@ -17,30 +17,32 @@
 ## How it works
 ![LLVM ](https://blog.gopheracademy.com/postimages/advent-2018/llvm-ir-and-go/llvm_compiler_pipeline.png)
 
-## Releases
+## Major Releases
 |Version|Date|
 |-|-|
 | 9.0.0  | 19 Sep 2019 |
-| 8.0.1  | 19 Jul 2019 |
 | 8.0.0  | 20 Mar 2019 |
+| 7.0.0  | 19 Sep 2018 |
+| 6.0.0  | 08 Mar 2018  |
+| 5.0.0  | 07 Sep 2017 |
+| 4.0.0  | 13 Mar 2017 |
+| 3.9.0  | 02 Sep 2016 |
+| 3.8.0  | 08 Mar 2016 |
+| 3.7.0  | 01 Sep 2015 |
+
+## Minor/update Releases
+|Version|Date|
+|-|-|
+| 8.0.1  | 19 Jul 2019 |
 | 7.1.0  | 10 May 2019 |
 | 7.0.1  | 21 Dec 2018 |
-| 7.0.0  | 19 Sep 2018 |
-| 6.0.1  | 5 Jul 2018  |
-| 6.0.0  | 8 Mar 2018  |
+| 6.0.1  | 05 Jul 2018  |
 | 5.0.2  | 16 May 2018 |
 | 5.0.1  | 21 Dec 2017 |
-| 5.0.0  | 07 Sep 2017 |
 | 4.0.1  | 04 Jul 2017 |
-| 4.0.0  | 13 Mar 2017 |
 | 3.9.1  | 23 Dec 2016 |
-| 3.9.0  | 02 Sep 2016 |
 | 3.8.1  | 11 Jul 2016 |
-| 3.8.0  | 08 Mar 2016 |
 | 3.7.1  | 05 Jan 2016 |
-| 3.7.0  | 01 Sep 2015 |
-| 3.6.2  | 16 Jul 2015 |
-| 3.6.1  | 26 May 2015 |
 
 ## See also
 * [[Intermediate Representation]]
