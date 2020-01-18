@@ -12,6 +12,7 @@
 * Libraries: [[NumPy]] | [[SciPy]] | [[Pandas]]
 * Free Editors: [[Visual Studio Code]] | Spyder | PyDev | IDLE
 * Paid Editors: PyCharm 
+* Debugger: pdb - The Python Debugger
 
 ## Python Standards
 ### Python 3

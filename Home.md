@@ -43,6 +43,7 @@
 * Libraries: [[NumPy]] | [[SciPy]] | [[Pandas]]
 * Free Editors: [[Visual Studio Code]] | Spyder | PyDev | IDLE
 * Paid Editors: PyCharm 
+* Debugger: pdb - The Python Debugger
 
 ### Cloud
 * Vendors: [[AWS]] | [[Microsoft Azure]] | [[Google Cloud]]
