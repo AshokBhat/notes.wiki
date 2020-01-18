@@ -1,4 +1,5 @@
 ### Machine Learning Concepts
+* [[Deep Learning]]
 * Types: [[Supervised Learning]] | [[Unsupervised Learning]] | [[Reinforcement learning]]
 * Networks: [[Convolutional Neural Network]] | [[Recurrent Neural Network]]
 * [[Activation function]]: [[ReLU]] | [[SoftMax]] 
