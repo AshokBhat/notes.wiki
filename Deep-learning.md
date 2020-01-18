@@ -40,10 +40,13 @@
 * Measures the accuracy of the network
 * Goal of training - Minimize the cost function
 
-
 ### Gradient descent
 * Optimization algorithm for minimizing the cost
 * Move a little, recalculate cost function, continue till we reach the bottom - minimum cost point
+
+### Stochastic Gradient Descent
+* Random samples from the training data are chosen in each run to update parameter during optimisation within the framework of gradient descent.
+* Converges much faster, but path is noiser
 
 ### Learning Rate
 * Amount of minimization in the cost function in each iteration
@@ -86,7 +89,16 @@
 * Binary classifier
 * ![Perceptron equation](https://wikimedia.org/api/rest_v1/media/math/render/svg/c27b30e07934b4fc8f346ec6fafd5b077d0d4efc)
 
-## Sigmoid neuron
+### Sigmoid neuron
 * Activation function is logisitic function as compared to step function for perceptron
+
+
+### Parameter
+* A variable of a model that the machine learning system trains on its own
+* Example - weights are parameters whose values the machine learning system gradually learns through successive training iterations
+
+### Hyperparameter
+* The "knobs" that you tweak during successive runs of training a model.
+* Example - learning rate
 
 ## See also
