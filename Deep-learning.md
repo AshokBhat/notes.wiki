@@ -55,9 +55,16 @@
 * A full training pass over the entire dataset such that each example has been seen once
 
 ### Classification
-- What is the classification? Process of predicting the class of given data points. Classes are sometimes called as targets/ labels or categories
-- binary classification examples: Is this mail spam or not? Will it rain today or not?
-- multi-class classification: Is this mail spam or important or promotion? Is this picture a cat or a dog or a tiger?
+* Process of predicting the class of given data points
+* Classes are sometimes called as targets/ labels or categories
+
+### Binary classification
+* Classifying into two groups
+* Example - Is this mail spam or not? Will it rain today or not?
+
+### Multiclass classification 
+* Classifying instances into one of three or more classes
+* Example - Is this mail spam or important or promotion? Is this picture a cat or a dog or a tiger?
 
 ### Regression
 - What is the response we expect? Continuous-response value
@@ -71,15 +78,6 @@
     
 ![Pooling](https://www.researchgate.net/publication/333593451/figure/fig2/AS:765890261966848@1559613876098/Illustration-of-Max-Pooling-and-Average-Pooling-Figure-2-above-shows-an-example-of-max.png)
 
-### Binary classification
-* Binomial classification
-* Task of classifying the elements of a given set into two groups on the basis of a classification rule.
-* Used to predict which group each one belongs to
-* Example - A "pass or fail" test 
-
-### Multiclass classification 
-* Also called multinomial 
-* It is a the problem of classifying instances into one of three or more classes
 
 ### Logistic function
 * Common "S" shape (sigmoid curve)
