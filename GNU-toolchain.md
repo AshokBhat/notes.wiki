@@ -3,10 +3,10 @@
 
 ## Components
 * GNU make
-* GNU Compiler Collection (GCC)
-* GNU C Library (glibc): core C library including headers, libraries, and dynamic loader
-* GNU Binutils: a suite of tools including linker, assembler and other tools
-* GNU Debugger (GDB): a code debugging tool
+* GNU Compiler Collection ([[GCC]])
+* GNU C Library ([[glibc]]): core C library including headers, libraries, and dynamic loader
+* GNU [[Binutils]]: a suite of tools including linker, assembler and other tools
+* GNU Debugger ([[GDB]]): a code debugging tool
 * GNU build system (autotools): Autoconf, Automake and Libtool
 
 ## Linux distribution versions
@@ -22,4 +22,5 @@
 |Amazon Linux 2|7.3|2.26 (Aug 17)|
 
 ## See also
+* [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]]
 * [[LLVM]]
