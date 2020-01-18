@@ -1,0 +1,27 @@
+## About
+* GNU Debugger (GDB): a code debugging tool
+
+## Versions
+|Release |Release date|Notes|
+|-|-|-|
+| GDB 8.3.1 | Sep 20th, 2019| |
+| GDB 8.3   | May 11th, 2019| |
+| GDB 8.2.1 | Dec 23rd, 2018| |
+| GDB 8.2   | Sep 05th, 2018| |
+| GDB 8.1.1 | Jul 31st, 2018| |
+| GDB 8.1   | Jan 31st, 2018| |
+| GDB 8.0.1 | Sep 07th, 2017| |
+| GDB 8.0   | Jun 04th, 2017| |
+| GDB 7.12.1| Jan 21st, 2017| |
+| GDB 7.12  | Oct 07th, 2016| |
+| GDB 7.11.1| May 31st, 2016| |
+| GDB 7.11  | Feb 24th, 2016| |
+| GDB 7.10.1| Dec 05th, 2015| |
+| GDB 7.10  | Aug 28th, 2015| |
+| GDB 7.9.1 | May 13th, 2015| |
+
+## Further information
+* https://sourceware.org/gdb/wiki/
+
+## See also
+* [[LLVM]]
