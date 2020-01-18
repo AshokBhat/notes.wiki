@@ -2,6 +2,18 @@
 * Compiler Infrastructure
 * Open source
 
+## Key subprojects
+* LLVM Core libraries: Source- and target-independent optimizer, along with code generation support
+* Clang : C/C++/Objective-C compiler
+* libc++: C++ Standard Library
+* [[libc|llvm-libc]]: C Standard library
+* compiler-rt 
+    - Low-level code generator support routine implementations when a target doesn't have native support.
+    - Run-time libraries for dynamic testing tools such as AddressSanitizer, ThreadSanitizer, MemorySanitizer, and DataFlowSanitizer.
+* OpenMP : OpenMP runtime
+* LLD : linker
+* LLDB : native debugger
+
 ## How it works
 ![LLVM ](https://blog.gopheracademy.com/postimages/advent-2018/llvm-ir-and-go/llvm_compiler_pipeline.png)
 
