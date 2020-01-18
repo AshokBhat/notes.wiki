@@ -35,12 +35,12 @@
 * Others : [[Valgrind]] | [[QEMU]]
 
 ### [[Python]] related
-* Interpreters: [[CPython]]
-* Packaging: [[pip (package manager)]] | [[Conda]]
+* Interpreters: [[CPython]] | [[PyPy]] | [[Jython]] | [[IronPython]]
+* Packaging: [[pip|pip (package manager)]] | [[conda]]
 * Distributions: [[Anaconda]] | [[ActivePython]]
-* Repository: [[PyPi]]
-* Libraries: [[NumPy]] | [[SciPy]]
-* Editors: [[Visual Studio Code]]
+* Repository: [[PyPI]]
+* Libraries: [[NumPy]] | [[SciPy]] | [[Pandas]]
+* Editors: [[Visual Studio Code]] | [[PyCharm]]
 
 ### Cloud
 * Vendors: [[AWS]] | [[Microsoft Azure]] | [[Google Cloud]]
