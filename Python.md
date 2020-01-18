@@ -14,11 +14,10 @@
 
 ## Key tools
 * Interpreters: [[CPython]] | [[PyPy]] | [[Jython]] | [[IronPython]]
-* Packaging: [[pip (package manager)]] | [[Conda]]
+* Packaging: [[pip|pip (package manager)]] | [[conda]]
 * Distributions: [[Anaconda]] | [[ActivePython]]
 * Repository: [[PyPI]]
 * Libraries: [[NumPy]] | [[SciPy]] | [[Pandas]]
 * Editors: [[Visual Studio Code]] | [[PyCharm]]
-
 ## See also
 * [[Python]] | [[R]] | [[Rust]] | [[Java]] | [[Javascript]] | [[C]] | [[C++]] | [[Julia]]
