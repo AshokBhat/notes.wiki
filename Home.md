@@ -36,12 +36,13 @@
 * Others : [[Valgrind]] | [[QEMU]]
 
 ### [[Python]] related
-* Interpreters: [[CPython]] | [[PyPy]] | [[Jython]] | [[IronPython]]
-* Packaging: [[pip|pip (package manager)]] | [[conda]]
-* Distributions: [[Anaconda]] | [[ActivePython]]
+* Open source distributions: [[CPython]] | [[PyPy]] | [[Jython]] | [[IronPython]] | WinPython
+* Package manager: [[pip|pip (package manager)]] | [[conda]]
+* Commercial distributions: [[Anaconda]] | [[ActivePython]]
 * Repository: [[PyPI]]
 * Libraries: [[NumPy]] | [[SciPy]] | [[Pandas]]
-* Editors: [[Visual Studio Code]] | [[PyCharm]]
+* Free Editors: [[Visual Studio Code]] | Spyder | PyDev | IDLE
+* Paid Editors: PyCharm 
 
 ### Cloud
 * Vendors: [[AWS]] | [[Microsoft Azure]] | [[Google Cloud]]
