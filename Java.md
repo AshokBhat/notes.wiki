@@ -1,6 +1,14 @@
 ## About
 * Programming language
 ## Releases
+### LTS release support
+|Version|Release| Support|
+|-|-|-|-|
+|Java SE 8 LTS |Mar 14|Jan 19 for Oracle (commercial) <br> Dec 20 for Oracle (personal use) <br> Jun 23 for Amazon Corretto 
+|Java SE 11 LTS|Sep 18|Aug 24 for Amazon Corretto |
+|Java SE 17 LTS|Sep 21|TBA|
+
+### All releases
 |Version|Release| End of Free Public Updates| Extended support|
 |-|-|-|-|
 |Java SE 7     |Jul 11| Apr 15|  July 22|
