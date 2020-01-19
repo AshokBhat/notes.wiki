@@ -3,8 +3,7 @@
 
 ## Major versions
 ### C99
-In March 2000, ANSI adopted the ISO/IEC 9899:1999 standard. This standard is commonly referred to as C99. 
-Some notable additions to the previous standard include:
+* Adopted in 2000
 * New built-in data types: 
     - `long long`
     - `_Bool`
@@ -27,6 +26,11 @@ Some notable additions to the previous standard include:
 * Removed several dangerous C89 language features 
     - implicit function declarations 
     - implicit int
+    
+### C11
+* TBD
+### C18
+* TBD
 
 ## See also
 * [[Python]] | [[R]] | [[Rust]] | [[Java]] | [[Javascript]] | [[C]] | [[C++]] | [[Julia]]
