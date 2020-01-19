@@ -18,7 +18,6 @@
 * Two releases per year
 * Support for 6 months for normal releases
 * Longer support for LTS releases 
-* LTS releases updated
 
 ### LTS release support
 |Version|Release| Support|
