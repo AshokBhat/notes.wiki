@@ -4,18 +4,15 @@
 ## Java distributions
 |Provider | Free Builds from Source | Free Binary  Distributions | Extended Updates | Commercial support | Permissive license|
 |-------------------|-------------|---------------|----------|------------|------------|
-| AdoptOpenJDK      |    Yes      |    Yes        |   Yes    |   No       |   Yes      |
-| Amazon – Corretto |    Yes      |    Yes        |   Yes    |   No       |   Yes      |
-| Azul Zulu         |    No       |    Yes        |   Yes    |   Yes      |   Yes      |
-| BellSoft Liberica |    No       |    Yes        |   Yes    |   Yes      |   Yes      |
-| IBM               |    No       |    No         |   Yes    |   Yes      |   Yes      |
-| jClarity          |    No       |    No         |   Yes    |   Yes      |   Yes      |
-| OpenJDK           |    Yes      |    Yes        |   Yes    |   No       |   Yes      |
-| Oracle JDK        |    No       |    Yes        |   No**   |   Yes      |   No       |
-| Oracle OpenJDK    |    Yes      |    Yes        |   No     |   No       |   Yes      |
-| ojdkbuild         |    Yes      |    Yes        |   No     |   No       |   Yes      |
-| RedHat            |    Yes      |    Yes        |   Yes    |   Yes      |   Yes      |
-| SapMachine        |    Yes      |    Yes        |   Yes    |   Yes      |   Yes      |
+| AdoptOpenJDK      |    :o:      |    :o:        |   :o:    |   :x:       |   :o:      |
+| Amazon - Corretto |    :o:      |    :o:        |   :o:    |   :x:       |   :o:      |
+| IBM               |    :x:      |    :x:         |   :o:    |   :o:      |   :o:      |
+| jClarity          |    :x:      |    :x:         |   :o:    |   :o:      |   :o:      |
+| OpenJDK           |    :o:      |    :o:        |   :o:    |   :x:       |   :o:      |
+| Oracle JDK        |    :x:      |    :o:        |   :x:     |   :o:      |   :x:       |
+| Oracle OpenJDK    |    :o:      |    :o:        |   :x:     |   :x:       |   :o:      |
+| RedHat            |    :o:      |    :o:        |   :o:    |   :o:      |   :o:      |
+| SapMachine        |    :o:      |    :o:        |   :o:    |   :o:      |   :o:      |
 
 ## Java VMs
 * Hotspot
