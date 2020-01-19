@@ -11,4 +11,4 @@
 
 ## See also
 * [[Arm Optimized Routines]]
-* [[libc]] | [[glibc]] | [[newlib]] | [[musl]] | [[bionic]]
+* [[libc]] : [[glibc]] | [[llvm libc]] | [[newlib]] | [[musl]] | [[bionic]]
