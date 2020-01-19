@@ -1,5 +1,19 @@
 ## About
 * Programming language
+## Releases
+|Version|Release| End of Free Public Updates| Extended support|
+|-|-|-|-|
+|Java SE 7     |Jul 11| Apr 15|  July 22|
+|Java SE 8 LTS |Mar 14| |Mar 25|
+|Java SE 9     |Sep 17| Mar 18 for OpenJDK  |N/A|
+|Java SE 10    |Mar 18| Sep 18 for OpenJDK  |N/A|
+|Java SE 11 LTS|Sep 18| |Sep 26|
+|Java SE 12    |Mar 19| Sep 19 for OpenJDK  |N/A|
+|Java SE 13    |Sep 19| Mar 20 for OpenJDK  |N/A|
+|Java SE 14    |Mar 20| Sep 20 for OpenJDK  |N/A|
+|Java SE 15    |Sep 20| Mar 21 for OpenJDK  |N/A|
+|Java SE 16    |Mar 21| Sep 21 for OpenJDK  |N/A|
+|Java SE 17 LTS|Sep 21| TBA |TBA|
 
 ## See also
 * [[Python]] | [[R]] | [[Rust]] | [[Java]] | [[Javascript]] | [[C]] | [[C++]] | [[Julia]]
