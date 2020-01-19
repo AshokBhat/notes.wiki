@@ -4,7 +4,6 @@
 ## Key terms
 * JVM    : Java virtual machine
 * Hotspot: JIT compiler in OpenJDK
-* OpenJDK: Open source implementation of Java
 * JDK    : Java developement kit
 * JRE    : Java runtime environment
 
@@ -13,13 +12,13 @@
 ## Java distributions
 ### Free
 * [[Amazon]] Coretto
-* [[Oracle]] OpenJDK
+* Oracle OpenJDK
 * [[Red Hat]] OpenJDK
 * [[Debian]] OpenJDK
 * AdoptOpenJDK
 
 ### Commercial
-* [[Oracle]] JDK - No longer free for production use
+* Oracle JDK - No longer free for production use
 
 
 ## Releases
