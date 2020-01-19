@@ -1,5 +1,25 @@
 ## About
 * Programming language
+
+## Java distributions
+|Provider | Free Builds from Source | Free Binary  Distributions | Extended Updates | Commercial support | Permissive license|
+|-------------------|-------------|---------------|----------|------------|------------|
+| AdoptOpenJDK      |    Yes      |    Yes        |   Yes    |   No       |   Yes      |
+| Amazon – Corretto |    Yes      |    Yes        |   Yes    |   No       |   Yes      |
+| Azul Zulu         |    No       |    Yes        |   Yes    |   Yes      |   Yes      |
+| BellSoft Liberica |    No       |    Yes        |   Yes    |   Yes      |   Yes      |
+| IBM               |    No       |    No         |   Yes    |   Yes      |   Yes      |
+| jClarity          |    No       |    No         |   Yes    |   Yes      |   Yes      |
+| OpenJDK           |    Yes      |    Yes        |   Yes    |   No       |   Yes      |
+| Oracle JDK        |    No       |    Yes        |   No**   |   Yes      |   No       |
+| Oracle OpenJDK    |    Yes      |    Yes        |   No     |   No       |   Yes      |
+| ojdkbuild         |    Yes      |    Yes        |   No     |   No       |   Yes      |
+| RedHat            |    Yes      |    Yes        |   Yes    |   Yes      |   Yes      |
+| SapMachine        |    Yes      |    Yes        |   Yes    |   Yes      |   Yes      |
+
+## Java VMs
+* Hotspot
+
 ## Releases
 ### LTS release support
 |Version|Release| Support|
