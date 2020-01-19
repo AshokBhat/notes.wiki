@@ -14,7 +14,7 @@
 * OpenJDK distributions: RedHat, Amazon Coretto, Debian, AdoptOpenJDK
 
 ## Java Language releases
-### All releases
+### Releases
 * Two releases per year
 * Support for 6 months for normal releases
 * Longer support for LTS releases 
