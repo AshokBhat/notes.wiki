@@ -4,15 +4,15 @@
 ## Java distributions
 |Provider | Free Builds from Source | Free Binary  Distributions | Extended Updates | Commercial support | Permissive license|
 |-------------------|-------------|---------------|----------|------------|------------|
-| AdoptOpenJDK      |    :o:      |    :o:        |   :o:    |   :x:       |   :o:      |
-| Amazon - Corretto |    :o:      |    :o:        |   :o:    |   :x:       |   :o:      |
-| IBM               |    :x:      |    :x:         |   :o:    |   :o:      |   :o:      |
-| jClarity          |    :x:      |    :x:         |   :o:    |   :o:      |   :o:      |
-| OpenJDK           |    :o:      |    :o:        |   :o:    |   :x:       |   :o:      |
-| Oracle JDK        |    :x:      |    :o:        |   :x:     |   :o:      |   :x:       |
-| Oracle OpenJDK    |    :o:      |    :o:        |   :x:     |   :x:       |   :o:      |
-| RedHat            |    :o:      |    :o:        |   :o:    |   :o:      |   :o:      |
-| SapMachine        |    :o:      |    :o:        |   :o:    |   :o:      |   :o:      |
+| AdoptOpenJDK      |             |               |          |   :x:       |            |
+| Amazon - Corretto |             |               |          |   :x:       |            |
+| IBM               |    :x:      |    :x:         |          |            |            |
+| jClarity          |    :x:      |    :x:         |          |            |            |
+| OpenJDK           |             |               |          |   :x:       |            |
+| Oracle JDK        |    :x:      |               |   :x:     |            |   :x:       |
+| Oracle OpenJDK    |             |               |   :x:     |   :x:       |            |
+| RedHat            |             |               |          |            |            |
+| SapMachine        |             |               |          |            |            |
 
 ## Java VMs
 * Hotspot
