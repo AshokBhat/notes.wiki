@@ -58,7 +58,9 @@
 * [[SPEC]] : [[SPEC CPU 2017]] | [[SPEC OMP 2012]] | [[SPEC MPI 2007]]
 
 ### Toolchain
-* [[libc]] : [[glibc]] | [[newlib]] | [[musl]] | [[bionic]]
+* [[libc]] : [[glibc]] | [[llvm libc]] | [[newlib]] | [[musl]] | [[bionic]]
+* [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]]
+* [[LLVM Toolchain|llvm]]: [[llvm]] | [[llvm libc]] | [[lldb]] | [[lld]]
 
 ### Licenses
 * [[Copyleft]] : [[GPL License]]
