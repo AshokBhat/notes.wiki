@@ -13,6 +13,13 @@
 |6  |Nov 2010| May 10, 2016 |May 10, 2017 | Nov 30, 2020 | 6.10 |
 
 ## RHEL 8 
+### Releases
+|Version|Release|Configuration|
+|-|-|
+|RHEL 8.0|May 7, 2019|Linux kernel 4.18.0-80 |
+|RHEL 8.1|Nov 5, 2019|Linux kernel 4.18.0-147|
+|RHEL 8.2|TBC           | |
+
 ### Release cycle
 ![](https://access.redhat.com/sites/default/files/images/rhel_8_life_cycle_8_0919_releases.png)
 ### Life cycle
