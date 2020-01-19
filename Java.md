@@ -1,21 +1,26 @@
 ## About
 * Programming language
 
-## Java distributions
-|Provider | Free Builds from Source | Free Binary  Distributions | Extended Updates | Commercial support | Permissive license|
-|-------------------|-------------|---------------|----------|------------|------------|
-| AdoptOpenJDK      |             |               |          |   :x:       |            |
-| Amazon - Corretto |             |               |          |   :x:       |            |
-| IBM               |    :x:      |    :x:         |          |            |            |
-| jClarity          |    :x:      |    :x:         |          |            |            |
-| OpenJDK           |             |               |          |   :x:       |            |
-| Oracle JDK        |    :x:      |               |   :x:     |            |   :x:       |
-| Oracle OpenJDK    |             |               |   :x:     |   :x:       |            |
-| RedHat            |             |               |          |            |            |
-| SapMachine        |             |               |          |            |            |
+## Key terms
+* JVM    : Java virtual machine
+* Hotspot: JIT compiler in OpenJDK
+* OpenJDK: Open source implementation of Java
+* JDK    : Java developement kit
+* JRE    : Java runtime environment
 
-## Java VMs
-* Hotspot
+![](https://static.javatpoint.com/images/jdk2.png)
+
+## Java distributions
+### Free
+* [[Amazon]] Coretto
+* [[Oracle]] OpenJDK
+* [[Red Hat]] OpenJDK
+* [[Debian]] OpenJDK
+* AdoptOpenJDK
+
+### Commercial
+* [[Oracle]] JDK - No longer free for production use
+
 
 ## Releases
 ### LTS release support
