@@ -1,5 +1,8 @@
-## About
-* Rust is a safe, productive, high-performance, and low-level programming language
+## Rust
+* A safe, productive, high-performance, and low-level programming language
+* Syntactically similar to [[C++]]
+* Designed to provide better memory safety while maintaining high performance
+* Designed to be memory safe: No null pointers, dangling pointers, or data races in safe code
 
 ## Features
 ### Rust is safe
@@ -16,7 +19,7 @@
 * Rust gives you a lot of confidence to change and refactor your program, even after time has passed, because it checks all of those things every time
 
 ### Rust is high-performance
-* Just like `C` or `C++`, Rust gives you complete control
+* Just like [[C]] or [[C++]], Rust gives you complete control
 * Compile-time safety checks, correctness checks, and memory management decisions for zero runtime impact
 * Automatic memory management without garbage collection
 * Zero-cost abstractions so your code runs fast while being fun to write as well
@@ -25,6 +28,10 @@
 * Low-level without some of the worst parts of being a low-level language
 * Complete control without unnecessary burden
 * `unsafe` allows you to tell the Rust compiler that you know better!
+
+## Tools
+* Compiler - [[LLVM]] based compiler
+
 
 ## See also
 * [[Python]] | [[R]] | [[Rust]] | [[Java]] | [[Javascript]] | [[C]] | [[C++]] | [[Julia]] | [[Julia]]
