@@ -44,4 +44,4 @@
 * [[ActivePython]]: Commercial distribution. Uses [[pip|pip (package manager)]]
 
 ## See also
-* [[Python]] | [[R]] | [[Rust]] | [[Java]] | [[Javascript]] | [[C]] | [[C++]] | [[Julia]]
+* [[Python]] | [[R]] | [[Rust]] | [[Java]] | [[Javascript]] | [[C]] | [[C++]] | [[Julia]] | [[Go]]

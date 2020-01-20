@@ -3,5 +3,5 @@
 * Well-suited for high-performance numerical analysis and computational science
 
 ## See Also
-* [[Python]] | [[R]] | [[Rust]] | [[Java]] | [[Javascript]] | [[C]] | [[C++]] | [[Julia]] | [[Julia]]
+* [[Python]] | [[R]] | [[Rust]] | [[Java]] | [[Javascript]] | [[C]] | [[C++]] | [[Julia]] | [[Go]]
 * [[Jupyter]]
