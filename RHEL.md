@@ -28,6 +28,10 @@
 ## Link with RHEL and CentOS
 ![fedora-redhat-centos](https://danielmiessler.com/images/fedora-redhat-centos-e1454762810478.png)
 
+## [[Red Hat Developer Toolset]]
+* Delivers the latest stable versions of essential GCC C, C++, Fortran, and supporting development tools
+
+
 ## See also
 * [[Fedora]] | [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] 
 * [[OpenSUSE]] | [[SLES]] 
