@@ -21,14 +21,15 @@
 ### Recent releases
 |Version|Date|Notes|
 |-|-|-|
-|5.4  |24 Nov 2019 (70 days)|
-|5.3  |15 Sep 2019 (70 days)|
-|5.2  |07 Jul 2019 (63 days)|
-|5.1  |05 May 2019 (63 days)|
-|5.0  |03 Mar 2019 (70 days)|
-|4.20 |23 Dec 2018 (62 days)|
-|4.19 |22 Oct 2018 (71 days)|
-|4.18 |12 Aug 2018 (70 days)|
+|5.4  |24 Nov 2019 (70 days)||
+|5.3  |15 Sep 2019 (70 days)||
+|5.2  |07 Jul 2019 (63 days)||
+|5.1  |05 May 2019 (63 days)||
+|5.0  |03 Mar 2019 (70 days)||
+|4.20 |23 Dec 2018 (62 days)||
+|4.19 |22 Oct 2018 (71 days)||
+|4.18 |12 Aug 2018 (70 days)||
+
 (Source: https://kernelnewbies.org/LinuxVersions)
 
 ## See also
