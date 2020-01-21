@@ -5,7 +5,8 @@
 - Day-to-day development discussions take place on the Linux kernel mailing list (LKML)
 - GPLv2 license 
 ## Releases
-### SLTS: Super-long-term support (SLTS) kernel, with planned support for atleast ten years
+### SLTS
+* Super-long-term support (SLTS) kernel, with planned support for atleast ten years
 
 ### LTS releases
 |Version|Date|Latest version|Projected EOL| SLTS|
