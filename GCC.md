@@ -1,6 +1,17 @@
 ## About
 * GNU Compiler Collection (GCC)
 
+## Development stages
+|Stage| GCC 8 | GCC 9| GCC 10|
+|-|-|-|-|
+|Stage 1 start|2017-04-20|-|-|
+|Stage 3 start|2017-11-18|-|-|
+|Stage 4 start|2018-01-15|-|-|
+|Branch creation|2018-04-25|-|-|
+|x.1 release|2018-05-02|-|-|
+|x.2 release|2018-07-26|-|-|
+|x.3 release|2019-02-22|-|-|
+
 ## Release
 ### Major Releases
 |Release |Release date|Notes|
