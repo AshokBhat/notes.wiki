@@ -4,13 +4,13 @@
 ## Development stages
 |Stage| GCC 8 | GCC 9| GCC 10|
 |-|-|-|-|
-|Stage 1 start|2017-04-20|-|-|
-|Stage 3 start|2017-11-18|-|-|
-|Stage 4 start|2018-01-15|-|-|
-|Branch creation|2018-04-25|-|-|
-|x.1 release|2018-05-02|-|-|
-|x.2 release|2018-07-26|-|-|
-|x.3 release|2019-02-22|-|-|
+|Stage 1 start  |2017-04-20|2018-04-25|2019-04-25|
+|Stage 3 start  |2017-11-18|2018-11-12|2019-11-17|
+|Stage 4 start  |2018-01-15|2019-01-07|2020-01-13|
+|Branch creation|2018-04-25|2019-04-25|-|
+|x.1 release    |2018-05-02|2019-05-03|-|
+|x.2 release    |2018-07-26|2019-08-12|-|
+|x.3 release    |2019-02-22|-|-|
 
 ## Release
 ### Major Releases
