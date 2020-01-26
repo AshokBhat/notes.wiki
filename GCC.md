@@ -47,6 +47,13 @@
 | GCC 6.2 | August 22, 2016| |
 | GCC 5.2 | July 16, 2015| |
 
+## Internals
+### Intrinsic implementation
+* asm - least optimal - Intrinsic directly maps to asm
+* UNSPEC - GCC does not understand
+* SPEC - GCC partially understands
+* Native - GCC fully understands 
+
 ## See also
 * [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]]
 * [[LLVM Toolchain|llvm]]: [[llvm]] | [[llvm libc]] | [[lldb]] | [[lld]]
