@@ -11,13 +11,12 @@
 ### LTS releases
 |Version|Date|Latest version|Projected EOL| SLTS|
 |-|-|-|-|-|
-|3.16| Aug 14|3.16.81 | Jun 2020|:x:|
-|4.4 | Jan 16|4.4.210 | Feb 2022|:heavy_check_mark:|
-|4.9 | Dec 16|4.9.210 | Jan 2023|:x:|
-|4.14| Nov 17|4.14.166| Jan 2024|:x:|
-|4.19| Oct 18|4.19.97 | Dec 2020|:heavy_check_mark:|
-|5.4 | Nov 19|5.4.13  | Dec 2021|:x:|
-
+|5.4 | 2019-11-24 |5.4.13  | Dec 2021|:x:|
+|4.19| 2018-10-22 |4.19.97 | Dec 2020|:heavy_check_mark:|
+|4.14| 2017-11-12 |4.14.166| Jan 2024|:x:|
+|4.9 | 2016-12-11 |4.9.210 | Jan 2023|:x:|
+|4.4 | 2016-01-10 |4.4.210 | Feb 2022|:heavy_check_mark:|
+|3.16| 2014-08-03 |3.16.81 | Jun 2020|:x:|
 
 ### Recent releases
 |Version|Date|Notes|
