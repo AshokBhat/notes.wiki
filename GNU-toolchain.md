@@ -21,6 +21,8 @@
 |SLES 15|7.1|2.26 (Aug 17)|
 |Amazon Linux 2|7.3|2.26 (Aug 17)|
 
+See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatibility_matrix
+
 ## See also
 * [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]]
 * [[LLVM Toolchain|llvm]]: [[llvm]] | [[llvm libc]] | [[lldb]] | [[lld]]
