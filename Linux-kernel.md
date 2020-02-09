@@ -32,6 +32,13 @@
 
 (Source: https://kernelnewbies.org/LinuxVersions)
 
+## Distribution kernels
+* Many Linux distributions provide their own "long term maintenance" kernels
+* May or may not be based on those maintained by kernel developers
+* Not hosted at kernel.org 
+* Not supported by kernel developers
+
+
 ## See also
 * [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[Ubuntu]]
 * [[Red Hat]] | [[SUSE]] | [[Canonical]] | [[Amazon]]
