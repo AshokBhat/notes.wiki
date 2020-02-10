@@ -14,7 +14,7 @@
 
 ### Hardware
 * x86 CPU : [[Intel]] | [[AMD]]
-* [[Arm]] CPU: [[AWS]] | [[Marvell Technology Group]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere Computing]]
+* [[Arm]] CPU: [[AWS]] | [[Marvell]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere|Ampere Computing]]
 * [[GPU]] : [[AMD]] | [[NVIDIA]]
 * ML Accelerators: [[GraphCore]] | [[Habana Labs]] | [[Groq]]
 * Connectors: [[PCIe]] | [[NVLink]] | [[Infiniband]] | [[Ethernet]]
