@@ -11,6 +11,7 @@
 |   Cortex-M23  |   2016    |   [[ARMv8-M]] Baseline    |
 |   Cortex-M33  |   2016    |   [[ARMv8-M]] Mainline    |
 |   Cortex-M35P |   2018    |   [[ARMv8-M]] Mainline    |
+|   Cortex-M55  |   2020    |   Armv8.1-M |
 
 ### Cortex-R cores
 |   Core    |   Released    |   Architecture    |
