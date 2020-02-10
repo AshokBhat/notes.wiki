@@ -1,4 +1,4 @@
-## About
+## Marvell Technology Group
 * Fabless semiconductor company
 
 ## Arm server products
