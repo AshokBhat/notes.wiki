@@ -12,6 +12,7 @@
 | binutils-2.31    | 2018-07-14| 
 | binutils-2.32    | 2019-02-02| 
 | binutils-2.33.1  | 2019-10-12| 
+| binutisl-2.34    | 2020-02-01|
 
 ## See also
 * [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]]
