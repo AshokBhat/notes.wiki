@@ -10,4 +10,4 @@
 * [[AWS Graviton]] | [[AWS Inferentia]]
 
 ## See Also
-* [[Microsoft Azure]]
+* [[Microsoft Azure]] | [[Google Cloud]]
