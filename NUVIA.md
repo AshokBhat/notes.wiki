@@ -6,4 +6,9 @@
 ## Founders
 * John Bruno, Manu Gulati and Gerard Williams III 
 
+### SoC plans
+* SoC for HyperScalers
+* SoC will have cores that 
+
+
 
