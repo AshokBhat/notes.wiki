@@ -4,7 +4,6 @@
 
 ## Products
 ### Second-generation chip
-Source: [Ampere Gears Up to Launch 7nm, 80-Core Arm Chip for Cloud Data Centers][1]
 * SoC Code name : Quicksilver
 * 80 cores
 * TSMC 7nm
@@ -16,10 +15,14 @@ Source: [Ampere Gears Up to Launch 7nm, 80-Core Arm Chip for Cloud Data Centers]
 ### Roadmap
 ![Ampere Roadmap](https://images.anandtech.com/doci/15253/roadmap_575px.JPG)
 
-Source: [80-Core N1 Next-Gen Ampere, ‘QuickSilver’: The Anti-Graviton2][2]
 ## See also
 * x86 CPU : [[Intel]] | [[AMD]]
 * [[Arm]] CPU: [[AWS]] | [[Marvell]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere|Ampere Computing]] | [[Nuvia]]
+
+## References
+* [Ampere Gears Up to Launch 7nm, 80-Core Arm Chip for Cloud Data Centers][1]
+* [80-Core N1 Next-Gen Ampere, ‘QuickSilver’: The Anti-Graviton2][2]
+
 
 [1]:https://www.datacenterknowledge.com/hardware/ampere-gears-launch-7nm-80-core-arm-chip-cloud-data-centers
 [2]:https://www.anandtech.com/show/15253/80core-n1-nextgen-ampere-quicksilver-the-antigraviton2
