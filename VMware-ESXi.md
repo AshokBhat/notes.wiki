@@ -3,5 +3,6 @@
 * ESX runs on bare metal (without running an operating system)
 
 ## See also  
-* [[Hyper-V]] - a competitor of VMware ESX from Microsoft
+* [[VMware]]
+* [[Hyper-V]] - a competitor of VMware ESX from [[Microsoft]]
 * [[Xen]] - an open-source hypervisor platform
