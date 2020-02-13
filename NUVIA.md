@@ -10,8 +10,14 @@
 * Arm-based SoC for HyperScalers
 * No plan to use existing Arm cores - "We are going to use an Arm ISA, but we are doing it as a clean sheet architecture from the ground up that is built for the hyperscaler world"
 
+## See also
+* x86 CPU : [[Intel]] | [[AMD]]
+* [[Arm]] CPU: [[AWS]] | [[Marvell]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere|Ampere Computing]] | [[Nuvia]]
+
 ## References
 * https://www.nextplatform.com/2020/02/11/throwing-down-the-gauntlet-to-cpu-incumbents
+
+
 
 
 
