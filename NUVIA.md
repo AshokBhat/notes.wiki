@@ -7,8 +7,10 @@
 * John Bruno, Manu Gulati and Gerard Williams III 
 
 ### SoC plans
-* SoC for HyperScalers
-* SoC will have cores that 
+* Arm-based SoC for HyperScalers
+* No plan to use existing Arm cores - "We are going to use an Arm ISA, but we are doing it as a clean sheet architecture from the ground up that is built for the hyperscaler world"
+
+## Source: https://www.nextplatform.com/2020/02/11/throwing-down-the-gauntlet-to-cpu-incumbents
 
 
 
