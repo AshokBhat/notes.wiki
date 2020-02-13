@@ -1,7 +1,7 @@
 ## About
 * Founded in 2019 by former [[Apple]] & [[Google]] chip architects
 * $53M Series A funding from Dell Technologies Capital and others.
-* Processors for Data centers
+* SoC for hyperscalers
 
 ## Founders
 * John Bruno, Manu Gulati and Gerard Williams III 
@@ -10,7 +10,8 @@
 * Arm-based SoC for HyperScalers
 * No plan to use existing Arm cores - "We are going to use an Arm ISA, but we are doing it as a clean sheet architecture from the ground up that is built for the hyperscaler world"
 
-## Source: https://www.nextplatform.com/2020/02/11/throwing-down-the-gauntlet-to-cpu-incumbents
+## References
+* https://www.nextplatform.com/2020/02/11/throwing-down-the-gauntlet-to-cpu-incumbents
 
 
 
