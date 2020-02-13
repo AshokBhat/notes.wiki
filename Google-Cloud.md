@@ -8,6 +8,6 @@
 |2019|$8.9 billion|+53%|
 |2018|$5.8 billion|+44%|
 |2017|$4.0 billion||
+
 ## See also
-* [[AWS]]
-* [[Microsoft Azure]]
+* [[Amazon Web Services|AWS]] | [[Microsoft Azure]] | [[Google Cloud]]

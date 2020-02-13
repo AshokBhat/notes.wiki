@@ -2,6 +2,14 @@
 * [[Amazon]] Web Services
 * Cloud service provider 
 
+## Financials
+|Year|Revenue|Change|
+|-|-|-|
+|2019|$35 billion|+36%|
+|2018|||
+|2017|||
+
+
 ## Key services
 * [[AWS SageMaker]] | [[AWS Lambda]]
 * [[AWS EC2]] | [[AWS Elastic Inference]]
@@ -10,4 +18,4 @@
 * [[AWS Graviton]] | [[AWS Inferentia]]
 
 ## See Also
-* [[Microsoft Azure]] | [[Google Cloud]]
+* [[Amazon Web Services|AWS]] | [[Microsoft Azure]] | [[Google Cloud]]
