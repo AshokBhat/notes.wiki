@@ -34,6 +34,7 @@
 |   [[Marvell]] |   ThunderX4   |   ?    |   ?   ||
 |   [[Fujitsu]] |   A64fx |   2019    |   [[ARMv8.2-A]]   ||
 | [[Huawei]] | KunPeng 920 | 2019 |   [[ARMv8.2-A]]   || 
+| [[Nuvia]] | ? | ? |   ?   || 
 
 ### Mobile/Client cores
 |   Vendor  |   Core    |   Released    |   Architecture    | Comments |
