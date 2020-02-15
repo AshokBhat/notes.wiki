@@ -4,6 +4,7 @@
 ## Versions
 |Release |Release date|Notes|
 |-|-|-|
+| GDB 9.1   | Feb 08th, 2020| |
 | GDB 8.3.1 | Sep 20th, 2019| |
 | GDB 8.3   | May 11th, 2019| |
 | GDB 8.2.1 | Dec 23rd, 2018| |
