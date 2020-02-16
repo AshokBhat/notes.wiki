@@ -1,9 +1,8 @@
 ## About
-* DNN performance primitives library
-* For [[Intel]] hardware
+* DNN performance primitives library for [[Intel]] hardware
 * [[C]] and [[C++]] APIs
-* Open Source GitHub project
-* [[Apache 2.0|Apache License]] license. 
+* Open Source GitHub project, [[Apache 2.0|Apache License]] license. 
+* Detects ISA at runtime and uses JIT code-gen
 
 ### Relationship with Intel MKL
 * 0.21.x - Could use Intel MKL for faster GEMMs on older platforms.
@@ -36,10 +35,6 @@
     - include - `mkldnn.h`, `mkldnn.hpp`...
     - examples - RNN/CNN inference/training FP32/BF16/INT8
     - LICENSE, README.md
-
-### Code generation
-* Detects ISA at runtime and JIT code-gen
-
 
 ### Why open source?
 ["As we introduced DNN extensions to Intel MKL 2017, we realized that the area was changing very rapidly...we would like to...launch of Intel MKL-DNN, an open-source performance library for deep learning..."](https://01.org/mkl-dnn/overview)
