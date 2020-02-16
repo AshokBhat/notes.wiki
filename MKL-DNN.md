@@ -37,6 +37,12 @@ Directory structure and contents
 ["As we introduced DNN extensions to Intel MKL 2017, we realized that the area was changing very rapidly...we would like to...launch of Intel MKL-DNN, an open-source performance library for deep learning..."](https://01.org/mkl-dnn/overview)
 
 
+### Floating point support
+* FP16 - No support
+* Bfloat16 - ?
+* FP32 - Supported
+* Int8 - Supported
+
 ### Build and Test
 *  Clone repo
 `git clone https://github.com/intel/mkl-dnn.git`
@@ -53,3 +59,6 @@ Directory structure and contents
 ### See Also
 * [[cuDNN]]
 * [[ArmNN]]
+
+### Resources
+* [When will mkl-dnn start supporting fp16](https://github.com/intel/mkl-dnn/issues/417)
