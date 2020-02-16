@@ -11,7 +11,7 @@
 |   Cortex-M23  |   2016    |   [[ARMv8-M]] Baseline    |
 |   Cortex-M33  |   2016    |   [[ARMv8-M]] Mainline    |
 |   Cortex-M35P |   2018    |   [[ARMv8-M]] Mainline    |
-|   Cortex-M55  |   2020    |   Armv8.1-M Mainline |
+|   Cortex-M55  |   2020    |   [[ARMv8.1-M]] Mainline |
 
 ### Cortex-R cores
 |   Core    |   Released    |   Architecture    |
@@ -25,7 +25,7 @@
 ### Server cores
 |   Vendor  |   Core    |   Released    |   Architecture    | SoCs|
 |   ------  |   ------  |   ----------  |   ----------------|-----|
-|   [[Arm]] |   Neoverse-N1  |   2019    |   [[ARMv8.2-A]]   |[[AWS Graviton]]|
+|   [[Arm]] |   [[Neoverse-N1]]  |   2019    |   [[ARMv8.2-A]]   |[[AWS Graviton]]|
 |   [[Arm]] |   Zeus  |   ?    |   ?   ||
 |   [[Arm]] |   Poseidon  |   ?    |   ?   |
 |   [[Marvell]] |   ThunderX    |   2014    |   [[ARMv8.1-A]] ||
