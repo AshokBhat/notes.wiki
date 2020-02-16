@@ -11,3 +11,6 @@ The ARMv8.3-A architecture introduces a new feature at the hardware level that t
 
 ## See also  
 * [[Armv8.3-A]] | [[BTI]]
+
+## Resources
+* https://www.qualcomm.com/media/documents/files/whitepaper-pointer-authentication-on-armv8-3.pdf
