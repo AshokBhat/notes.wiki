@@ -10,15 +10,17 @@
     - `MKLDNN_USE_MKL` is not applicable anymore.
 
 ### Versions
-* 0.21.x series
-* 1.0.x series - Removed dependency to MKL
-* 1.1.x series - Renamed to DNNL
+|Version| Release date|Notes|
+|-|-|-|
+|0.21.x| ||
+|1.0.x | Jul 19| Removed dependency to MKL|
+|1.1.x | Oct 19 | Renamed to DNNL|
+|1.2.x | Jan 20|
+|2.x   | 2020 | GPU support| 
 
 ### Floating point support
-* [[FP16]] - No support 
-* [[Bfloat16]] - ?
-* [[FP32]] - Supported
-* [[Int8]] - Supported
+* No support for [[FP16]]
+* Supports [[Bfloat16]], [[FP32]] and [[INT8]]
 
 ### Prebuilt containers with frameworks and DNNL
 * [AWS DL AMI images](https://docs.aws.amazon.com/dlami/latest/devguide/deep-learning-containers-images.html) - TF 1.12 onwards
