@@ -1,4 +1,4 @@
-## About
+## AMD
 
 ### EPYC roadmap
 |Characterstics|Naples|Rome|Milan|Genoa|
@@ -17,4 +17,4 @@
 
 ## See Also
 * x86 CPU : [[Intel]] | [[AMD]]
-* [[Arm]] CPU: [[AWS]] | [[Marvell | Marvell Technology Group]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere|Ampere Computing]]
+* [[Arm]] CPU: [[AWS]] | [[Marvell]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere|Ampere Computing]] | [[Nuvia]]
