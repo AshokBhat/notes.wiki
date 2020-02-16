@@ -7,11 +7,13 @@
 ## Versions
 |Version | Date | Notes|
 |-|-|-|
-|v2.1.0  | Jan 20|last TF release supporting Python 2|
+|v2.1.0  | Jan 20|Last release supporting Python 2|
+||||
 |v2.0.1  | Jan 20||
-|v2.0.0  | Sep 19||
+|v2.0.0  | Sep 19|Uses Keras API|
+||||
 |v1.15.2 | Jan 20||
-|v1.15.0 | Oct 19||
+|v1.15.0 | Oct 19|Last 1.x release|
 
 ### TensorFlow 1.x version
 * Last major version - 1.15
