@@ -5,18 +5,11 @@
 * Used internally in the Google
 
 ## Feature
-* Fast build and test
-    - Only rebuilds what is necessary
-    - Advanced local and distributed caching
-    - Optimized dependency analysis and parallel execution
-
-* Multiple languages and OS support
-    - Java, C++, Android, iOS, Go and a wide variety of other language platforms
-    - Runs on Windows, macOS, and Linux.
-
-* Scalable - Handles codebases of any size, in multiple repositories or a huge monorepo.
-* Extensible - Add support for new languages and platforms with extension language
-
+* Multi-language support: Supports many languages, and can be extended to support arbitrary programming languages.
+* High-level build language
+* Multi-platform support 
+* Reproducibility
+* Scalable: Can handle large builds; at Google, it is common for a server binary to have 100k source files, and builds where no files were changed take about ~200ms.
 
 ### Arm support
 
