@@ -8,7 +8,7 @@
 * 80 cores
 * TSMC 7nm
 * Single and Dual socket configurations
-* Arm Neoverse N1 cores with Ampere modifications
+* Arm [[Neoverse N1]] cores with Ampere modifications
 * 45W to 200W
 * Production: Sampling - end of 2019, High volume - end of Q1/Q2 2020
 

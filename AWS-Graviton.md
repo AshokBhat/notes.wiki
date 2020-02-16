@@ -9,7 +9,7 @@
 |vCPUs|16|64|
 |Process|16nm|7nm|
 |Transistors|~5 billion|~30 billion|
-|Core|Cortex A72|Neoverse N1|
+|Core|Cortex A72|[[Neoverse N1]]|
 |Memory channels||8 DDR4-3200 channels|
 |L2 cache per core |0.5MB? | 1MB|
 |L3 cache| | 32MB|
