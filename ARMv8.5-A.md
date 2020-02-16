@@ -1,6 +1,6 @@
 ## About
 Key features
-* Memory Tagging Extension (MTE)
+* Memory Tagging Extension ([[MTE]])
 * Branch Target Indication ([[BTI]])
 * Random Number Generator instructions
 ## Arm Architecture

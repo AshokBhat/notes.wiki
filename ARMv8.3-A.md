@@ -1,6 +1,6 @@
 ## About
 Key features 
-* Pointer authentication
+* Pointer authentication ([[PAC]])
 * Nested virtualization
 * Advanced SIMD complex number support 
 * FJCVTZS (Floating-point Javascript Convert to Signed fixed-point, rounding toward Zero) instruction
