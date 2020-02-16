@@ -1,6 +1,6 @@
-## About
-* Free software tool 
-* For the automation of building and testing of software
+## Bazel
+* Tool that automates software builds and tests
+* Similar to other tools like Make, Ant, Gradle, Buck, Pants and Maven.
 * Developed and maintained by Google
 * Used internally in the Google
 
