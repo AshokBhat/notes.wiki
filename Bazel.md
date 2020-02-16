@@ -5,21 +5,17 @@
 * Used internally in the Google
 
 ## Feature
-* Speed up your builds and tests
-    - Only rebuilds what is necessary. 
-    - Advanced local and distributed caching
+* Fast build and test
+    - Only rebuilds what is necessary,  Advanced local and distributed caching
     - Optimized dependency analysis and parallel execution
 
-* One tool, multiple languages
+* Multiple languages and OS support
     - Java, C++, Android, iOS, Go and a wide variety of other language platforms
     - Runs on Windows, macOS, and Linux.
 
-* Scalable
-    - Handles codebases of any size, in multiple repositories or a huge monorepo.
+* Scalable - Handles codebases of any size, in multiple repositories or a huge monorepo.
+* Extensible - Add support for new languages and platforms with extension language
 
-* Extensible to your needs
-    - Add support for new languages and platforms with extension language
-    - Share and re-use language rules written by the growing Bazel community
 
 ### Arm support
 
