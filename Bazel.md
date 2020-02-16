@@ -11,12 +11,12 @@
 * Reproducibility
 * Scalable for large codebases
 
-### Arm support
-* 0.28 onwards should build without changes
+## Arm support
+* 0.28.1 onwards should build without changes
+    - Changelog - Bazel can now be bootstrapped and built on arm64 platforms without requiring any flags or patches
 * AArch64 support issue - https://github.com/bazelbuild/bazel/issues/8833
 * PowerPC is community supported - https://docs.bazel.build/versions/master/install.html
 * Forked repo with Arm64 branch - https://github.com/garyschulte/bazel
-
 
 ## See also  
 * [[TensorFlow]]
