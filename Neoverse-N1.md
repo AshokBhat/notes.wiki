@@ -13,7 +13,7 @@
 * [[ARMv8.5-A]] (security vulnerabilities mitigations)
 
 ## Hardware
-* [[AWS]] Graviton2
+* [[AWS]] [[Graviton2| AWS Graviton]]
 * [[Ampere|Ampere Computing]] - Quicksilver
 
 ## See also  
