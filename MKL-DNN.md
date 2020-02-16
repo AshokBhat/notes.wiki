@@ -6,9 +6,8 @@
 * [[Apache 2.0|Apache License]] license. 
 
 ### Relationship with Intel MKL
-* 0.21.x - Could take Intel MKL GEMMs for older compilers/platforms.
+* 0.21.x - Could use Intel MKL for faster GEMMs on older platforms.
 * 1.x onwards - Does not use MKL anymore. 
-    - ["Intel MKL-DNN does not use Intel MKL anymore"](https://intel.github.io/mkl-dnn/dev_guide_transition_to_v1.html)
     - `MKLDNN_USE_MKL` is not applicable anymore.
 
 ### Versions
@@ -31,16 +30,17 @@
 * Downloads in the GitHub - Linux/Windows/Mac, GNU/Visual Studio C/C++ Compiler/ICC/Clang, [[OpenMP]]/TBB
 
 ### Release contents (1.x series)
-Size - 10-15MB  
-Directory structure and contents
-* lib - `libmkldnn.so`..
-* include - `mkldnn.h`, `mkldnn.hpp`...
-* examples - RNN/CNN inference/training FP32/BF16/INT8
-* LICENSE, README.md
+* Size - 10-15MB  
+* Directory structure and contents
+    - lib - `libmkldnn.so`..
+    - include - `mkldnn.h`, `mkldnn.hpp`...
+    - examples - RNN/CNN inference/training FP32/BF16/INT8
+    - LICENSE, README.md
 
 ### Code generation
-* Detects instruction set architecture (ISA) in the runtime 
-* Uses just-in-time (JIT) code generation to deploy the code optimized for the latest supported ISA
+* Detects ISA at runtime and JIT code-gen
+
+
 ### Why open source?
 ["As we introduced DNN extensions to Intel MKL 2017, we realized that the area was changing very rapidly...we would like to...launch of Intel MKL-DNN, an open-source performance library for deep learning..."](https://01.org/mkl-dnn/overview)
 
@@ -57,9 +57,10 @@ Directory structure and contents
 * Validate the build
 `make test`
 
-### See Also
+## See Also
 * [[cuDNN]]
 * [[ArmNN]]
 
-### Resources
+## Resources
 * When will mkl-dnn start supporting fp16 - https://github.com/intel/mkl-dnn/issues/417
+* Intel MKL-DNN does not use Intel MKL anymore - https://intel.github.io/mkl-dnn/dev_guide_transition_to_v1.html
