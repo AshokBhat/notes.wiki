@@ -4,6 +4,15 @@
 * Launched in 2015
 * For [[training]] and [[inference]]
 
+## Versions
+|Version | Date | Notes|
+|-|-|-|
+|v2.1.0  | Jan 20||
+|v2.0.1  | Jan 20||
+|v2.0.0  | Sep 19||
+|v1.15.2 | Jan 20||
+|v1.15.0 | Oct 19||
+
 ### TensorFlow 1.x version
 * Last major version - 1.15
 * Security patches till late 2020.
@@ -13,15 +22,6 @@
 * Cleaned up interface, based on [[Keras]] API
 * First version 2.0 released in 27 Sep 2019
 
-### TensorFlow Lite
-* An open-source deep learning framework, for on-device inference
-* For Mobile & IoT
-* See [[TensorFlow Lite]]
-
-### TensorFlow.js
-* Library for machine learning in [[JavaScript]] 
-* For using directly in the browser or in [[Node.js]].
-
 ###  Backends
 * [[CUDA]] based
 * [[MKL-DNN]] based
@@ -30,6 +30,16 @@
 
 ###  Source Project
 * [TensorFlow on GitHub](https://github.com/tensorflow/tensorflow)
+
+## TensorFlow Lite
+* An open-source deep learning framework, for on-device inference
+* For Mobile & IoT
+* See [[TensorFlow Lite]]
+
+## TensorFlow.js
+* Library for machine learning in [[JavaScript]] 
+* For using directly in the browser or in [[Node.js]].
+
 
 ##  See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
