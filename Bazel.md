@@ -2,16 +2,21 @@
 * Tool that automates software builds and tests
 * Similar to other tools like Make, Ant, Gradle, Buck, Pants and Maven.
 * Developed and maintained by Google
-* Used internally in the Google
+* Used internally in the Google and by [many others](https://github.com/bazelbuild/bazel/wiki/Bazel-Users)
 
 ## Feature
-* Multi-language support: Supports many languages, and can be extended to support arbitrary programming languages.
-* High-level build language
+* Multi-language support
 * Multi-platform support 
+* High-level build language using BUILD files
 * Reproducibility
-* Scalable: Can handle large builds; at Google, it is common for a server binary to have 100k source files, and builds where no files were changed take about ~200ms.
+* Scalable for large codebases
 
 ### Arm support
+* 0.28 onwards should build without changes
+* AArch64 support issue - https://github.com/bazelbuild/bazel/issues/8833
+* PowerPC is community supported - https://docs.bazel.build/versions/master/install.html
+
 
 ## See also  
 * [[TensorFlow]]
+
