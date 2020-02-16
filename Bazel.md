@@ -6,7 +6,8 @@
 
 ## Feature
 * Fast build and test
-    - Only rebuilds what is necessary,  Advanced local and distributed caching
+    - Only rebuilds what is necessary
+    - Advanced local and distributed caching
     - Optimized dependency analysis and parallel execution
 
 * Multiple languages and OS support
