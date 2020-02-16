@@ -7,7 +7,7 @@
 ## Versions
 |Version | Date | Notes|
 |-|-|-|
-|v2.1.0  | Jan 20||
+|v2.1.0  | Jan 20|last TF release supporting Python 2|
 |v2.0.1  | Jan 20||
 |v2.0.0  | Sep 19||
 |v1.15.2 | Jan 20||
