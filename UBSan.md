@@ -1,6 +1,10 @@
 ## About
-* Hardware-assisted Address Sanitizer (or HWASAN)
-* Similar to Address Sanitizer, but based on partial hardware assistance. 
+* Undefined Behavior Sanitizer
+
+## LLVM UndefinedBehaviorSanitizer (UBSan)
+* Fast undefined behavior detector
+* Modifies the program at compile-time to catch various kinds of undefined behavior during program execution
 
 ## See also  
 * [[Address Sanitizer]]
+* [[HWASAN]]
