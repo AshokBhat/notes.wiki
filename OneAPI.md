@@ -2,7 +2,7 @@
 * Unified language and API for programming across wide variety of [[Intel]] hardware
 
 ## Features
-* Data parallel C++ for direct programming
+* [[Data parallel C++]] for direct programming
 * Libraries for API based programming - media, deep learning
 * Standard Intel tools - VTune, Advisor
 * For wide range of targets - CPU, GPU, FPGA and specialized accelerators
