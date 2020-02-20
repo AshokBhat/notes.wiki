@@ -18,6 +18,16 @@
 * PowerPC is community supported - https://docs.bazel.build/versions/master/install.html
 * Forked repo with Arm64 branch - https://github.com/garyschulte/bazel
 
+## Versions
+|Version | Release date | Notes
+|-|-|-|
+|2.1.0 | Feb 20 | |
+|2.0.0 | Dec 19 | |
+|1.2.0 | Nov 19 | |
+|1.1.0 | Oct 19 | |
+|1.0.0 | Oct 19 | |
+|0.29.0 | Aug 19 | |
+
 ## See also  
 * [[TensorFlow]]
 
