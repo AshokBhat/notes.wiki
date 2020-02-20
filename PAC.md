@@ -1,13 +1,18 @@
 ## About
 * Pointer Authentication Codes (PAC)
 * First introduced in [[Armv8.3-A]]
+* Can mitigate against Return-Oriented-Programming (ROP) attacks
 
 ## Description
-The ARMv8.3-A architecture introduces a new feature at the hardware level that takes advantage of unused bits in the pointer address space to cryptographically sign pointer addresses. Before jumping to a pointer the signature is checked and an error occurs if the check fails.
+* Cryptographically sign pointer addresses
+* Before jumping to a pointer the signature is checked and an error occurs if the check fails.
 
 ## Compiler options
 * Compilers (clang and gcc) support `-mbranch-protection` option
 * `-mbranch-protection=pac-ret` enables branch protection using PAC
+* `pac-ret` enables return address signing for non-leaf functions using the A-key.
+* `+leaf` increases the scope of return address signing to include leaf functions.
+* `+b-key` uses B-key instructions to sign addresses instead of A-key instructions
 
 ## See also  
 * [[Armv8.3-A]] | [[BTI]]
