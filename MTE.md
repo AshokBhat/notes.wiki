@@ -15,7 +15,7 @@
 * Tagging stack objects
 
 ## Compiler support
-* LLVM - TBD
+* LLVM - Stack tagging in LLVM 9.0
 * GNU - TBD
 
 ## See also  

@@ -21,6 +21,16 @@
 | GDB 7.10  | Aug 28th, 2015| |
 | GDB 7.9.1 | May 13th, 2015| |
 
+## LTS versions
+|LTS variant|gdb version||
+|-|-|-|
+|Ubuntu 20.04|GDB 9.1.0||
+|Ubuntu 18.04|GDB 8.1.0||
+|Ubuntu 16.04|GDB 7.11.1||
+|RHEL 7|GDB 7.6.1||
+|RHEL 8|GDB ?||
+
+
 ## Further information
 * https://sourceware.org/gdb/wiki/
 
