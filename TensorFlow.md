@@ -28,9 +28,6 @@
 * [[Eigen]] based
 * [[TensorRT]] based
 
-###  Source Project
-* [TensorFlow on GitHub](https://github.com/tensorflow/tensorflow)
-
 ## TensorFlow Lite
 * An open-source deep learning framework, for on-device inference
 * For Mobile & IoT
@@ -45,3 +42,8 @@
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
 * [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
 * [[TPU|Tensor Processing Unit]]
+
+
+## Resources
+* [TensorFlow on GitHub](https://github.com/tensorflow/tensorflow)
+* [TensorFlow models](https://github.com/tensorflow/models)
