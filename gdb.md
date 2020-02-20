@@ -6,9 +6,9 @@
 |-|-|-|
 | GDB 9.1   | Feb 08th, 2020| |
 | GDB 8.3.1 | Sep 20th, 2019| |
-| GDB 8.3   | May 11th, 2019| |
+| GDB 8.3   | May 11th, 2019| Pointer Auth support |
 | GDB 8.2.1 | Dec 23rd, 2018| |
-| GDB 8.2   | Sep 05th, 2018| |
+| GDB 8.2   | Sep 05th, 2018| SVE support |
 | GDB 8.1.1 | Jul 31st, 2018| |
 | GDB 8.1   | Jan 31st, 2018| |
 | GDB 8.0.1 | Sep 07th, 2017| |
@@ -29,7 +29,6 @@
 |Ubuntu 16.04|GDB 7.11.1||
 |RHEL 7|GDB 7.6.1||
 |RHEL 8|GDB ?||
-
 
 ## Further information
 * https://sourceware.org/gdb/wiki/
