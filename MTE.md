@@ -2,10 +2,26 @@
 * Memory Tagging Extension (MTE)
 * First introduced in [[Armv8.5-A]]
 
-## Compiler options
+## Features
+* 64-bit only
+* Two types of tags
+    - Every aligned 16 bytes of memory have a 4-bit tag stored separately
+    - Every pointer has a 4-bit tag stored in the top byte
+* LD/ST instructions check both tags, raise exception on mismatch
+* New instructions to manipulate the tags
+
+## Usage
+* Tagging heap objects
+* Tagging stack objects
+
+## Compiler support
+* LLVM - TBD
+* GNU - TBD
 
 ## See also  
 * [[Armv8.5-A]]
 
 ## Resources
 * https://developer.arm.com/tools-and-software/open-source-software/linux-kernel/memory-tagging
+* http://llvm.org/devmtg/2018-10/slides/Serebryany-Stepanov-Tsyrklevich-Memory-Tagging-Poster-LLVM-2018.pdf
+* https://llvm.org/devmtg/2018-10/slides/Serebryany-Stepanov-Tsyrklevich-Memory-Tagging-Slides-LLVM-2018.pdf
