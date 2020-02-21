@@ -7,7 +7,6 @@
 * Cryptographically sign pointer addresses
 * Before jumping to a pointer the signature is checked and an error occurs if the check fails.
 
-## Illustration
 ![PAC in action](https://developer.arm.com/-/media/Arm%20Developer%20Community/Images/Tutorial%20Guide%20Diagrams%20and%20Screenshots/Learn%20the%20Architecture/Providing%20robust%20protections%20for%20complext%20software/ARM1199_Section_of_Code_Images_ST2__Code_4.png?revision=18f3c816-53d0-4cb4-b996-283c7f6f18bf&h=328&w=800&la=en&hash=BD764CFB3FE499536E2FB1A763F4B6B1F85779CF)
 
 ## Compiler options
