@@ -4,9 +4,9 @@
 ## Versions
 |Release |Release date|Notes|
 |-|-|-|
-| GDB 9.1   | Feb 08th, 2020| |
+| GDB 9.1   | Feb 08th, 2020| Pointer Auth support / Bfloat16 |
 | GDB 8.3.1 | Sep 20th, 2019| |
-| GDB 8.3   | May 11th, 2019| Pointer Auth support |
+| GDB 8.3   | May 11th, 2019| |
 | GDB 8.2.1 | Dec 23rd, 2018| |
 | GDB 8.2   | Sep 05th, 2018| SVE support |
 | GDB 8.1.1 | Jul 31st, 2018| |
