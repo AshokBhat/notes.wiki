@@ -16,6 +16,19 @@
 * `+leaf` increases the scope of return address signing to include leaf functions.
 * `+b-key` uses B-key instructions to sign addresses instead of A-key instructions
 
+
+## Usage in Apple devices
+Keep these rules in mind when looking for possible issues in your code:
+* Return addresses are signed 
+    - with a key that’s unique per process, 
+    - using a salt derived from the stack pointer.
+* Function pointers are signed 
+    - with a key that’s fixed across all processes, 
+    - allowing sharing of library code between processes.
+* Virtual method table entries are signed 
+    - with a key that’s shared across all apps, 
+    - using a salt derived from the method signature.
+    
 ## See also  
 * [[Armv8.3-A]] | [[BTI]] | [[MTE]]
 
