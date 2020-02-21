@@ -19,9 +19,9 @@
 * GNU - TBD
 
 ## See also  
-* [[Armv8.5-A]]
+* [[Armv8.5-A]] | [[PAC]] | [[BTI]]
 
 ## Resources
 * https://developer.arm.com/tools-and-software/open-source-software/linux-kernel/memory-tagging
-* http://llvm.org/devmtg/2018-10/slides/Serebryany-Stepanov-Tsyrklevich-Memory-Tagging-Poster-LLVM-2018.pdf
-* https://llvm.org/devmtg/2018-10/slides/Serebryany-Stepanov-Tsyrklevich-Memory-Tagging-Slides-LLVM-2018.pdf
+* [Memory tagging Poster - LLVM 2018] (http://llvm.org/devmtg/2018-10/slides/Serebryany-Stepanov-Tsyrklevich-Memory-Tagging-Poster-LLVM-2018.pdf)
+* [Memory tagging slides - LLVM 2018] (https://llvm.org/devmtg/2018-10/slides/Serebryany-Stepanov-Tsyrklevich-Memory-Tagging-Slides-LLVM-2018.pdf)
