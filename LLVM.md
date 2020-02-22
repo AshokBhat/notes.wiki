@@ -4,7 +4,7 @@
 
 ## Key subprojects
 * LLVM Core libraries: Source- and target-independent optimizer, along with code generation support
-* Clang : C/C++/Objective-C compiler
+* [[clang]] : C/C++/Objective-C compiler
 * [[libc++]]: C++ Standard Library
 * [[libc|llvm-libc]]: C Standard library
 * [[compiler-rt ]]: Compiler runtime library

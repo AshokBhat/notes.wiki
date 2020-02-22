@@ -1,5 +1,5 @@
 ## About
-* [[LLVM]]'s [[C]] compiler
+* [[LLVM]]'s [[C]]/[[C++]] compiler
 
 ## See also
 * [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]] | [[libstdc++]]
