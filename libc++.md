@@ -6,8 +6,8 @@
   - Better licensed - [[BSD License]]
 
 *Who uses it?*
- - Default option on Mac OS and Apple's OS X.
- - Android platform uses libc++ for the C++ standard library
+ - Default option on [[MacOS]] and Apple's OS X.
+ - [[Android]] platform uses libc++ for the C++ standard library
 
 ## See also  
 * [[Boost]] | [[libc++]] | [[Abseil]]
