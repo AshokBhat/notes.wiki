@@ -17,4 +17,4 @@ Tool can detect the following types of bugs:
 * Typical slowdown introduced by AddressSanitizer is 2x.
 
 ## See also  
-* [[Address Sanitizer]] | [[HWASAN]] | [[Thread Sanitizer]] | [[Memory Sanitizer]]
+* [[Address Sanitizer]] | [[HWASAN]] | [[Thread Sanitizer]] | [[Memory Sanitizer]] | [[UBSan]]
