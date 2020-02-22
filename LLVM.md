@@ -5,11 +5,9 @@
 ## Key subprojects
 * LLVM Core libraries: Source- and target-independent optimizer, along with code generation support
 * Clang : C/C++/Objective-C compiler
-* libc++: C++ Standard Library
+* [[libc++]]: C++ Standard Library
 * [[libc|llvm-libc]]: C Standard library
-* compiler-rt 
-    - Low-level code generator support routine implementations when a target doesn't have native support.
-    - Run-time libraries for dynamic testing tools such as AddressSanitizer, ThreadSanitizer, MemorySanitizer, and DataFlowSanitizer.
+* [[compiler-rt ]]: Compiler runtime library
 * OpenMP : OpenMP runtime
 * LLD : linker
 * LLDB : native debugger
@@ -48,3 +46,5 @@
 ## See also
 * [[Intermediate Representation]]
 * [[MLIR]]
+* [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]] | [[libstdc++]]
+* [[LLVM Toolchain|llvm]]: [[llvm]] | [[llvm libc]] | [[lldb]] | [[lld]] | [[libc++]]

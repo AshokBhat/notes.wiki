@@ -8,6 +8,7 @@
 * GNU [[Binutils]]: a suite of tools including linker, assembler and other tools
 * GNU Debugger ([[GDB]]): a code debugging tool
 * GNU build system (autotools): Autoconf, Automake and Libtool
+* GNU C++ runtime library ([[libstdc++]])
 
 ## Linux distribution versions
 |Distro|GCC|glibc|
@@ -24,5 +25,5 @@
 See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatibility_matrix
 
 ## See also
-* [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]]
-* [[LLVM Toolchain|llvm]]: [[llvm]] | [[llvm libc]] | [[lldb]] | [[lld]]
+* [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]] | [[libstdc++]]
+* [[LLVM Toolchain|llvm]]: [[llvm]] | [[llvm libc]] | [[lldb]] | [[lld]] | [[libc++]]
