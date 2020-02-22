@@ -1,6 +1,7 @@
-
 ## About
 * C standard library for [[GNU toolchain]]
+* Shipped as part of Linux distribution
+
 ## Releases
 |Date| Version|
 |-|-|
