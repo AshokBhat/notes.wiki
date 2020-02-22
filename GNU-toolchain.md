@@ -26,4 +26,4 @@ See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatib
 
 ## See also
 * [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]] | [[libstdc++]]
-* [[LLVM Toolchain|llvm]]: [[llvm]] | [[llvm libc]] | [[lldb]] | [[lld]] | [[libc++]]
+* [[LLVM Toolchain|llvm]]: [[clang]] | [[llvm libc]] | [[lldb]] | [[lld]] | [[libc++]]

@@ -1,0 +1,59 @@
+## About
+* GNU Compiler Collection (GCC)
+
+## Development stages
+|Stage| GCC 8 | GCC 9| GCC 10|
+|-|-|-|-|
+|Stage 1 start  |2017-04-20|2018-04-25|2019-04-25|
+|Stage 3 start  |2017-11-18|2018-11-12|2019-11-17|
+|Stage 4 start  |2018-01-15|2019-01-07|2020-01-13|
+|Branch creation|2018-04-25|2019-04-25|-|
+|x.1 release    |2018-05-02|2019-05-03|-|
+|x.2 release    |2018-07-26|2019-08-12|-|
+|x.3 release    |2019-02-22|-|-|
+
+## Release
+### Major Releases
+|Release |Release date|Notes|
+|-|-|-|
+| GCC 9.1 | May 3, 2019| |
+| GCC 8.1 | May 2, 2018| |
+| GCC 7.1 | May 2, 2017| |
+| GCC 6.1 | April 27, 2016| |
+| GCC 5.1 | April 22, 2015| |
+| GCC 4.9.1 | July 16, 2014| |
+| GCC 4.9.0 | April 22, 2014| |
+| GCC 4.8.1 | May 31, 2013| |
+
+### Minor/update releases
+|Release |Release date|Notes|
+|-|-|-|
+| GCC 7.5 | November 14, 2019| |
+| GCC 6.5 | October 26, 2018| |
+| GCC 5.5 | October 10, 2017| |
+|-|-|-|
+| GCC 7.4 | December 6, 2018| |
+| GCC 6.4 | July 4, 2017| |
+| GCC 5.4 | June 3, 2016| |
+|-|-|-|
+| GCC 8.3 | February 22, 2019| |
+| GCC 7.3 | January 25, 2018| |
+| GCC 6.3 | December 21, 2016| |
+| GCC 5.3 | December 4, 2015| |
+|-|-|-|
+| GCC 9.2 | August 12, 2019| |
+| GCC 8.2 | July 26, 2018| |
+| GCC 7.2 | August 14, 2017| |
+| GCC 6.2 | August 22, 2016| |
+| GCC 5.2 | July 16, 2015| |
+
+## Internals
+### Intrinsic implementation
+* asm - least optimal - Intrinsic directly maps to asm
+* UNSPEC - GCC does not understand
+* SPEC - GCC partially understands
+* Native - GCC fully understands 
+
+## See also
+* [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]] | [[libstdc++]]
+* [[LLVM Toolchain|llvm]]: [[clang]] | [[llvm libc]] | [[lldb]] | [[lld]] | [[libc++]]
