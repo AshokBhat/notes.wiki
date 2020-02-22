@@ -12,3 +12,6 @@
 
 ## See also  
 * [[Boost]] | [[libc++]] | [[Abseil]]
+
+## Resources
+* https://libcxx.llvm.org/
