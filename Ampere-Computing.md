@@ -23,7 +23,7 @@
 ## References
 * [Ampere Gears Up to Launch 7nm, 80-Core Arm Chip for Cloud Data Centers][1]
 * [80-Core N1 Next-Gen Ampere, ‘QuickSilver’: The Anti-Graviton2][2]
-* [Ampere Altra™ - Industry’s First 80-Core Server Processor Unveiled] [3]
+* [Ampere Altra™ - Industry’s First 80-Core Server Processor Unveiled][3]
 
 [1]:https://www.datacenterknowledge.com/hardware/ampere-gears-launch-7nm-80-core-arm-chip-cloud-data-centers
 [2]:https://www.anandtech.com/show/15253/80core-n1-nextgen-ampere-quicksilver-the-antigraviton2
