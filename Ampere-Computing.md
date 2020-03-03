@@ -4,6 +4,7 @@
 
 ## Products
 ### Second-generation chip
+* SoC name: Ampere Altra
 * SoC Code name : Quicksilver
 * 80 cores
 * TSMC 7nm
