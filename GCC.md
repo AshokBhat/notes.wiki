@@ -32,10 +32,12 @@
 | GCC 6.5 | October 26, 2018| |
 | GCC 5.5 | October 10, 2017| |
 |-|-|-|
+| GCC 8.4 | March 4, 2020| |
 | GCC 7.4 | December 6, 2018| |
 | GCC 6.4 | July 4, 2017| |
 | GCC 5.4 | June 3, 2016| |
 |-|-|-|
+| GCC 9.3 | March 12, 2020| |
 | GCC 8.3 | February 22, 2019| |
 | GCC 7.3 | January 25, 2018| |
 | GCC 6.3 | December 21, 2016| |
