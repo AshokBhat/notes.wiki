@@ -17,7 +17,7 @@
 
 ### [[Activation function ]]
 * Non-linear function that translates the input signals to output signals
-* `output = f(a*W1+b)` where `f()` is the activation function.
+* `output = f(a*W+b)` where `f()` is the activation function.
 * Common functions - [[Sigmoid]], [[ReLU]] and [[softmax]]
 
 ### Neural network
