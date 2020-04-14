@@ -1,6 +1,7 @@
 ## About
-* [[Machine learning]] task of learning a function that maps an input to an output based on example input-output pairs. 
-* All data is labeled and the algorithms learn to predict the output from the input data.
+* Task of learning a function that maps an input to an output based on example input-output pairs. 
+* All data is labeled 
+* Algorithms learn to predict the output from the input data
 
 ### Analogy
 * A student learning a subject by studying a set of questions and their corresponding answers. 
