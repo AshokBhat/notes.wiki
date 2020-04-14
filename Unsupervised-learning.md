@@ -1,8 +1,7 @@
 ## About
-* Finds patterns based only on input data. 
-* Data is not labeled
+* Find patterns without having labeled input data
 * Useful when you’re not quite sure what to look for
-* Often used for exploratory analysis of raw data.
+* Example - Exploratory analysis of raw data
 ### Types
 * Cluster Analysis
 ### Illustration
