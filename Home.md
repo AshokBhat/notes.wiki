@@ -1,17 +1,4 @@
 ## Machine learning
-### Machine Learning Concepts
-* [[Deep Learning]]
-* Types: [[Supervised Learning]] | [[Unsupervised Learning]] | [[Reinforcement learning]]
-* Networks: [[Convolutional Neural Network]] | [[Recurrent Neural Network]]
-* [[Activation function]]: [[ReLU]] | [[SoftMax]] 
-* Data formats : [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
-
-### ML benchmarks
-* Image classification: [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] | [[MobileNets]] | [[DenseNet]] | [[ResNeXt]]
-* [[NLP|Natural language processing]]: [[BERT]]
-* [[MLPerf]] : [[MLPerf Inference]] | [[MLPerf Training]]
-* Data sets : [[MNIST]] | [[ImageNet]] | [[COCO]] | [[PASCAL VOC]] | [[CIFAR]]
-
 ### ML Software
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
 * [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
@@ -66,7 +53,3 @@
 ### AWS
 * [[AWS SageMaker]] | [[AWS Lambda]] | [[AWS EC2]] | [[AWS Elastic Inference]]
 * [[AWS Graviton]] | [[AWS Inferentia]]
-
-
-
-
