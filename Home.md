@@ -1,5 +1,4 @@
-## Machine learning
-### ML Software
+## ML Software
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
 * [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
 * Libraries: [[cuDNN]] | [[MKL-DNN]] | [[Arm Compute Library]]
