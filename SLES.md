@@ -24,7 +24,8 @@
 ### SLES15 release
 |Service Pack Release|    FCS Date|    General Ends|    LTSS Ends|
 |-|-|-|-|
-|SLES 15 |16 Jul 2018 |31 Dec 2019 |31 Dec 2022|
+|SLES 15 |2018 | 31 Jul 2028 |	31 Jul 2031|
+|SLES 15 (SP0) |16 Jul 2018 |31 Dec 2019 |31 Dec 2022|
 |SLES 15 SP1 |24 Jun 2019 |?Dec 2020  |TBD|
 |SLES 15 SP2 | Jun 2020 |TBD  |TBD|
 
