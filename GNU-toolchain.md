@@ -17,7 +17,7 @@
 |RHEL 8|8.2|2.28 (Aug 18)|
 |Ubuntu 16.04|5.3|2.23 (Feb 16)|
 |Ubuntu 18.04|7.3|2.27 (Feb 18)|
-|Ubuntu 20.04?|9.3|2.31 (Feb 20)|
+|Ubuntu 20.04|9.3|2.31 (Feb 20)|
 |SLES 12|4.8|2.19 (Feb 14)|
 |SLES 15|7.1|2.26 (Aug 17)|
 |Amazon Linux 2|7.3|2.26 (Aug 17)|
