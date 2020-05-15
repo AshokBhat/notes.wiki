@@ -18,7 +18,8 @@
 |-|-|-|
 |RHEL 8.0|May 7, 2019|Linux kernel 4.18.0-80 |
 |RHEL 8.1|Nov 5, 2019|Linux kernel 4.18.0-147|
-|RHEL 8.2|TBC           | |
+|RHEL 8.2|?May 2020  |                       |
+|RHEL 8.3|TBC        |                       |
 
 ### Release cycle
 ![](https://access.redhat.com/sites/default/files/images/rhel_8_life_cycle_8_0919_releases.png)
