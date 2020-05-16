@@ -2,16 +2,18 @@
 * GNU Compiler Collection (GCC)
 
 ## Development stages
-|Stage| [GCC 8](https://gcc.gnu.org/gcc-8/) | [GCC 9](https://gcc.gnu.org/gcc-9/)| [GCC 10](https://gcc.gnu.org/gcc-10/)| GCC 11|
+|Stage| [GCC 8](https://gcc.gnu.org/gcc-8/) | [GCC 9](https://gcc.gnu.org/gcc-9/)| [GCC 10](https://gcc.gnu.org/gcc-10/)| [GCC 11](https://gcc.gnu.org/gcc-11/)|
 |-|-|-|-|-|
-|Stage 1 start  |2017-04-20|2018-04-25|2019-04-25|-|
+|Stage 1 start  |2017-04-20|2018-04-25|2019-04-25|2020-04-30|
 |Stage 3 start  |2017-11-18|2018-11-12|2019-11-17|-|
 |Stage 4 start  |2018-01-15|2019-01-07|2020-01-13|-|
-|Branch creation|2018-04-25|2019-04-25|-|-|
-|x.1 release    |2018-05-02|2019-05-03|-|-|
+|Branch creation|2018-04-25|2019-04-25|2020-04-30|-|
+|x.1 release    |2018-05-02|2019-05-03|2020-05-07|-|
 |x.2 release    |2018-07-26|2019-08-12|-|-|
 |x.3 release    |2019-02-22|2020-03-12|-|-|
 |x.4 release    |2020-03-04|-|-|-|
+|x.5 release    |-|-|-|-|
+|Retired        |-|-|-|-|
 
 ## Release
 ### Major Releases
