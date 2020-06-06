@@ -15,50 +15,8 @@
 ## How it works
 ![LLVM ](https://blog.gopheracademy.com/postimages/advent-2018/llvm-ir-and-go/llvm_compiler_pipeline.png)
 
-## Release
-### Major Releases
-|Version|Date|
-|-|-|
-| 10.0.0 | 24 Mar 2020 |
-| 9.0.0  | 19 Sep 2019 |
-| 8.0.0  | 20 Mar 2019 |
-| 7.0.0  | 19 Sep 2018 |
-| 6.0.0  | 08 Mar 2018 |
-| 5.0.0  | 07 Sep 2017 |
-| 4.0.0  | 13 Mar 2017 |
-| 3.9.0  | 02 Sep 2016 |
-| 3.8.0  | 08 Mar 2016 |
-| 3.7.0  | 01 Sep 2015 |
-
-### Minor/update Releases
-|Version|Date|
-|-|-|
-| 8.0.1  | 19 Jul 2019 |
-| 7.1.0  | 10 May 2019 |
-| 7.0.1  | 21 Dec 2018 |
-| 6.0.1  | 05 Jul 2018 |
-| 5.0.2  | 16 May 2018 |
-| 5.0.1  | 21 Dec 2017 |
-| 4.0.1  | 04 Jul 2017 |
-| 3.9.1  | 23 Dec 2016 |
-| 3.8.1  | 11 Jul 2016 |
-| 3.7.1  | 05 Jan 2016 |
-
-## Linux distribution versions
-|Distro|LLVM|Notes|
-|-|-|-|
-|[[RHEL]] 8|8.0|
-|[[CentOS]] 8|8.0.1|
-|[[Ubuntu]] 22.04|14.0?|
-|[[Ubuntu]] 20.04|10.0|
-|[[Ubuntu]] 18.04|6.0|
-|[[OpenSUSE]] Leap 15.2|9.0.1|
-|[[OpenSUSE]] Leap 15.1|7.0.1|
-|[[SLES]] 15|NA|
-|Amazon Linux 2|?|
-
-1. See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatibility_matrix
-1. See also https://pkgs.org/download/llvm
+## Versions 
+* See [[LLVM versions]]
 
 ## See also
 * [[Intermediate Representation]]
