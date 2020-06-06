@@ -47,15 +47,11 @@
 ## Linux distribution versions
 |Distro|LLVM|Notes|
 |-|-|-|
-|RHEL 8|8.2|
-|RHEL 7|4.8.x|
-|CentOS 8|8.1.1|
-|CentOS 7|4.8.5|
-|Ubuntu 20.04|9.3.0|
-|Ubuntu 18.04|7.3.0|
-|Ubuntu 16.04|5.3.1|
-|SLES 15|7.1|
-|SLES 12|4.8|
+|RHEL 8|8.0|
+|CentOS 8|8.0|
+|Ubuntu 20.04|6.0, 7.0, 8.0, 9.0, 10.0|
+|Ubuntu 18.04|3.9, 4.0, 5.0, 6.0|
+|SLES 15|NA|
 |Amazon Linux 2|
 
 See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatibility_matrix
