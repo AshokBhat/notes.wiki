@@ -9,8 +9,8 @@
 * [[libc|llvm-libc]]: C Standard library
 * [[compiler-rt ]]: Compiler runtime library
 * OpenMP : OpenMP runtime
-* LLD : linker
-* LLDB : native debugger
+* [[LLD]] : linker
+* [[LLDB]] : native debugger
 
 ## How it works
 ![LLVM ](https://blog.gopheracademy.com/postimages/advent-2018/llvm-ir-and-go/llvm_compiler_pipeline.png)
