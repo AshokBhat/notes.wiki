@@ -37,5 +37,5 @@
 ## See also
 * [[Intermediate Representation]]
 * [[MLIR]]
-* [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]] | [[libstdc++]]
-* [[LLVM Toolchain|llvm]]: [[llvm]] | [[llvm libc]] | [[lldb]] | [[lld]] | [[libc++]]
+* [[LLVM Toolchain|llvm]]: [[llvm]] | [[llvm libc]] | [[lldb]] | [[lld]] | [[libc++]] | [[compiler-rt]]
+* [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]] | [[libstdc++]] | [[libgcc]]
