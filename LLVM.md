@@ -47,15 +47,15 @@
 ## Linux distribution versions
 |Distro|LLVM|Notes|
 |-|-|-|
-|RHEL 8|8.0|
-|CentOS 8|8.0.1|
-|Ubuntu 20.04|10.0|
-|Ubuntu 18.04|6.0|
-|SLES 15|NA|
+|[[RHEL]] 8|8.0|
+|[[CentOS]] 8|8.0.1|
+|[[Ubuntu]] 20.04|10.0|
+|[[Ubuntu]] 18.04|6.0|
+|[[SLES]] 15|NA|
 |Amazon Linux 2|
 
-See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatibility_matrix
-See also https://pkgs.org/download/llvm
+1. See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatibility_matrix
+1. See also https://pkgs.org/download/llvm
 
 ## See also
 * [[Intermediate Representation]]
