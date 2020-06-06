@@ -44,6 +44,22 @@
 | 3.8.1  | 11 Jul 2016 |
 | 3.7.1  | 05 Jan 2016 |
 
+## Linux distribution versions
+|Distro|LLVM|Notes|
+|-|-|-|
+|RHEL 8|8.2|
+|RHEL 7|4.8.x|
+|CentOS 8|8.1.1|
+|CentOS 7|4.8.5|
+|Ubuntu 20.04|9.3.0|
+|Ubuntu 18.04|7.3.0|
+|Ubuntu 16.04|5.3.1|
+|SLES 15|7.1|
+|SLES 12|4.8|
+|Amazon Linux 2|
+
+See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatibility_matrix
+
 ## See also
 * [[Intermediate Representation]]
 * [[MLIR]]
