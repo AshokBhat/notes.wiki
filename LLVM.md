@@ -18,6 +18,22 @@
 ## Versions 
 * See [[LLVM versions]]
 
+## Linux distribution versions
+|Distro|LLVM|Notes|
+|-|-|-|
+|[[RHEL]] 8|8.0|
+|[[CentOS]] 8|8.0.1|
+|[[Ubuntu]] 22.04|14.0?|
+|[[Ubuntu]] 20.04|10.0|
+|[[Ubuntu]] 18.04|6.0|
+|[[OpenSUSE]] Leap 15.2|9.0.1|
+|[[OpenSUSE]] Leap 15.1|7.0.1|
+|[[SLES]] 15|NA|
+|Amazon Linux 2|?|
+
+1. See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatibility_matrix
+1. See also https://pkgs.org/download/llvm
+
 ## See also
 * [[Intermediate Representation]]
 * [[MLIR]]
