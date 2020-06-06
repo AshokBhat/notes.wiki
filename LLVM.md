@@ -8,7 +8,7 @@
 * [[libc++]]: C++ Standard Library
 * [[libc|llvm-libc]]: C Standard library
 * [[compiler-rt ]]: Compiler runtime library
-* OpenMP : OpenMP runtime
+* [[libomp]] : OpenMP runtime
 * [[LLD]] : linker
 * [[LLDB]] : native debugger
 
