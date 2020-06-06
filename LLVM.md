@@ -48,13 +48,14 @@
 |Distro|LLVM|Notes|
 |-|-|-|
 |RHEL 8|8.0|
-|CentOS 8|8.0|
-|Ubuntu 20.04|6.0, 7.0, 8.0, 9.0, 10.0|
-|Ubuntu 18.04|3.9, 4.0, 5.0, 6.0|
+|CentOS 8|8.0.1|
+|Ubuntu 20.04|10.0|
+|Ubuntu 18.04|6.0|
 |SLES 15|NA|
 |Amazon Linux 2|
 
 See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatibility_matrix
+See also https://pkgs.org/download/llvm
 
 ## See also
 * [[Intermediate Representation]]
