@@ -53,7 +53,7 @@
 |[[Ubuntu]] 20.04|10.0|
 |[[Ubuntu]] 18.04|6.0|
 |[[SLES]] 15|NA|
-|Amazon Linux 2|
+|Amazon Linux 2|?|
 
 1. See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatibility_matrix
 1. See also https://pkgs.org/download/llvm
