@@ -13,13 +13,15 @@
 ## Linux distribution versions
 |Distro|GCC|glibc|
 |-|-|-|
-|RHEL 7|4.8.x|2.17 (Feb 13)|
 |RHEL 8|8.2|2.28 (Aug 18)|
-|Ubuntu 16.04|5.3|2.23 (Feb 16)|
-|Ubuntu 18.04|7.3|2.27 (Feb 18)|
-|Ubuntu 20.04|9.3|2.31 (Feb 20)|
-|SLES 12|4.8|2.19 (Feb 14)|
+|RHEL 7|4.8.x|2.17 (Feb 13)|
+|CentOS 8|8.1.1|2.28 (Aug 18)|
+|CentOS 7|4.8.5|2.17 (Feb 13)|
+|Ubuntu 20.04|9.3.0|2.31 (Feb 20)|
+|Ubuntu 18.04|7.3.0|2.27 (Feb 18)|
+|Ubuntu 16.04|5.3.1|2.23 (Feb 16)|
 |SLES 15|7.1|2.26 (Aug 17)|
+|SLES 12|4.8|2.19 (Feb 14)|
 |Amazon Linux 2|7.3|2.26 (Aug 17)|
 
 See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatibility_matrix
