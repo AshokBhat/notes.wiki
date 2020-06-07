@@ -25,6 +25,16 @@
 ## Major Releases
 * Roughly every 6 months
 * Release manager - Hans Wennborg (Google)
+### Timelines
+| RC | 10 (Mar 20)|9 (Sep 19)|8 (Mar 19) | 7 (Sep 18)|
+|-|-|-|-|-|
+|RC1| 30 Jan|29 Jul|30 Jan|03 Aug|
+|RC2| 13 Feb|14 Aug|07 Feb|22 Aug|
+|RC3| 04 Mar|30 Aug|27 Feb|10 Sep|
+|RC4| 13 Mar|10 Sep|08 Mar|NA
+|RC5| 19 Mar|13 Sep|12 Mar|NA
+|RC6| 23 Mar|17 Sep|NA|NA
+|Rel| 24 Mar|19 Sep| 20 Mar|19 Sep|
 
 ## Dot releases
 * Stable release manager (X.n): Tom Stellard (Red Hat)
@@ -60,3 +70,4 @@
 * [[MLIR]]
 * [[LLVM Toolchain|llvm]]: [[llvm]] | [[llvm libc]] | [[lldb]] | [[lld]] | [[libc++]] | [[compiler-rt]]
 * [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]] | [[libstdc++]] | [[libgcc]]
+
