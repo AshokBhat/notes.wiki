@@ -30,8 +30,8 @@
 * Stable release manager (X.n): Tom Stellard (Red Hat)
 * Who decides? Release manager. No set date.
 * Typical scenarios of release
-  * If there are a large number of bug-fixes in the stable branch 
-  * A critical bug has been discovered that affects a large number of users.
+  * Large number of bug-fixes in the stable branch 
+  * Critical bug that affects a large number of users.
 * Patch rules 
   * Only bug-fixes
   * All patches must maintain both API and ABI compatibility with the previous major release 
