@@ -1,6 +1,6 @@
 ## About
 * Products targeted at stream processing or [[GPGPU]]
-* Programmable using the [[CUDA]] or [[OpenCL]] [[API]]s.
+* Programmable using the [[CUDA]] or OpenCL APIs.
 
 ## Products
 
@@ -12,8 +12,3 @@
 | Tesla K80 for PCIe| Kepler| 4992| ?| 8.3 TFLOPS |300 W|
 | Tesla M60 for PCIe| Maxwell| 2048 | ?| ?|300 W|
 
-## See also
-* [[AMD Radeon Instinct]]
-* [[Nvidia]] | [[Nvidia DGX]] | [[Nvidia Jetson]] | [[Nvidia Tesla]]
-* [[CUDA]] | [[OpenCL]]
-* [[AWS EC2]]

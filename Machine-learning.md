@@ -1,31 +1,13 @@
-## About
-
-### Machine Learning Concepts
-* Types: [[Supervised Learning]] | [[Unsupervised Learning]] | [[Reinforcement learning]]
-* Networks: [[Convolutional Neural Network]] | [[Recurrent Neural Network]]
-* [[Activation function]] | [[ReLU]] | [[SoftMax]] 
-* Data formats - [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
-
-### ML benchmarks
-* Image classification: [[ResNet]] | [[VGG]] | [[Inception]] | [[MobileNets]] | [[AlexNet]] | [[ResNeXt]]
-* [[NLP|Natural language processing]]: [[BERT]]
-* [[MLPerf]] - [[MLPerf Inference]] | [[MLPerf Training]]
-* Data sets - [[MNIST]] | [[ImageNet]] | [[COCO]] | [[PASCAL VOC]]
-
-### Hardware
-* x86 CPU : [[Intel]] | [[AMD]]
-* [[Arm]] CPU: [[AWS]] | [[Marvell]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere|Ampere Computing]] | [[Nuvia]]
-* [[GPU]] : [[AMD]] | [[NVIDIA]]
-* ML Accelerators: [[GraphCore]] | [[Habana Labs]] | [[Groq]]
-* Connectors: [[PCIe]] | [[NVLink]] | [[Infiniband]] | [[Ethernet]]
-
-### ML Software
-* Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]]
-* [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
-* Libraries: [[cuDNN]] | [[MKL-DNN]] | [[Arm Compute Library]]
-* [[BLAS]] libraries: [[Eigen]] | [[OpenBLAS]] | [[MKL]] | [[BLIS]] | [[cuBLAS]]
-* Compiler tech: [[MLIR]] | [[TensorFlow XLA]] | [[TVM]]
-
-
+## Description
+* A program or system that builds (trains) a predictive [[model]] from input data. 
+* The system uses the learned model to make useful [[prediction]]s from new (never-before-seen) data drawn from the same distribution as the one used to train the model. 
+* Machine learning also refers to the field of study concerned with these programs or systems.
+## FAQ
+- **What is machine learning**?
+  - A program or a system 
+  - Builds a [[predictive|prediction]] [[model]] 
+  - From input data
+- **What is machine learning, as a field stand for**?
+  - Study of [[machine learning]] programs or systems
 ## See also
-* [[Deep Learning]]
+* [[Training]] | [[Inference]]

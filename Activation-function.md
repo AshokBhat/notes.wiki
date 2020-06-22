@@ -1,12 +1,15 @@
-## About
-Transforms the summed weighted input from the node into the activation of the node or output for that input.
+![](https://pathmind.com/images/wiki/perceptron_node.png)
+## Description
+* Non-linear output function
+* `output = f(input x weight + bias)`
+## FAQ
+- **Is activation function non-linear**?
+  - Yes, they are non-linear functions
+- **What are common activation functions**?
+  - [[Sigmoid]], [[ReLU]] and [[Softmax]]
 
-### Illustration
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/ArtificialNeuronModel_english.png/1200px-ArtificialNeuronModel_english.png)
-
-### Major types
-* Linear Activation Function : Linear function like f(x) = x, graph is a line
-* Non-linear Activation Function: Graph is not a line. 
-
+## Example activation functions
+![](https://res.cloudinary.com/dyd911kmh/image/upload/f_auto,q_auto:best/v1547672259/4_jouacz.png)
 ## See also
-* [[Softmax]] | [[ReLU]]
+* [[Neuron]] | [[Neural network]]
+* [[Activation function]] : [[ReLU]] | [[Softmax]] | [[Sigmoid]] | [[Tanh]]
