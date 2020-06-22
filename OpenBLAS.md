@@ -1,7 +1,10 @@
 ## About
-* Open source implementation of the [[BLAS]] API with many hand-crafted optimizations for specific processor types
-
+* Open-source implementation of the [[BLAS]] API with many hand-crafted optimizations for specific processor types
+* Used by [[NumPy]] to accelerate BLAS.
 ## Releases
+* v0.3.10 - June 14,2020
+* v0.3.9  - Mar 1, 2020
+* v0.3.8  - Feb 9, 2020
 * v0.3.7 - Aug 11, 2019
 * v0.3.6 - Apr 29, 2019
 * v0.3.5 - Dec 31, 2018
