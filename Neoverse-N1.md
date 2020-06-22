@@ -14,7 +14,7 @@
 
 ## Hardware
 * [[AWS]] [[Graviton2| AWS Graviton]]
-* [[Ampere|Ampere Computing]] - Quicksilver
+* [[Ampere|Ampere Computing]] - Altra
 
 ## See also  
 * [[List of Arm Cores]]
