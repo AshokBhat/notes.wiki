@@ -25,7 +25,7 @@
 ### Server cores
 |   Vendor  |   Core    |   Released    |   Architecture    | SoCs|
 |   ------  |   ------  |   ----------  |   ----------------|-----|
-|   [[Arm]] |   [[Neoverse-N1]]  |   2019    |   [[ARMv8.2-A]]   |[[AWS Graviton]]|
+|   [[Arm]] |   [[Neoverse-N1]]  |   2019    |   [[ARMv8.2-A]]   |[[AWS Graviton]], Ampere Altra|
 |   [[Arm]] |   Zeus  |   ?    |   ?   ||
 |   [[Arm]] |   Poseidon  |   ?    |   ?   |
 |   [[Marvell]] |   ThunderX    |   2014    |   [[ARMv8.1-A]] ||
