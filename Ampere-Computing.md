@@ -20,6 +20,7 @@
 ## See also
 * x86 CPU : [[Intel]] | [[AMD]]
 * [[Arm]] CPU: [[AWS]] | [[Marvell]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere|Ampere Computing]] | [[Nuvia]]
+* [[List of Arm cores]]
 
 ## References
 * [Ampere Gears Up to Launch 7nm, 80-Core Arm Chip for Cloud Data Centers][1]
