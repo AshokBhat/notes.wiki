@@ -3,18 +3,19 @@
 * Designs ARM-based server SoC
 
 ## Products
-### Second-generation chip
-* SoC name: Ampere Altra
-* SoC Code name : Quicksilver
-* 80 cores
-* TSMC 7nm
-* Single and Dual socket configurations
-* Arm [[Neoverse N1]] cores with Ampere modifications
-* 45W to 200W
-* Production: Sampling - Q1 2020, High volume - mid 2020
+|SoC name | Altra | Altra Max | Future|
+|-|-|-|-|
+|Code name|QuickSilver|||
+|Num cores |80|128||
+|Process|7nm|7nm|5nm|
+|Core|[[Neoverse N1]] |[[Neoverse N1]]||
+|Sampling|Q1 CY20|Q4 CY20| Taped out in 2020|
+|Production|mid 2020|||
 
+### Altra portfolio
+![](https://hexus.net/media/uploaded/2020/6/d71e7221-0133-4b64-8d69-6952a28a1364.png)
 ### Roadmap
-![Ampere Roadmap](https://images.anandtech.com/doci/15253/roadmap_575px.JPG)
+![Ampere Roadmap](https://hexus.net/media/uploaded/2020/6/4e58cd21-cf87-4117-bba2-3e207c206fdf.png)
 
 ## See also
 * x86 CPU : [[Intel]] | [[AMD]]
@@ -24,7 +25,9 @@
 * [Ampere Gears Up to Launch 7nm, 80-Core Arm Chip for Cloud Data Centers][1]
 * [80-Core N1 Next-Gen Ampere, ‘QuickSilver’: The Anti-Graviton2][2]
 * [Ampere Altra™ - Industry’s First 80-Core Server Processor Unveiled][3]
+* [Ampere Altra Max processors with 128 cores announced][4]
 
 [1]:https://www.datacenterknowledge.com/hardware/ampere-gears-launch-7nm-80-core-arm-chip-cloud-data-centers
 [2]:https://www.anandtech.com/show/15253/80core-n1-nextgen-ampere-quicksilver-the-antigraviton2
 [3]:https://amperecomputing.com/ampere-altra-industrys-first-80-core-server-processor-unveiled/
+[4]:https://hexus.net/tech/news/cpu/143683-ampere-altra-max-processors-128-cores-announced/
