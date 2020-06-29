@@ -18,6 +18,10 @@
 * The NDK and the Android OS use the same toolchain. 
 * Android's toolchain team is constantly working on updating to the latest upstream LLVM for the OS. 
 * NDK toolchain may be older as it needs to be stable 
+### LLDB
+* Not part of NDK yet.
+* Shipped as part of Studio. 
+* Roadmap to ship LLDB as part of NDK, instead
 
 ## Releases
 ### NDK r21 release
