@@ -1,19 +1,27 @@
 ## NDK
 * Native Development Kit
+
 ## Contents
-* Toolchain
-* 
+* Toolchain - LLVM
+* Headers
+* libc++
 
 ## Release schedule
-### Rolling release
+### Rolling quarterly release
 * A frequent, "rolling" release that happens on a roughly quarterly basis
 * Process - Beta, RC, and Stable
 ### LTS release
-* a Long Term Support (LTS) release that releases once a year (typically in Q3)
+* A Long Term Support (LTS) release that releases once a year (typically in Q3)
 * Backports and bug fixes until the next LTS is released
-* Current LTS release - r21 (https://github.com/android/ndk/wiki/Changelog-r21)
+* Process - Beta, RC, and Stable
+### NDK and Android Toolchain
+* The NDK and the Android OS use the same toolchain. 
+* Android's toolchain team is constantly working on updating to the latest upstream LLVM for the OS. 
+* NDK toolchain may be older as it needs to be stable 
 
-### r21 release
+## Releases
+### NDK r21 release
+* Current LTS release - r21 (https://github.com/android/ndk/wiki/Changelog-r21)
 * LLVM - r365631 (the master branch as of 10 July 2019).
 * Beta - Oct 2019
 * Release (r21) - Jan 20
@@ -27,3 +35,6 @@
 |Beta 1	|Q3 2020|
 |RC 1	|TBD|
 |Release|TBD|
+
+## See also
+* [[Android]]
