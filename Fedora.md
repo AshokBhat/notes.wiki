@@ -7,6 +7,14 @@
 ### Derivatives
 * [[RHEL]] | [[CentOS]]
 
+### Releases
+|Release|Date|EOL|Kernel|
+|-|-|-|-|
+|30|2019-05-07|2020-05-26|5.0|
+|31|2019-10-29||5.3|
+|32|2020-04-28||5.6|
+|33|2020-10-20?|||			
+
 ## Link with RHEL and CentOS
 ![fedora-redhat-centos](https://danielmiessler.com/images/fedora-redhat-centos-e1454762810478.png)
 
