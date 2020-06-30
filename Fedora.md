@@ -3,6 +3,7 @@
 * Sponsored primarily by [[Red Hat]] Inc. 
 * Upstream source of the commercial [[RHEL]]
 * Focus on features and functionality rather than stability
+* Fedora attempts to maintain a six-month release schedule, offering new versions in May and November, although some releases have experienced minor delays.
 
 ### Derivatives
 * [[RHEL]] | [[CentOS]]
