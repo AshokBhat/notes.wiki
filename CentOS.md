@@ -8,6 +8,7 @@
 |-|-|-|-|-|
 |CentOS 8.0-1905| Sep 24, 2019|RHEL 8.0|May 7, 2019|
 |CentOS 8.1-1911| Jan 15, 2020|RHEL 8.1|Nov 5, 2019|
+|CentOS 8.2-2004| Jun 15, 2020|RHEL 8.2|Apr 28, 2020|
 
 ### CentOS 8.x
 * Arch support: x86-64, POWER8 (le), [[AArch64]]
