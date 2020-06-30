@@ -11,16 +11,11 @@
 * Raspberry Pi 4
 
 ## CPUs  
-* A11
-    - RPi 1 Model A
-    - RPi 1 Model A+
-* Cortex-A53
-    - RPi 2 Model B v1.2
-    - RPi 3 Model A+
-    - RPi 3 Model B
-    - RPi 3 Model B+
-* Cortex-A72
-    - RPi 4 Model B
+|CPU|Model|
+|-|-|
+|A11| RPi 1 Model A <br> RPi 1 Model A+ |
+|Cortex-A53| RPi 2 Model B v1.2 <br> RPi 3 Model A+ <br> RPi 3 Model B <br> RPi 3 Model B+ |
+|Cortex-A72| RPi 4 Model B|
 
 ## See Also  
 * [[Raspbian]]
