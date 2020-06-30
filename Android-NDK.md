@@ -2,9 +2,7 @@
 * Native Development Kit
 
 ## Contents
-* Toolchain - LLVM
-* Headers
-* libc++
+* [[LLVM]] toolchain, headers and [[libc++]]
 
 ## Release schedule
 ### Rolling quarterly release
@@ -20,20 +18,20 @@
 * NDK toolchain may be older as it needs to be stable 
 ### LLDB
 * Not part of NDK yet.
-* Shipped as part of Studio. 
+* Shipped as part of [[Android Studio]]
 * Roadmap to ship LLDB as part of NDK, instead
 
 ## Releases
 ### NDK r21 release
 * Current LTS release - r21 (https://github.com/android/ndk/wiki/Changelog-r21)
-* LLVM - r365631 (the master branch as of 10 July 2019).
+* [[LLVM]] - r365631 (the master branch as of 10 July 2019).
 * Beta - Oct 2019
 * Release (r21) - Jan 20
 * Release (r21b) - Apr 20
 * Release (r21c) - May 20
 * Release (r21d) - June 20
 
-### Upcoming release NDK r22
+### Upcoming release NDK r22 (Not LTS)
 |Release|Expected Release Date|
 |-|-|
 |Beta 1	|Q3 2020|
@@ -42,3 +40,4 @@
 
 ## See also
 * [[Android]]
+* [[Android Studio]]
