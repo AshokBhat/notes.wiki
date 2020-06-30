@@ -1,5 +1,6 @@
 ## NDK
 * Native Development Kit
+* For compiling C/C++ libraries within Android.
 
 ## Contents
 * [[LLVM]] toolchain, headers and [[libc++]]
