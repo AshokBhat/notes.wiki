@@ -16,6 +16,10 @@ Following components are needed
 * [[CMake]] an external build tool that works alongside Gradle to build your native library
 * [[LLDB]] Debugger to debug native code. By default, LLDB will be installed alongside Android Studio.
 
+## Updates
+### Updating LLDB
+* Can be updated via SDK tools
+
 ## See also
 * [[Android]] 
 * [[Android NDK]]
