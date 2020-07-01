@@ -15,10 +15,8 @@ Following components are needed
 * [[Android NDK]]
 * [[CMake]] an external build tool that works alongside Gradle to build your native library
 * [[LLDB]] Debugger to debug native code. By default, LLDB will be installed alongside Android Studio.
-
-## Updates
-### Updating LLDB
-* Can be updated via SDK tools
+  * In the case of Android Studio 4.0, LLDB files are under Android Studio\bin\lldb\ directory.
+  * Product Name and Product Version of bin\liblldb.dll suggests that LLDB is from LLVM 7.0
 
 ## See also
 * [[Android]] 
