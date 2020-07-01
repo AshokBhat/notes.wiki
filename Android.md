@@ -31,6 +31,9 @@
 |Android|Release|LLVM top-of-trunk| LLVM top-of-trunk commit date|
 |-|-|-|-|
 |Android 10 (Q)| 2019| llvm-svn: 353983| Feb 13, 2019|
+|Android 11 (R)?| 2020?| llvm-svn: 383902| Feb 7, 2020 |
+|Android 12 (S)?| 2021?| llvm-svn: ?| ? |
+|Android 13 (T)?| 2022?| llvm-svn: ?| ? |
 
 ## NDK
 See [[Android NDK]]
