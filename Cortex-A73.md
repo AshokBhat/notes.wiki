@@ -1,17 +1,12 @@
 ## About
-* [[Arm]] core aimed at Mobile/Laptop/TV segments
-* Launched in 2020
+* [[Arm]] core aimed at Mobile segments
+* Launched in 2016
 
 ## Features
-* [[ARMv8.1-A]] extensions
-* [[ARMv8.2-A]] extensions
-* Cryptography extensions
-* RAS extensions
-* [[ARMv8.3-A]] (LDAPR instructions only)
-* [[ARMv8.4-A]] Dot Product
+* ARMv8-A (only 8.0 features)
 
 ## See also  
 * [[List of Arm Cores]]
 
 ## Resources
-* https://developer.arm.com/ip-products/processors/cortex-a/cortex-a78
+* https://developer.arm.com/ip-products/processors/cortex-a/cortex-a73
