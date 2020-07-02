@@ -42,16 +42,16 @@
 |   [[Arm]] |   Cortex-A32  |   2017    |   [[ARMv8.0-A]] (AArch32 only)    ||
 |   [[Arm]] |   Cortex-A34  |   2019    |   [[ARMv8.0-A]] (AArch64 only)    ||
 |   [[Arm]] |   Cortex-A35  |   2017    |   [[ARMv8.0-A]]   ||
-|   [[Arm]] |   Cortex-A53  |   2014    |   [[ARMv8.0-A]]   |Little core, Apollo|
-|   [[Arm]] |   Cortex-A55  |   2017    |   [[ARMv8.2-A]]   |Little core, Ananke|
+|   [[Arm]] |   [[Cortex-A53]]  |   2014    |   [[ARMv8.0-A]]   |Little core, Apollo|
+|   [[Arm]] |   [[Cortex-A55]]  |   2017    |   [[ARMv8.2-A]]   |Little core, Ananke|
 |   [[Arm]] |   Cortex-A57  |   2013    |   [[ARMv8.0-A]]   |Big core, Atlas|
 |   [[Arm]] |   Cortex-A65AE|   2019    |   [[ARMv8.2-A]]   ||
-|   [[Arm]] |   Cortex-A72  |   2015    |   [[ARMv8.0-A]]   |Big core, Maya|
-|   [[Arm]] |   Cortex-A73  |   2016    |   [[ARMv8.0-A]]   |Big core, Artemis|
-|   [[Arm]] |   Cortex-A75  |   2017    |   [[ARMv8.2-A]]   |Big core, Prometheus|
-|   [[Arm]] |   Cortex-A76  |   2018    |   [[ARMv8.2-A]]   |Big core, Enyo|
-|   [[Arm]] |   Cortex-A77  |   2019    |   [[ARMv8.2-A]]   |Big core, Deimos|
-|   [[Arm]] |   Cortex-A78  |   2020    |   [[ARMv8.2-A]]   |Big core, Hercules|
+|   [[Arm]] |   [[Cortex-A72]]  |   2015    |   [[ARMv8.0-A]]   |Big core, Maya|
+|   [[Arm]] |   [[Cortex-A73]]  |   2016    |   [[ARMv8.0-A]]   |Big core, Artemis|
+|   [[Arm]] |   [[Cortex-A75]]  |   2017    |   [[ARMv8.2-A]]   |Big core, Prometheus|
+|   [[Arm]] |   [[Cortex-A76]]  |   2018    |   [[ARMv8.2-A]]   |Big core, Enyo|
+|   [[Arm]] |   [[Cortex-A77]]  |   2019    |   [[ARMv8.2-A]]   |Big core, Deimos|
+|   [[Arm]] |   [[Cortex-A78]]  |   2020    |   [[ARMv8.2-A]]   |Big core, Hercules|
 |   [[Arm]] |   Cortex-X1   |   2020    |   [[ARMv8.2-A]]   |Big core, Hera|
 |   [[Arm]] |   Matterhorn  |   ?   |  ?    |Big core|
 |   [[Nvidia]]  |   Denver  |   2014    |   [[ARMv8.0-A]] ||
