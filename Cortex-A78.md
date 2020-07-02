@@ -7,8 +7,8 @@
 * [[ARMv8.2-A]] extensions
 * Cryptography extensions
 * RAS extensions
-* Armv8.3 (LDAPR instructions only)
-* Armv8.4 Dot Product
+* [[ARMv8.3-A]] (LDAPR instructions only)
+* [[ARMv8.4-A]] Dot Product
 
 ## See also  
 * [[List of Arm Cores]]
