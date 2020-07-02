@@ -10,6 +10,7 @@
 
 ## See also
 * [[Android]]
+* [[List of Arm cores]]
 
 ## Sources
 * https://en.wikipedia.org/wiki/Comparison_of_Google_Pixel_smartphones
