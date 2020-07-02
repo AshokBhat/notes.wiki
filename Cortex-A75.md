@@ -1,6 +1,6 @@
 ## About
 * [[Arm]] core aimed at Mobile/Laptop/TV segments
-* Launched in 2020
+* Launched in 2017
 
 ## Features
 * [[ARMv8.1-A]] extensions
