@@ -1,27 +1,4 @@
 ## List of Arm Cores
-### Microcontroller cores
-|   Core    |   Released    |   Architecture    |
-|   --  |   --  |   --  |
-|   Cortex-M3   |   2004    |   [[ARMv7-M]] |
-|   Cortex-M1   |   2007    |   [[ARMv6-M]] |
-|   Cortex-M0   |   2009    |   [[ARMv6-M]] |
-|   Cortex-M4   |   2010    |   [[ARMv7E-M]]|
-|   Cortex-M0+  |   2012    |   [[ARMv6-M]] |
-|   Cortex-M7   |   2014    |   [[ARMv7E-M]]    |
-|   Cortex-M23  |   2016    |   [[ARMv8-M]] Baseline    |
-|   Cortex-M33  |   2016    |   [[ARMv8-M]] Mainline    |
-|   Cortex-M35P |   2018    |   [[ARMv8-M]] Mainline    |
-|   Cortex-M55  |   2020    |   [[ARMv8.1-M]] Mainline |
-
-### Cortex-R cores
-|   Core    |   Released    |   Architecture    |
-|   --  |   --  |   --  |
-|   Cortex-R4   |   2011    |   [[ARMv7-R]] |
-|   Cortex-R5   |   2011    |   [[ARMv7-R]] |
-|   Cortex-R7   |   2011    |   [[ARMv7-R]] |
-|   Cortex-R8   |   2016    |   [[ARMv7-R]] |
-|   Cortex-R52  |   2016    |   [[ARMv8-R]] |
-
 ### Server cores
 |   Vendor  |   Core    |   Released    |   Architecture    | SoCs|
 |   ------  |   ------  |   ----------  |   ----------------|-----|
@@ -57,3 +34,27 @@
 |   [[Nvidia]]  |   Denver  |   2014    |   [[ARMv8.0-A]] ||
 |   [[Nvidia]]  |   Denver 2|   2016    |   [[ARMv8.0-A]] ||
 |   [[Nvidia]]  |   Carmel  |   2018    |   [[ARMv8.2-A]]   ||
+
+### Microcontroller cores
+|   Core    |   Released    |   Architecture    |
+|   --  |   --  |   --  |
+|   Cortex-M3   |   2004    |   [[ARMv7-M]] |
+|   Cortex-M1   |   2007    |   [[ARMv6-M]] |
+|   Cortex-M0   |   2009    |   [[ARMv6-M]] |
+|   Cortex-M4   |   2010    |   [[ARMv7E-M]]|
+|   Cortex-M0+  |   2012    |   [[ARMv6-M]] |
+|   Cortex-M7   |   2014    |   [[ARMv7E-M]]    |
+|   Cortex-M23  |   2016    |   [[ARMv8-M]] Baseline    |
+|   Cortex-M33  |   2016    |   [[ARMv8-M]] Mainline    |
+|   Cortex-M35P |   2018    |   [[ARMv8-M]] Mainline    |
+|   Cortex-M55  |   2020    |   [[ARMv8.1-M]] Mainline |
+
+### Cortex-R cores
+|   Core    |   Released    |   Architecture    |
+|   --  |   --  |   --  |
+|   Cortex-R4   |   2011    |   [[ARMv7-R]] |
+|   Cortex-R5   |   2011    |   [[ARMv7-R]] |
+|   Cortex-R7   |   2011    |   [[ARMv7-R]] |
+|   Cortex-R8   |   2016    |   [[ARMv7-R]] |
+|   Cortex-R52  |   2016    |   [[ARMv8-R]] |
+
