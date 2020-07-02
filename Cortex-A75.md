@@ -14,4 +14,4 @@
 * [[List of Arm Cores]]
 
 ## Resources
-* https://developer.arm.com/ip-products/processors/cortex-a/cortex-a78
+* https://developer.arm.com/ip-products/processors/cortex-a/cortex-a75
