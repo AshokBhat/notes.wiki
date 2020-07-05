@@ -11,9 +11,12 @@
 
 ## Compiler support
 * Compilers (clang and gcc) support `-mbranch-protection` option
-* `-mbranch-protection=bti` enables branch protection using BTI
-* `-mbranch-protection=standard` enables [[PAC]] (`pac-ret`) and [[BTI]] (`bti`)
-* `-mbranch-protection=none` disables all types of branch protection
+
+|Option| Description|
+|-|-|
+|`-mbranch-protection=bti`|Enables branch protection using BTI|
+|`-mbranch-protection=standard`|Enables [[PAC]] (`pac-ret`) and [[BTI]] (`bti`)|
+|`-mbranch-protection=none`|Disables all types of branch protection|
 
 ## See also  
 * [[Armv8.5-A]] | [[PAC]] | [[MTE]]
