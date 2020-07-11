@@ -1,8 +1,6 @@
-## About
 ## Description
-* TBD
+* `virtualenv` is a tool to create isolated Python environments. 
 ## FAQ
-- **Q1**?
-  - A1
+* What is virtualenv?
 ## See also
-* [[Template]] 
+* [[Python]] 
