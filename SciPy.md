@@ -21,4 +21,4 @@
 * Open community of developers
 
 ## See also
-* [[NumPy]]
+* [[NumPy]] | [[Pandas]]

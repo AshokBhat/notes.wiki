@@ -5,13 +5,14 @@
 ## Key features
 - Allows large, multi-dimensional arrays and matrices
 - A large library of high-level mathematical functions to operate on these arrays
-- Rely on [[BLAS]] and LAPACK for efficient linear algebra computations
+- Rely on [[BLAS]] and [[LAPACK]] for efficient linear algebra computations
 
 ## Versions
 |Version|Date|Notes|
 |-|-|-|
+|1.19.0| June 20,2020| AArch64 support|
 |1.19.0rc2 PRE-RELEASE | Jun 1, 2020 | |
-|1.19.0rc1 PRE-RELEASE | May 18, 2020| AArch64 support|
+|1.19.0rc1 PRE-RELEASE | May 18, 2020| |
 |-|-|-|
 |1.18.5|Jun 4, 2020||
 |1.18.4|May 3, 2020||
@@ -30,5 +31,5 @@
 * numpy-1.19.0rc2-cp36-cp36m-manylinux2014_aarch64.whl (12.2 MB)
 
 ## See also
-* [[SciPy]] | [[NumPy]]
+* [[SciPy]] | [[NumPy]] | [[Pandas]]
 * https://pypi.org/project/numpy/

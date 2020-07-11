@@ -1,9 +1,3 @@
-## ML Software
-* Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
-* [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
-* Libraries: [[cuDNN]] | [[MKL-DNN]] | [[Arm Compute Library]]
-* [[BLAS]] libraries: [[Eigen]] | [[OpenBLAS]] | [[MKL]] | [[BLIS]] | [[cuBLAS]]
-* Compiler tech: [[MLIR]] | [[TensorFlow XLA]] | [[TVM]]
 
 ## Hardware
 * x86 CPU : [[Intel]] | [[AMD]]
@@ -34,11 +28,11 @@
 * Repository: [[PyPI]]
 * Libraries: [[NumPy]] | [[SciPy]] | [[Pandas]]
 * Free Editors: [[Visual Studio Code]] | Spyder | PyDev | IDLE
-* Paid Editors: PyCharm 
+* Paid Editors: [[PyCharm]]
 * Debugger: pdb - The Python Debugger
 
 ### General Benchmarks
-* [[SPEC]] : [[SPEC CPU 2017]] | [[SPEC OMP 2012]] | [[SPEC MPI 2007]]
+* [[SPEC]] : [[SPEC CPU 2006]] | [[SPEC CPU 2017]] | [[SPEC OMP 2012]] | [[SPEC MPI 2007]]
 
 ### Licenses
 * [[Copyleft]] : [[GPL License]]
