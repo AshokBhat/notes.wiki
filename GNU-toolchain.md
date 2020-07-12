@@ -26,6 +26,18 @@
 
 See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatibility_matrix
 
+## Releases
+|Tool|[[GCC]]|[[GDB]]|[[glibc]]|[[binutils]]|
+|-|-|-|-|-|
+|Next release|GCC 10.2 <br> Jul 20| GDB 10.x <br> Jul 20| glibc 2.32 <br> Aug 20| binutils 2.35<br> Jul 20|
+|Last release|GCC 10.1 <br> May 20| GDB 9.2 <br> Jul 20| glibc 2.31 <br> Feb 20| binutils 2.34<br> Feb 20|
+
+
+
+
+
+
+
 ## See also
 * [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]] | [[libstdc++]]
 * [[LLVM Toolchain|llvm]]: [[clang]] | [[llvm libc]] | [[lldb]] | [[lld]] | [[libc++]]
