@@ -8,5 +8,6 @@
 |SciPy|:x:| [GitHub issue](https://github.com/scipy/scipy/issues/11170) ||
 |Pandas|:x:| [Github issue](https://github.com/pandas-dev/pandas/issues/33971) ||
 |opencv-python|:x:| [Github issue](https://github.com/skvark/opencv-python/issues/13) ||
+|onnx|:x:| No issue ||
 
 ## See also
