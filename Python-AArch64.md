@@ -5,7 +5,7 @@
 |-|-|-|
 |cmake|:x:| Github Issue |
 |NumPy| :heavy_check_mark:| 1.19 onwards|
-|SciPy|:x:| Github Issue |
+|SciPy|:x:| [GitHub issue](https://github.com/scipy/scipy/issues/11170) |
 |Pandas|:x:| Github Issue |
 
 ## See also
