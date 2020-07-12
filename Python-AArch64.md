@@ -1,0 +1,11 @@
+## About
+* Needs manylinux2014 support to provide binary wheels for AArch64
+## Key packages
+|Package | AArch64 wheel | Notes |
+|-|-|-|
+|cmake|:x:| Github Issue |
+|NumPy| :heavy_check_mark:| 1.19 onwards|
+|SciPy|:x:| Github Issue |
+|Pandas|:x:| Github Issue |
+
+## See also
