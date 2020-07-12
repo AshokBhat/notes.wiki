@@ -1,5 +1,6 @@
 ## About
 * Popular [[Python]]/[[R]] package manager
-* BSD License by Anaconda Inc
+* Used by Anaconda installations
+* [[BSD License]] by Anaconda Inc
 ## See also
 * [[pip|pip (package manager)]]
