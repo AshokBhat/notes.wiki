@@ -7,7 +7,7 @@
 |Broadwell  | 14nm | 2016| 4–24|  Xeon E3 v4, Xeon E5 v4 |
 |Skylake-SP | 14nm+|2017 | 4-28|  Xeon Bronze, Xeon Silver, Xeon Gold, and Xeon Platinum|
 |Cascade Lake-SP | 14nm+  |  2019| 4-56| Xeon series|
-|Cooper Lake SP| 14nm++ | H1, 2020? | |Xeon series |
+|Cooper Lake SP| 14nm++ | H1, 2020 | |Xeon series - Gold and Platinum |
 |Ice Lake SP | 10nm+| H2, 2020? | |Xeon series|
 |Sapphire Rapids |10nm++ | 2021? ||Xeon series |
 
