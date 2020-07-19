@@ -7,8 +7,8 @@
 |-|-|
 |LLVM Core libraries|Source- and target-independent optimizer, along with code generation support|
 |[[clang]] | C/C++/Objective-C compiler|
-|[[LLD]] | Linker|
-|[[LLDB]] | Debugger|
+|[[lld]] | Linker|
+|[[lldb]] | Debugger|
 |[[llvm-libc]]| C standard library|
 |[[libc++]]| C++ standard library|
 |[[compiler-rt ]]| Compiler runtime library|
