@@ -15,7 +15,7 @@ An AMI does not include a kernel image, only a pointer to the default kernel id,
 ## Operating systems 
 
 When it launched in August 2006, the EC2 service offered [[Linux]] and later [[Sun Microsystems]]' [[OpenSolaris]] and [[Solaris (operating system)|Solaris Express Community Edition]]. In October 2008, EC2 added the [[Windows Server 2003]] and [[Windows Server 2008]] operating systems to the list of available [[operating system]]s. As of December 2010, it has also been reported to run [[FreeBSD]];<ref>[http://www.daemonology.net/freebsd-on-ec2/ FreeBSD on EC2 status]. Daemonology.net. Retrieved on 2013-08-09.</ref> in March 2011, [[NetBSD]] AMIs became available.<ref>[http://blog.netbsd.org/tnf/entry/netbsd_now_runs_under_amazon NetBSD Blog]. Blog.netbsd.org (2011-03-13). Retrieved on 2013-08-09.</ref> In November 2012, [[Windows Server 2012]] support was added.
-=## Amazon Linux AMI =
+### Amazon Linux AMI
 Amazon has their own [[Linux distribution]] [[Amazon Linux 2]] based on [[Red Hat Enterprise Linux]]. This offering has been in production since September 2011, and in development since 2010.
 ## Types of images 
 
