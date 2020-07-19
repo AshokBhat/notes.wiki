@@ -2,19 +2,31 @@
 * Native Development Kit
 * For compiling C/C++ libraries within Android.
 
+
+|Component|Status|
+|-|-|
+|GCC| Removed in |
+|gdb| Removed in |
+|LLDB| Removed in |
+|LLD| Removed in |
+|LLD| Removed in |
+|[[libc++]]||
+|[[compiler-rt]] ||
+
+
 ## Contents
 * [[LLVM]] toolchain, headers and [[libc++]]
-### LLDB
+#### LLDB
 * First included in r22 NDK release - `ndk-gdb` supports the `--lldb` option
 * Shipped as part of [[Android Studio]]
-### GDB
+#### GDB
 * Part of NDK
 * Roadmap to remove it from a future release of NDK.
-### GNU binutils
+#### GNU binutils
 * Part of NDK. Will be removed in the future.
-### LLD
+#### LLD
 * NDK r18 made LLD available, r20 made it more usable, and r22 has made it the default.
-### LLVM binutils
+#### LLVM binutils
 * r22 also migrates from GNU ar and strip to llvm-ar and llvm-strip
 * No GNU binutils tools are used by the NDK with the default configuration
 
