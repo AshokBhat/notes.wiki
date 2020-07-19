@@ -9,7 +9,7 @@
 ## Variants
 ### Type-1, native or bare-metal hypervisors
 * Run directly on the host's hardware
-* Microsoft [[Hyper-V]], VMware ESXi (formerly ESX) and Xen
+* Microsoft [[Hyper-V]], [[VMware ESXi]] and [[Xen]]
 
 ### Type-2 or hosted hypervisors
 * Runs on a conventional operating system (OS) 
