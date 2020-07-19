@@ -5,7 +5,7 @@
 
 ### Releases
 * Quarterly release YY.MM format.
-* Last release 19.11 (Nov 2019)
+* Last release 20.05 (May 2020)
 
 ### Details
 * https://github.com/ARM-software/optimized-routines/wiki/Home
