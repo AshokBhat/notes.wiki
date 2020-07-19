@@ -4,6 +4,19 @@
 
 ## Contents
 * [[LLVM]] toolchain, headers and [[libc++]]
+### LLDB
+* First included in r22 NDK release - `ndk-gdb` supports the `--lldb` option
+* Shipped as part of [[Android Studio]]
+### GDB
+* Part of NDK
+* Roadmap to remove it from a future release of NDK.
+### GNU binutils
+* Part of NDK. Will be removed in the future.
+### LLD
+* NDK r18 made LLD available, r20 made it more usable, and r22 has made it the default.
+### LLVM binutils
+* r22 also migrates from GNU ar and strip to llvm-ar and llvm-strip
+* No GNU binutils tools are used by the NDK with the default configuration
 
 ## Release schedule
 ### Rolling quarterly release
@@ -17,12 +30,6 @@
 * The NDK and the Android OS use the same toolchain. 
 * Android's toolchain team is constantly working on updating to the latest upstream LLVM for the OS. 
 * NDK toolchain may be older as it needs to be stable 
-### LLDB
-* First included in r22 NDK release - `ndk-gdb` supports the `--lldb` option
-* Shipped as part of [[Android Studio]]
-### GDB
-* Part of NDK
-* Roadmap to remove it from a future release of NDK.
 
 
 ## Releases
