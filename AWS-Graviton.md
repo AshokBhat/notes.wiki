@@ -43,7 +43,7 @@
 
 ## See also
 * [[AWS SageMaker]] | [[AWS Lambda]]
-* [[AWS EC2]] | [[AWS Elastic Inference]]
+* [[Amazon EC2]] | [[AWS Elastic Inference]]
 * [[AWS Graviton]] | [[AWS Inferentia]]
 
 ## Other CPU vendors
