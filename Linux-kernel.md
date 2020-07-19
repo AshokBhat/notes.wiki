@@ -21,6 +21,9 @@
 ### Recent releases
 |Version|Date|Notes|
 |-|-|-|
+|5.7  |31 May 2020 (63 days)||
+|5.6  |29 Mar 2020 (63 days)||
+|5.5  |26 Jan 2020 (63 days)||
 |5.4  |24 Nov 2019 (70 days)||
 |5.3  |15 Sep 2019 (70 days)||
 |5.2  |07 Jul 2019 (63 days)||
