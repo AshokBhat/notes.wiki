@@ -6,7 +6,7 @@
 |Type|Release| Support|
 |-|-|-|
 |Major versions| Once 3-4 years| 10 years|
-|Minor versions <br> (Service Packs)| Every 12-18 months| 6 months after next service pack has been released|
+|Minor versions <br> (Service Packs)| Every 12-18 months| Till 6 months after release of next service pack|
 
 ### Service packs
 * Service Pack `SP<N>` support - Till 6 more months after `SP<N+1>` is released. 
