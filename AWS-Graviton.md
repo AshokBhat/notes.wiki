@@ -1,6 +1,6 @@
 ## Graviton series
-* A1 - First generation Graviton processor (A1)
-* m6g,c6g,r6g - Second generation Graviton processor
+* First-generation  - A1
+* Second-generation - m6g,c6g,r6g
 
 ### Graviton 1 vs 2 Specification
 | Area | Graviton A1 | Graviton 2|
