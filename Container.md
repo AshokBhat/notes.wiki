@@ -9,7 +9,7 @@
 
 ### Popularity
 [[Google]]: 
-* Runs everything (Gmail to YouTube to Search) in containers
+* Runs everything in containers - Gmail, YouTube, Search
 * Each week, starts over two billion containers
 
 ## See Also
