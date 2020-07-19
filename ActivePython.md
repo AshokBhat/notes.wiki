@@ -1,5 +1,5 @@
 ## About
-* Commercial Python distribution
+* Commercial [[Python]] distribution
 * PyPM (Python Package Manager) 
 * From ActiveState 
 
