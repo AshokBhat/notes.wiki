@@ -2,47 +2,35 @@
 * Native Development Kit
 * For compiling C/C++ libraries within Android.
 
-
-|Component|Status|
-|-|-|
-|GCC| Removed in |
-|gdb| Removed in |
-|LLDB| Removed in |
-|LLD| Removed in |
-|LLD| Removed in |
-|[[libc++]]||
-|[[compiler-rt]] ||
-
-
-## Contents
-* [[LLVM]] toolchain, headers and [[libc++]]
-#### LLDB
-* First included in r22 NDK release - `ndk-gdb` supports the `--lldb` option
-* Shipped as part of [[Android Studio]]
-#### GDB
-* Part of NDK
-* Roadmap to remove it from a future release of NDK.
-#### GNU binutils
-* Part of NDK. Will be removed in the future.
-#### LLD
-* NDK r18 made LLD available, r20 made it more usable, and r22 has made it the default.
-#### LLVM binutils
-* r22 also migrates from GNU ar and strip to llvm-ar and llvm-strip
-* No GNU binutils tools are used by the NDK with the default configuration
-
-## Release schedule
-### Rolling quarterly release
-* A frequent, "rolling" release that happens on a roughly quarterly basis
-* Process - Beta, RC, and Stable
-### LTS release
-* A Long Term Support (LTS) release that releases once a year (typically in Q3)
-* Backports and bug fixes until the next LTS is released
-* Process - Beta, RC, and Stable
 ### NDK and Android Toolchain
 * The NDK and the Android OS use the same toolchain. 
 * Android's toolchain team is constantly working on updating to the latest upstream LLVM for the OS. 
 * NDK toolchain may be older as it needs to be stable 
 
+## Components
+### GNU toolchain
+|Component|Status|
+|-|-|
+|[[gcc]]| Removed in NDK r18|
+|[[gdb]]| Planned removal in the future |
+|[[libgcc]] | Planned retirement in favor of [[compiler-rt]]|
+|GNU ar | Retired in r22 in favor of llvm-ar |
+|GNU strip |Retired in r22 in favor of llvm-strip|
+### LLVM toolchain
+|Component|Status|
+|-|-|
+|[[clang]]| Available|
+|[[lld]]| First added in NDK r18, default in r22|
+|[[lldb]]| First added in NDK r22 |
+|[[libc++]]| Default in NDK r17|
+|[[compiler-rt]] | Not default yet|
+
+
+## Release schedule
+|Releases| Notes|
+|-|-|
+|Rolling quarterly release| A frequent, "rolling" release <br> Roughly quarterly basis|
+|LTS release| Long Term Support release <br> Once a year (typically in Q3) <br> Backports and bug fixes until the next LTS is released |
 
 ## Releases
 ### NDK r21 release
@@ -64,3 +52,4 @@
 ## See also
 * [[Android]]
 * [[Android Studio]]
+* https://android.googlesource.com/platform/ndk/+/master/docs/Roadmap.md
