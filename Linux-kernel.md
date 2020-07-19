@@ -3,7 +3,7 @@
 - Conceived and created in 1991 by [[Linus Torvalds]]
 - Leading open-source project with contributors worldwide
 - Day-to-day development discussions take place on the Linux kernel mailing list (LKML)
-- [[GPL]]v2 license 
+- [[GPLv2 license |GPL license]]
 ## Releases
 ### SLTS
 * Super-long-term support (SLTS) kernel, with planned support for at least ten years
