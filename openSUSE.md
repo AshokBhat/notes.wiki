@@ -5,7 +5,8 @@
 ## Variants
 ### openSUSE Leap
 * Fixed-point release, based on [[SLES]]
-* Official support for x86-64 and community support for ppc64le and [[aarch64]]
+* Official support for x86-64 
+* Community support for ppc64le and [[aarch64]]
 
 ### openSUSE Tumbleweed
 * Rolling release (No periodic releases)
