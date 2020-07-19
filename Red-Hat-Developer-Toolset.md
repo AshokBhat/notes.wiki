@@ -33,13 +33,7 @@
 |gcc      | 8.2.1|9.3.1|
 |gdb      |   8.2|  8.3|
 |binutils |  2.30| 2.32|
-|dwz      |  0.12| 0.12|
-|elfutils | 0.174|0.176|
-|oprofile | 1.3.0|1.3.0|
-|systemtap|   3.3|  4.1|
 |valgrind |3.14.0|3.15.0|
-|dyninst  | 9.3.2|10.1.0|
-|strace   |  4.24|5.1|
 |make     | 4.2.1|4.2.1|
 
 ## See also
