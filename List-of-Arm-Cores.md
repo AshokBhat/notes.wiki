@@ -1,17 +1,16 @@
 ## List of Arm Cores
 ### Server cores
-|   Vendor  |   Core    |   Released    |   Architecture    | SoCs|
-|   ------  |   ------  |   ----------  |   ----------------|-----|
-|   [[Arm]] |   [[Neoverse-N1]]  |   2019    |   [[ARMv8.2-A]]   |[[AWS Graviton]], Ampere Altra|
-|   [[Arm]] |   Zeus  |   ?    |   ?   ||
-|   [[Arm]] |   Poseidon  |   ?    |   ?   |
-|   [[Marvell]] |   ThunderX    |   2014    |   [[ARMv8.1-A]] ||
-|   [[Marvell]] |   ThunderX2   |   2018    |   [[ARMv8.1-A]]  ||
-|   [[Marvell]] |   ThunderX3   |   2020    |   [[ARMv8.3-A]]   ||
-|   [[Marvell]] |   ThunderX4   |   ?    |   ?   ||
-|   [[Fujitsu]] |   A64fx |   2019    |   [[ARMv8.2-A]]   ||
-| [[Huawei]] | KunPeng 920 | 2019 |   [[ARMv8.2-A]]   || 
-| [[Nuvia]] | ? | ? |   ?   || 
+| Vendor      | Core            | Released |  Architecture | SoCs|
+| ------      | ------          | -------- | --------------|-----|
+| [[Arm]]     | [[Neoverse-N1]] | 2019     | [[ARMv8.2-A]] |[[AWS Graviton]], Ampere Altra|
+| [[Arm]]     | Zeus            | ?        |  ?            ||
+| [[Arm]]     | Poseidon        | ?        |  ?            |
+| [[Marvell]] | ThunderX        | 2014     | [[ARMv8.1-A]] ||
+| [[Marvell]] | ThunderX2       | 2018     | [[ARMv8.1-A]] ||
+| [[Marvell]] | ThunderX3       | 2020     | [[ARMv8.3-A]] ||
+| [[Marvell]] | ThunderX4       | ?        | ?             ||
+| [[Fujitsu]] | A64fx           | 2019     | [[ARMv8.2-A]] ||
+| [[Huawei]]  | KunPeng 920     | 2019     | [[ARMv8.2-A]] || 
 
 ### Mobile/Client cores
 |   Vendor  |   Core    |   Released    |   Architecture    | Comments |
