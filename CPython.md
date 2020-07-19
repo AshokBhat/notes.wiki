@@ -9,8 +9,8 @@
     - No accelerated math libraries
     - No third-party additions for the sake of performance
 * Only a baseline set of tools for working with Python
-    - pip installs from PyPI
-    - Won’t install any dependencies that packages might have outside of PyPI
+    - pip installs from [[PyPI]]
+    - Wonâ€™t install any dependencies that packages might have outside of [[PyPI]]
 
 ## Alternatives
 Other Production-quality Python implementations 
