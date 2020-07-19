@@ -1,6 +1,6 @@
 ## About
 * Delivers the latest stable versions of essential development tools
-* Available on RHEL
+* Available on [[RHEL]]
 * Does not replace the default system tools
 
 ## Components
