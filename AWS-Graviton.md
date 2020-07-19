@@ -27,9 +27,9 @@
 
 
 ### Graviton2 - EC2 instances
-* m6g - Preview
-* c6g - Coming soon - For compute-optimized workloads - HPC, Machine learning inference
-* r6g - Coming soon - For memory-optimized workloads
+* m6g - For general purpose
+* c6g - For compute-optimized workloads - HPC, Machine learning inference
+* r6g - For memory-optimized workloads
 
 ### Graviton2 - SPEC CPU 2017 
 ![SPEC CPU 2017](https://zdnet1.cbsistatic.com/hub/i/2019/11/30/3d951e9e-d550-4fb0-8ea4-dd74ee8627e6/17ba97951b8e4876f35ebadf1d31e10d/aws-graviton-spec1.png)
