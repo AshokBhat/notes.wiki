@@ -18,9 +18,12 @@
 * Android's toolchain team is constantly working on updating to the latest upstream LLVM for the OS. 
 * NDK toolchain may be older as it needs to be stable 
 ### LLDB
-* Not part of NDK yet.
+* First included in r22 NDK release - `ndk-gdb` supports the `--lldb` option
 * Shipped as part of [[Android Studio]]
-* Roadmap to ship LLDB as part of NDK, instead
+### GDB
+* Part of NDK
+* Roadmap to remove it from a future release of NDK.
+
 
 ## Releases
 ### NDK r21 release
