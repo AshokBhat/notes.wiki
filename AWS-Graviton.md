@@ -1,6 +1,6 @@
 ## Graviton series
-* First-generation  - A1
-* Second-generation - m6g,c6g,r6g
+* First-generation  - a1
+* Second-generation - m6g, c6g, r6g
 
 ### Graviton 1 vs 2 Specification
 | Area | Graviton A1 | Graviton 2|
@@ -39,7 +39,7 @@
 ### Graviton2 - Target segments
 > "We're going big for our customers and our internal workloads," said Raj Pai, vice president of AWS EC2.
 
-> Ed Hunter, Director of Performance and operating systems at Netflix. “We tested the new M6g instances using industry standard LMbench and certain Java benchmarks and saw up to 50% improvement over M5 instances. We’re excited about the introduction of AWS Graviton2-based Amazon EC2 instances.”
+> Ed Hunter, Director of Performance and operating systems at Netflix. “We tested the new M6g instances using industry-standard LMbench and certain Java benchmarks and saw up to 50% improvement over M5 instances. We’re excited about the introduction of AWS Graviton2-based Amazon EC2 instances.”
 
 ## See also
 * [[AWS SageMaker]] | [[AWS Lambda]]
