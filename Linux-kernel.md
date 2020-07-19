@@ -1,12 +1,12 @@
 ## About
 - Free and open-source, monolithic, Unix-like operating system kernel
-- Conceived and created in 1991 by Linus Torvalds
-- Leading open-source project with contributors world-wide
+- Conceived and created in 1991 by [[Linus Torvalds]]
+- Leading open-source project with contributors worldwide
 - Day-to-day development discussions take place on the Linux kernel mailing list (LKML)
 - GPLv2 license 
 ## Releases
 ### SLTS
-* Super-long-term support (SLTS) kernel, with planned support for atleast ten years
+* Super-long-term support (SLTS) kernel, with planned support for at least ten years
 
 ### LTS releases
 |Version|Date|Latest version|Projected EOL| SLTS|
