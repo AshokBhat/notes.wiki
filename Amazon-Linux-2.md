@@ -5,8 +5,8 @@
 ### Availablity
 - [[Amazon Machine Image]] (AMI) for use on [[Amazon EC2]]
 - [[Docker]] container image 
-- Virtual machine image for use on ([[Kernel-based Virtual Machine|KVM]]), Oracle VM VirtualBox, Microsoft Hyper-V, and VMware ESXi.
-    - Can be used for on-premises development and testing. 
+- Virtual machine image for use on [[KVM]], Oracle VM VirtualBox, Microsoft Hyper-V, and VMware ESXi.
+- Can be used for on-premises development and testing. 
 
 ## LTS canidates
 * LTS Candidate 1 - Dec 13, 2017
