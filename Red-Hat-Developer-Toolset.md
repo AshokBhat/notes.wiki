@@ -4,14 +4,8 @@
 * Does not replace the default system tools
 
 ## Components
-* [[gcc]]
-* [[gdb]]
-* [[binutils]]
-* SystemTap
-* [[Valgrind]]
-* [[OProfile]]
-* Eclipse IDE 
-* Git
+* [[gcc]] | [[gdb]] | [[binutils]]
+* SystemTap | [[Valgrind]] | [[OProfile]] | Git
 
 ## Features
 * Full development toolset 
