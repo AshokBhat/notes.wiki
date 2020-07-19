@@ -3,12 +3,13 @@
 * Linux-based operating system developed by [[SUSE]]
 
 ## Release cycle
-* Major versions are released at an interval of 3–4 years
-* Minor versions (called "Service Packs") are released about every 12-18 months
+|Type|Release| Support|
+|-|-|-|
+|Major versions| Once 3-4 years| 10 years|
+|Minor versions <br> (Service Packs)| Every 12-18 months| 6 months after next service pack has been released|
 
-## Support
-* Major version - 10 years
-* Service Pack `SP<N>` - Till 6 more months after `SP<N+1>` is released. 
+### Service packs
+* Service Pack `SP<N>` support - Till 6 more months after `SP<N+1>` is released. 
 * Customers are expected to upgrade within 6 months of a service pack release. 
 
 ## Current support schedule
