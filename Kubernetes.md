@@ -2,7 +2,7 @@
 * Open-source [[container]] orchestration system 
 * For automating deployment, scaling, and management of application containers across clusters of hosts
 * Originally by [[Google]]
-* Maintained by the [[Cloud Native Computing Foundation|CNCF]]
+* Maintained by the [[CNCF]]
 * Provided as [[PaaS]] or [[IaaS]] by cloud service providers
 
 ## Key features
