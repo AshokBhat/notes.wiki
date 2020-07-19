@@ -1,14 +1,15 @@
 ## About
 - GNU General Public License (GPL)
-- Widely-used free software license 
 - Prominent software - [[Linux kernel]] and the [[GNU toolchain]]
 - Originally written by Richard Stallman
 - [[Copyleft]] license
 
 ### Common versions
-* GPLv2 - [[Linux kernel]], [[Valgrind]], [[QEMU]]
-* GPLv3 - GIMP - Not so popular, as it is considered very strict as compared to GPLv2
-* LGPL  - VLC, 7-zip - Primarily for libraries
+|Version|Products| Notes|
+|-|-|-|
+|GPLv2 | [[Linux kernel]], [[Valgrind]], [[QEMU]]||
+| GPLv3 | GIMP | Not so popular, as it is considered very strict as compared to GPLv2|
+| LGPL  | VLC, 7-zip | Primarily for libraries|
 
 ### LGPL
 * Primarily used for software libraries
