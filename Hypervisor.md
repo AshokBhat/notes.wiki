@@ -4,7 +4,7 @@
 
 ## Terminologies
 * Host machine - Runs hypervisor
-* Guest machine - Virtual machine that runs on hypervisor
+* Guest machine - Virtual machine that runs on a hypervisor
 
 ## Variants
 ### Type-1, native or bare-metal hypervisors
