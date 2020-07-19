@@ -4,5 +4,5 @@
 
 ## See also  
 * [[VMware]]
-* [[Hyper-V]] - a competitor of VMware ESX from [[Microsoft]]
+* [[Hyper-V]] - [[Microsoft]] hypervisor
 * [[Xen]] - an open-source hypervisor platform
