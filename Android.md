@@ -2,6 +2,15 @@
 * [[Linux kernel]] based mobile operating system
 * Developer : [[Google]]
 
+## Future versions
+| Code name |  Version numbers |Initial release date |   API level|
+|-|-|-|-|
+| Android R ||2020*||
+| Android S ||2021*||
+| Android T ||2022*||
+
+*Expected
+
 ## Versions
 | Code name |  Version numbers |Initial release date |   API level|
 |-|-|-|-|
@@ -22,11 +31,6 @@
 | Oreo | 8.0 – 8.1 | August 21, 2017 | 26 – 27 | 
 | Pie | 9 | August 6, 2018 | 28 | 
 | Android 10 (Q) | 10 | September 3, 2019 | 29 | 
-| Android R ||2020*||
-| Android S ||2021*||
-| Android T ||2022*||
-
-*Expected
 ## LLVM toolchains
 |Android|Release|LLVM top-of-trunk| LLVM top-of-trunk commit date|
 |-|-|-|-|
