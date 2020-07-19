@@ -4,7 +4,8 @@
 * Does not replace the default system tools
 
 ## Components
-* [[GCC]], [[GDB]]
+* [[gcc]]
+* [[gdb]]
 * [[binutils]]
 * SystemTap
 * [[Valgrind]]
