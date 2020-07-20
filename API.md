@@ -1,5 +1,5 @@
 ## About
-* Application programming interface
+* **A**pplication **P**rogramming **I**nterface (**API**)
 
 ## See also
 * [[ABI]]
