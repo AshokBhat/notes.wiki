@@ -4,7 +4,7 @@
 * Format: 1 bit sign, 8 bit exponent, 7 bit mantissa
 * Better suited for deep learning than [[FP16]]
 ## Support 
-* By [[Intel]], [[Arm]], [[NVIDIA]] and [[Google]] [[TPU]]
+* By [[Intel]], [[Arm]], [[NVIDIA]] and [[Google]] TPU
 
 ## See Also 
 * [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
