@@ -1,8 +1,4 @@
 ## About
-## Description
-* TBD
-## FAQ
-- **Q1**?
-  - A1
+* Continous Integration
 ## See also
-* [[Template]] 
+* [[drone.io]] | [[Travis]] | [[Jenkins]]
