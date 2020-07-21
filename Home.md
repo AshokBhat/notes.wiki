@@ -44,5 +44,5 @@
 * [[Container]]s: [[Docker]] | [[Kubernetes]] | [[KVM]]
 
 ### AWS
-* [[AWS SageMaker]] | [[AWS Lambda]] | [[AWS EC2]] | [[AWS Elastic Inference]]
+* [[AWS SageMaker]] | [[AWS Lambda]] | [[Amazon EC2]] | [[AWS Elastic Inference]]
 * [[AWS Graviton]] | [[AWS Inferentia]]
