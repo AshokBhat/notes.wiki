@@ -10,6 +10,7 @@
 |Cooper Lake SP| 14nm++ | H1, 2020 | 18-28|Xeon series <br> 4-8 sockets <br> + VNNI, + [[bfloat16]] |
 |Ice Lake SP | 10nm+| H2, 2020? | |Xeon series <br> 1-2 sockets|
 |Sapphire Rapids |10nm++ | 2021? ||Xeon series |
+|? |7nm | Early 2023? ||Xeon series |
 
 ## Microarchitecture roadmap
 ![intel-xeon-roadmap](https://images.anandtech.com/doci/14314/intel-xeon-roadmap_575px.png)
