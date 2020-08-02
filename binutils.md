@@ -4,7 +4,7 @@
 ## Releases
 |Version|Date|
 |-|-|
-| binutils-2.35    | 2020-07 (Expected)|
+| binutils-2.35    | 2020-07-24|
 | binutils-2.34    | 2020-02-01|
 | binutils-2.33.1  | 2019-10-12| 
 | binutils-2.32    | 2019-02-02| 
