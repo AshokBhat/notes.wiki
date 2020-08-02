@@ -32,14 +32,7 @@
 * [[ARMv6 M]]
 * [[ARMv7 M]] | [[ARMv7 R]]
 * [[ARMv7E M]]
-* [[ARMv8 M]] | [[ARMv8 R]]
-* [[ARMv8.0 A]]
-* [[ARMv8.1 A]] | [[ARMv8.1 M]]
-* [[ARMv8.2 A]]
-* [[ARMv8.3 A]]
-* [[ARMv8.4 A]]
-* [[ARMv8.5 A]]
-* [[ARMv8.6 A]]
+* [[ARMv8 M]] | [[ARMv8 R]] | [[ARMv8.0 A]] | [[ARMv8.1 A]] | [[ARMv8.1 M]] | [[ARMv8.2 A]] | [[ARMv8.3 A]] | [[ARMv8.4 A]] | [[ARMv8.5 A]] | [[ARMv8.6 A]]
 * [[ATLAS]]
 * [[AWS]] | [[AWS Elastic Inference]] | [[AWS Graviton]] | [[AWS Inferentia]] | [[AWS IoT Greengrass]] | [[AWS Lambda]] | [[AWS SageMaker]]
 
@@ -60,12 +53,7 @@
 
 
 ## C
-* [[C]]
-* [[C++]]
-* [[C++11]]
-* [[C++14]]
-* [[C++17]]
-* [[C++20]]
+* [[C]] | [[C++]] | [[C++11]] | [[C++14]] | [[C++17]] | [[C++20]]
 * [[Caffe]]
 * [[Canonical]]
 * [[CentOS]]
@@ -138,8 +126,7 @@
 
 
 ## H
-* [[h.264]]
-* [[h.265]]
+* [[h.264]] | [[h.265]]
 * [[Habana Labs]]
 * [[Halide]]
 * [[Home]]
@@ -182,8 +169,7 @@
 
 ## L
 * [[LAPACK]]
-* [[libc]]
-* [[libc++]]
+* [[libc]] | [[libc++]]
 * [[libgcc]]
 * [[libm]]
 * [[libmvec]]
