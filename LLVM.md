@@ -26,8 +26,8 @@
 * Roughly every 6 months
 * Release manager - Hans Wennborg (Google)
 ### Timelines
-| RC | 11 (Sep 20)|| 10 (Mar 20)|9 (Sep 19)|8 (Mar 19) | 7 (Sep 18)|
-|-|-|-|-|-|
+| RC | 11 (Sep 20)| 10 (Mar 20)|9 (Sep 19)|8 (Mar 19) | 7 (Sep 18)|
+|-|-|-|-|-|-|
 |RC1| 28 Jul|30 Jan|29 Jul|30 Jan|03 Aug|
 |RC2| 20 Aug|13 Feb|14 Aug|07 Feb|22 Aug|
 |RC3| 22 Sep|04 Mar|30 Aug|27 Feb|10 Sep|
