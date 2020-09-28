@@ -16,7 +16,7 @@
 
 ## References
 * https://www.nextplatform.com/2020/02/11/throwing-down-the-gauntlet-to-cpu-incumbents
-
+* https://www.anandtech.com/show/16108/nuvia-completes-series-b-funding-round-240m
 
 
 
