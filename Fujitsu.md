@@ -16,6 +16,31 @@
 Sources
 * https://www.sandia.gov/news/publications/labnews/articles/2020/05-22/Fujitsu.html
 * https://www.fujitsu.com/global/about/resources/news/press-releases/2020/0923-01.html
+## Software
+### Fujitsu MPI
+* Supports FX1000 and FX700
+### Fujitsu SSL2 
+* BLAS (with some routines supporting FP16)
+* LAPACK
+ > CASTEP also requires high-performance BLAS/LAPACK numerical libraries. We used the Fujitsu SSL2 libraries to provide these functions on the A64FX, MKL on the Intel based systems, and the Arm Performance Libraries (Armpl) on the ThunderX2 system
+
+> The Fujitsu maths libraries (SSL2) have been shown to be easy replacements for the Intel MKL and Arm performance libraries for some of the
+applications we have considered in this paper, but not for all requirements we encountered (i.e. FFTW for CASTEP). Therefore, some further work on optimised libraries for the A64FX system would be beneficial.
+
+### Fujitsu Compiler
+* Two compilers: a cross compiler that runs on the PRIMERGY, and the native compiler that runs on the PRIMEHPC FX1000.
+* C/C++ compiler - C11, C++14, and partial C++17 support. Can run in clang mode, compatible with Clang/LLVM. 
+* Fortran Compiler - Supports Fortran 2018
+* OpenMP - 4.5 and partial 5.0 support
+
+### FFTW
+> CASTEP requires a high-performance FFT library to function. This is usually provided by FFTW3 or Intel MKL. Fujitsu kindly provided their early development version of FFTW3 for the A64FX platform
+
+### Profile and debugger
+* Provides profiler and debugger
+
+Source
+* https://arxiv.org/pdf/2009.11806.pdf - EPCC paper
 
 ## Systems
 ### HPE Apollo 80 System
