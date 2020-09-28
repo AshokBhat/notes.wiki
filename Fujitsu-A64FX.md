@@ -1,7 +1,7 @@
 ## About
 * Processor from Fujitsu.
 
-### A64FX deployments
+## A64FX deployments
 |Organization|Timeline|Vendor|Nodes|Flops| Memory|Notes|
 |-|-|-|-|-|-|-|
 |LRZ|| HPE Cray CS500|-|-|-|-|
@@ -16,7 +16,9 @@
 Sources
 * https://www.sandia.gov/news/publications/labnews/articles/2020/05-22/Fujitsu.html
 * https://www.fujitsu.com/global/about/resources/news/press-releases/2020/0923-01.html
-### Software
+
+
+## Software
 #### Fujitsu MPI
 * Supports FX1000 and FX700
 #### Fujitsu SSL2 
@@ -42,8 +44,8 @@ applications we have considered in this paper, but not for all requirements we e
 Source
 * https://arxiv.org/pdf/2009.11806.pdf - EPCC paper
 
-### Systems
-#### HPE Apollo 80 System
+## Systems
+### HPE Apollo 80 System
 * Chassis - 2U Configure-to-order Chassis with Rack Mount Rail Kit
 * Server tray options
   * 1U 2-node Blade A64FX 1.8GHz 48-core 32GB HBM M.2 Configure-to-order Server
@@ -57,7 +59,7 @@ Source
   * Rogue Wave Software® TotalView®
   * Mellanox HPC-X
 
-#### FX1000 vs FX700
+### FX1000 vs FX700
 ![](https://6lli539m39y3hpkelqsm3c2fg-wpengine.netdna-ssl.com/wp-content/uploads/2020/02/20191112-Fujitsu-A64FX-FX1000-FX700.jpg)
 
 ## See also
