@@ -10,7 +10,7 @@
 |Canon |2020|Fujitsu| 192 FX1000| 648 TFLOPS | 6 TB||
 |Sandia National Labs |Spring, 2020|Penguin Computer Inc.|Fujitsu PRIMEHPC FX700 |  | ||
 |LANL                 |2020| HPE |HPE Apollo 80 |  | ||
-|Uni of Bristol, Isambard 2 | Late 2020|Cray/HPE|336 nodes? |  | ||
+|Uni of Bristol, Isambard 2 | Late 2020|Cray/HPE|72 nodes |  | ||
 
 
 Sources
