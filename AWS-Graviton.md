@@ -33,7 +33,7 @@
 * t4g - For burstable general-purpose workloads
 
 #### Free trial
-* Until Dec 31st 2020, all new and existing AWS customers can try the t4g.micro instances free for up to 750 hours per month. 
+* Until Dec 31st 2020, all new and existing AWS customers can try the t4g.micro (2 core) instances free for up to 750 hours per month. 
 * During the free-trial period, customers who run a t4g.micro instance will automatically get 750 free hours per month deducted from their monthly bill through Dec 2020
 
 ### Graviton2 - SPEC CPU 2017 
