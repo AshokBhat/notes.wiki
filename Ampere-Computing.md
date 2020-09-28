@@ -1,6 +1,7 @@
 ## About
 * Fabless semiconductor company 
 * Designs ARM-based server SoC
+* Potential deployments - Oracle, Microsoft
 
 ## Products
 |SoC name | Altra | Altra Max | Future|
@@ -27,8 +28,10 @@
 * [80-Core N1 Next-Gen Ampere, ‘QuickSilver’: The Anti-Graviton2][2]
 * [Ampere Altra™ - Industry’s First 80-Core Server Processor Unveiled][3]
 * [Ampere Altra Max processors with 128 cores announced][4]
+* [Ampere starts shipping 80-core server CPU, Microsoft samples Arm chip][5]
 
 [1]:https://www.datacenterknowledge.com/hardware/ampere-gears-launch-7nm-80-core-arm-chip-cloud-data-centers
 [2]:https://www.anandtech.com/show/15253/80core-n1-nextgen-ampere-quicksilver-the-antigraviton2
 [3]:https://amperecomputing.com/ampere-altra-industrys-first-80-core-server-processor-unveiled/
 [4]:https://hexus.net/tech/news/cpu/143683-ampere-altra-max-processors-128-cores-announced/
+[5]:https://www.datacenterdynamics.com/en/news/ampere-starts-shipping-80-core-server-cpu-microsoft-samples-arm-chip/
