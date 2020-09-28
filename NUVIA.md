@@ -1,7 +1,7 @@
 ## About
 * Founded in 2019 by former [[Apple]] & [[Google]] chip architects
 * $53M Series A funding from Dell Technologies Capital and others.
-* SoC for hyperscalers
+* $240M Series B funding in Sep 2020 from many including Fidelity, Blackrock, Temasek...
 
 ## Founders
 * John Bruno, Manu Gulati and Gerard Williams III 
