@@ -2,6 +2,7 @@
 ### Major Releases
 |Version|Date|
 |-|-|
+| 11.0.0 | Oct 2020 ?|
 | 10.0.0 | 24 Mar 2020 |
 | 9.0.0  | 19 Sep 2019 |
 | 8.0.0  | 20 Mar 2019 |
