@@ -5,7 +5,7 @@
 |Release |Release date|Notes|
 |-|-|-|
 | GDB 11.1?  | 2021?|  |
-| GDB 10.1  | Expected in Oct 20?| Slipped from original July |
+| GDB 10.1  | Expected in Oct 20?| Slipped from original July 2020|
 | GDB 9.2   | May 23rd, 2020| Minor corrective release |
 | GDB 9.1   | Feb 08th, 2020| Pointer Auth support / Bfloat16 |
 | GDB 8.3.1 | Sep 20th, 2019| |
