@@ -1,5 +1,5 @@
 ## About
-* Processor from Fujitsu.
+* Arm-based SoC from [[Fujitsu]]
 
 ## A64FX deployments
 |Organization|Timeline|Vendor|Nodes|Flops| Memory|Notes|
