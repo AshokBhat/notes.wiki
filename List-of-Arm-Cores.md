@@ -57,5 +57,5 @@
 |   Cortex-R7   |   2011    |   [[ARMv7-R]] |
 |   Cortex-R8   |   2016    |   [[ARMv7-R]] |
 |   Cortex-R52  |   2016    |   [[ARMv8-R]] |
-|   Cortex-R82  |   2020    |   [[ARMv8-R]] |
+|   Cortex-R82  |   2020    |   [[ARMv8-R]] AArch64 |
 
