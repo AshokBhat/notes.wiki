@@ -1,13 +1,14 @@
 ## List of Arm Cores
 ### Server cores
-| Vendor      | Core            | Released |  Architecture | SoCs|
+| Vendor      | Core            | Released |  Architecture | Comments|
 | ------      | ------          | -------- | --------------|-----|
 | [[Arm]]     | [[Neoverse-N1]] | 2019     | [[ARMv8.2-A]] |[[AWS Graviton]], Ampere Altra|
-| [[Arm]]     | Zeus            | ?        |  ?            ||
-| [[Arm]]     | Poseidon        | ?        |  ?            |
+| [[Arm]]     | Neoverse-V1     | 2020     | [[ARMv8.4-A]] | SVE 2x256, BF16, up-to 96 cores|
+| [[Arm]]     | Neoverse-N2     | 2021     |  ?            | SVE 2x128, BF16, up-to 128 cores|
+| [[Arm]]     | Poseidon        | 2022+?   |  ?            ||
 | [[Marvell]] | ThunderX        | 2014     | [[ARMv8.1-A]] ||
 | [[Marvell]] | ThunderX2       | 2018     | [[ARMv8.1-A]] ||
-| [[Marvell]] | ThunderX3       | 2020     | [[ARMv8.3-A]] ||
+| [[Marvell]] | ThunderX3       | 2020?    | [[ARMv8.3-A]] ||
 | [[Marvell]] | ThunderX4       | ?        | ?             ||
 | [[Fujitsu]] | A64fx           | 2019     | [[ARMv8.2-A]] ||
 | [[Huawei]]  | KunPeng 920     | 2019     | [[ARMv8.2-A]] || 
