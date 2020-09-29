@@ -9,7 +9,7 @@
 * Long-term support (LTS) releases every two years
 
 ## Releases
-* Latest: 20.10 
+* Latest: 20.04
 * LTS: 20.04 LTS
 ### LTS Release history
 #### 20.04 LTS
