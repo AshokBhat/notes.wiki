@@ -2,6 +2,23 @@
 * Most popular [[container]] software
 * Service has both free and premium tiers
 * Started in 2013 and is developed by [[Docker Inc]]
+## Dockerfile instructions
+|Instruction|Description|
+|-|-|
+|ARG|Define variables|
+|FROM| Specify base image for building a new image|
+|LABEL| Add metadata to an image, such as description, version, author...|
+|RUN| Command to execute during build process <br> Each RUN instruction creates a new layer on top of the current image|
+|ADD| Copy files and directories |
+|COPY| Similar to ADD, only a local file or directory|
+|ENV| Define an environment variable.
+|CMD| Specify a command that will be executed when you run a container <br> You can use only one CMD instruction in your Dockerfile|
+|ENTRYPOINT| Defines what command will be executed when running a container|
+|WORKDIR| Sets the current working directory for the RUN, CMD, ENTRYPOINT, COPY, and ADD instructions|
+|USER| Set the username or UID to use when running any following RUN, CMD, ENTRYPOINT, COPY, and ADD instructions|
+|VOLUME| Mount a host machine directory to the container|
+|EXPOSE| Specify the port on which the container listens at runtime|
+
 ### How docker works
 ![How docker works](https://docs.docker.com/engine/images/architecture.svg)
 ### Terminologies
