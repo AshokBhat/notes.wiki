@@ -9,8 +9,23 @@
 * Long-term support (LTS) releases every two years
 
 ## Releases
-* Latest: 19.10 ("Eoan Ermine")
-* LTS: 18.04 LTS ("Bionic Beaver")
+* Latest: 20.10 
+* LTS: 20.04 LTS
+### LTS Release history
+#### 20.04 LTS
+|Version|Code name|Release|End of Standard Support|End of Life| GCC|
+|-|-|-|-|-|-|
+|Ubuntu 20.04.1 LTS|Focal Fossa  |Aug 06, 20|Apr 2025|TBA| GCC 9.3|
+|Ubuntu 20.04   LTS|Focal Fossa  |Apr 23, 20|Apr 2025|TBA| GCC 9.3|
+#### 18.04 LTS
+|Version|Code name|Release|End of Standard Support|End of Life|
+|-|-|-|-|-|
+|Ubuntu 18.04.5 LTS|Bionic Beaver|Aug 13, 20|Apr 2023|Apr 2028|
+|Ubuntu 18.04.4 LTS|Bionic Beaver|Feb 12, 20|Apr 2023|Apr 2028|
+|Ubuntu 18.04.3 LTS|Bionic Beaver|Aug 08, 19|Apr 2023|Apr 2028|
+|Ubuntu 18.04.2 LTS|Bionic Beaver|Feb 15, 19|Apr 2023|Apr 2028|
+|Ubuntu 18.04.1 LTS|Bionic Beaver|Jul 26, 18|Apr 2023|Apr 2028| 
+|Ubuntu 18.04   LTS|Bionic Beaver|Apr 26, 18|Apr 2023|Apr 2028| 
 
 ## Support status
 ![Release support](https://assets.ubuntu.com/v1/ac31b45e-release-chart-desktop-big.png)
