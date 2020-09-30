@@ -2,6 +2,15 @@
 * Most popular [[container]] software
 * Service has both free and premium tiers
 * Started in 2013 and is developed by [[Docker Inc]]
+## Common docker commands
+|Use-case|Command|
+|-|-|
+|Build image|`docker build - < Dockerfile` |
+|Pull image| `docker pull ...`|
+|Run a command in a new container|`docker run [OPTIONS] IMAGE [COMMAND] [ARG...]`|
+|List images |`docker images [OPTIONS] [REPOSITORY[:TAG]]`|
+|List containers| `docker container ls`|
+|Remove all stopped containers | `docker container prune [OPTIONS]`|
 ## Dockerfile instructions
 |Instruction|Description|
 |-|-|
@@ -14,8 +23,8 @@
 |ENV| Define an environment variable.
 |CMD| Specify a command that will be executed when you run a container <br> You can use only one CMD instruction in your Dockerfile|
 |ENTRYPOINT| Defines what command will be executed when running a container|
-|WORKDIR| Sets the current working directory for the RUN, CMD, ENTRYPOINT, COPY, and ADD instructions|
-|USER| Set the username or UID to use when running any following RUN, CMD, ENTRYPOINT, COPY, and ADD instructions|
+|WORKDIR| Sets the current working directory <br> for the RUN, CMD, ENTRYPOINT, COPY, and ADD instructions|
+|USER| Set the username or UID to use <br> for the RUN, CMD, ENTRYPOINT, COPY, and ADD instructions|
 |VOLUME| Mount a host machine directory to the container|
 |EXPOSE| Specify the port on which the container listens at runtime|
 
