@@ -1,11 +1,10 @@
 ## About
 ## Hardware CPUs
-* Snapdragon 7c Compute Platform - 
+* Snapdragon 7c Compute Platform
 * Snapdragon 8c Compute Platform 
 * Snapdragon 8cx Gen 2 5G Compute Platform
-
-Source: https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems-on-chip#Snapdragon_Compute_Platforms_for_Windows_10_PCs
-
+#### Sources
+1. https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems-on-chip#Snapdragon_Compute_Platforms_for_Windows_10_PCs
 
 ## Software timeline
 * 2020-July: Native LLVM clang on WoA blog by Arm
