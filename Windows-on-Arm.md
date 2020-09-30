@@ -2,6 +2,7 @@
 ## Hardware CPUs
 * Snapdragon 7c Compute Platform
 * Snapdragon 8c Compute Platform 
+* Snapdragon 8cx Compute Platform
 * Snapdragon 8cx Gen 2 5G Compute Platform
 #### Sources
 1. https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems-on-chip#Snapdragon_Compute_Platforms_for_Windows_10_PCs
