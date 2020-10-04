@@ -32,7 +32,7 @@
 |RC2| 20 Aug|13 Feb|14 Aug|07 Feb|22 Aug|
 |RC3| 22 Sep|04 Mar|30 Aug|27 Feb|10 Sep|
 |RC4| 28 Sep|13 Mar|10 Sep|08 Mar|    NA|
-|RC5|       |19 Mar|13 Sep|12 Mar|    NA|
+|RC5| 30 Sep|19 Mar|13 Sep|12 Mar|    NA|
 |RC6|       |23 Mar|17 Sep|    NA|    NA|
 |Rel|       |24 Mar|19 Sep|20 Mar|19 Sep|
 
