@@ -16,8 +16,6 @@
 | FEAT_SPEv1p2     | Armv8.7 SPE
 | FEAT_WFxT        | WFE and WFI instructions with timeout
 | FEAT_XS          | XS attribute
-| FEAT_BRBE        | Branch Record Buffer Extensions
-| FEAT_CSRE        | Call Stack Recorder Extensions
 
 ## See also
 * [[ARMv8.0-A]] | [[ARMv8.1-A]] | [[ARMv8.2-A]] | [[ARMv8.3-A]] | [[ARMv8.4-A]] | [[ARMv8.5-A]] | [[ARMv8.6-A]] | [[ARMv8.7-A]]
