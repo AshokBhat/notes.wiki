@@ -30,7 +30,8 @@
 |   [[Arm]] |   [[Cortex-A77]]  |   2019    |   [[ARMv8.2-A]]   |Big core, Deimos|
 |   [[Arm]] |   [[Cortex-A78]]  |   2020    |   [[ARMv8.2-A]]   |Big core, Hercules|
 |   [[Arm]] |   Cortex-X1   |   2020    |   [[ARMv8.2-A]]   |Big core, Hera|
-|   [[Arm]] |   Matterhorn  |   ?   |  ?    |Big core|
+|   [[Arm]] |   Matterhorn  |   2021?   |  ?    |Big core|
+|   [[Arm]] |   Makalu      |   2022?   |  ?    |Big core, 64-bit only|
 |   [[Nvidia]]  |   Denver  |   2014    |   [[ARMv8.0-A]] ||
 |   [[Nvidia]]  |   Denver 2|   2016    |   [[ARMv8.0-A]] ||
 |   [[Nvidia]]  |   Carmel  |   2018    |   [[ARMv8.2-A]]   ||
