@@ -33,8 +33,8 @@
 |RC3| 22 Sep|04 Mar|30 Aug|27 Feb|10 Sep|
 |RC4| 28 Sep|13 Mar|10 Sep|08 Mar|    NA|
 |RC5| 30 Sep|19 Mar|13 Sep|12 Mar|    NA|
-|RC6|       |23 Mar|17 Sep|    NA|    NA|
-|Rel|       |24 Mar|19 Sep|20 Mar|19 Sep|
+|RC6| 07 Oct|23 Mar|17 Sep|    NA|    NA|
+|Rel| 12 Oct|24 Mar|19 Sep|20 Mar|19 Sep|
 
 ## Dot releases
 * Stable release manager (X.n): Tom Stellard (Red Hat)
