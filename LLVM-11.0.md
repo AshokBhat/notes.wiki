@@ -51,5 +51,11 @@ Assembly support for the following extensions:
 * Added support for assembly for the optional Custom Datapath Extension (CDE) for Arm M-profile targets.
 * Implemented C-language intrinsics <arm_cde.h> for the CDE instruction set.
 
+## CMSE support
+* CMSE is an extension to the C language that can be implemented by tool vendors to provide toolchain support for Secure executable files that are written in the C language. Non-secure executable files do not require any additional toolchain support.
+* The <arm_cmse.h> header must be included before using CMSE support, except for using the __ARM_FEATURE_CMSE macro.
+* Bits 0 and 1 of feature macro __ARM_FEATURE_CMSE are set if CMSE support for Secure executable files is available.
+* Availability of CMSE implies availability of the TT instruction.
+* A compiler might provide a switch to enable support for creating CMSE Secure executable files. ARM recommends such a switch to be named -mcmse
 
 
