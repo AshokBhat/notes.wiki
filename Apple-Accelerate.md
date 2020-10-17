@@ -2,11 +2,16 @@
 * Apple's acceleration library
 
 ### Features
-* BNNS -  ML functions - For both training and inference.
-* vImage -  Image-processing functions - Core Graphics and Core Video interoperation, format conversion, and image manipulation.
-* vDSP - Digital signal processing functions - 1D/2D FFT, biquadratic filtering, vector and matrix arithmetic, convolution, and type conversion.
-* vForce - Math routines - Functions for performing arithmetic and transcendental functions on vectors.
-* Sparse Solvers, BLAS, and LAPACK - Libraries for performing linear algebra on sparse and dense matrices.
+|Library| Area | Details|
+|-|-|-|
+|BNNS|ML|Training and inference|
+|vForce| Math functions | for vectors of any length|
+|vFP| Math functions | for 128-bit vectors|
+|vecLib| BLAS | cblas.h and vblas.h|
+|vecLib| LAPACK | clapack.h|
+|vDSP| DSP functions | FFT, convolution, ...|
+||Sparse solvers||
+|vImage| Image-processing ||
 
 ### Availablity
 * iOS 4.0+
