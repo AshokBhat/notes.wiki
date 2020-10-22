@@ -1,7 +1,7 @@
 ## About 
 * **M**ulti-**L**evel **I**ntermediate **R**epresentation
 * An intermediate representation (IR) system 
-* Between a language (like C) or library (like [[TensorFlow]]) and the compiler backend (like LLVM)
+* Between a language (like C) or library (like [[TensorFlow]]) and the compiler backend (like [[LLVM]])
 * Allows code reuse between compiler stack of different languages
 * Can be used for any language in general.
 
@@ -20,3 +20,4 @@ Source: iq.opengenus.org
 ### See Also
 * [[TensorFlow Runtime | TFRT]]
 * [[TVM]]
+* [[LLVM]]

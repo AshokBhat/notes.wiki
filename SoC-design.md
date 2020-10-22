@@ -1,8 +1,8 @@
-## About
-* SoC design has many phases
-
+## SoC design phases
 ### Implementation
-In the implementation phase the design itself is created using the micro-architectural specification as the starting point. This involves low-level definition and partitioning, writing code, entering schematics and verification. This phase ends with a design reaching [[tape-out]].
+* Design itself is created using the micro-architectural specification as the starting point. 
+* Involves low-level definition and partitioning, writing code, entering schematics and verification. 
+* Ends with a design reaching [[tape-out]].
 
 ### Bring up
 After a design is created, taped-out and manufactured, actual hardware, 'first silicon', is received which is taken into the lab where it goes through bringup. 

@@ -1,5 +1,5 @@
 ## About
-* Hardware-assisted Address Sanitizer (or HWASAN)
+* Hardware-assisted [[Address Sanitizer]] (or [[HWASAN]])
 * Similar to Address Sanitizer, but based on partial hardware assistance. 
 
 ## See also  

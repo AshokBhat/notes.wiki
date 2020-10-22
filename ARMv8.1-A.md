@@ -1,7 +1,7 @@
 ## About
 * Key features - ARMv8.1-LSE (atomics)
 ## Arm Architecture
-[[ARMv8.0-A]] | [[ARMv8.1-A]] | [[ARMv8.2-A]] | [[ARMv8.3-A]] | [[ARMv8.4-A]] | [[ARMv8.5-A]] | [[ARMv8.6-A]]
+* [[ARMv8.0-A]] | [[ARMv8.1-A]] | [[ARMv8.2-A]] | [[ARMv8.3-A]] | [[ARMv8.4-A]] | [[ARMv8.5-A]] | [[ARMv8.6-A]] | [[ARMv8.7-A]]
 ## See also
 ## Timeline
 In December 2014, ARMv8.1-A an update with "incremental benefits over v8.0", was announced. 
@@ -49,3 +49,4 @@ Enhancements for the exception model and memory translation system included the 
 ### Virtualization Host Extensions (VHE)
 * These enhancements improve the performance of Type 2 hypervisors by reducing the software overhead associated when transitioning between the Host and Guest operating systems. 
 * The extensions allow the Host OS to execute at EL2, as opposed to EL1, without substantial modification.
+

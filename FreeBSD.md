@@ -1,6 +1,6 @@
 ## About
 * Most popular open-source free [[BSD]] operating system
-* Codebase also used in operating systems such as Apple's Darwin 
+* Codebase is also used in operating systems such as Apple's Darwin 
 ### FreeBSD vs Linux
 |Area|FreeBSD|Linux|
 |-|-|-|
