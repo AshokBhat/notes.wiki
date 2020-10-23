@@ -34,7 +34,7 @@ See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatib
 |Date|May 21  | Oct 20  | Feb 21     | ?       |
 |Last release|-|-|-|-|
 |Version|GCC 10.1| GDB 9.1 | glibc 2.32 | binutils 2.35|
-|Date|May 20  | Feb 20  | Aug 20     | Jul 20       |
+|Date   |May 20  | Feb 20  | Aug 20     | Jul 20       |
 
 ## See also
 * [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]] | [[libstdc++]]

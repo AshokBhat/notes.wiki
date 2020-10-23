@@ -7,7 +7,7 @@
 ### Common versions
 |Version|Products| Notes|
 |-|-|-|
-|GPLv2 | [[Linux kernel]], [[Valgrind]], [[QEMU]]||
+| GPLv2 | [[Linux kernel]], [[Valgrind]], [[QEMU]]||
 | GPLv3 | GIMP | Not so popular <br> Considered very strict as compared to GPLv2|
 | LGPL  | VLC, 7-zip | Primarily for libraries|
 

@@ -8,6 +8,7 @@
 |10.13  |High Sierra| September 25, 2017 |
 |10.14  |Mojave|September 24, 2018  |
 |10.15  |Catalina| October 7, 2019 |
+|11.0   |Big Sur| 2020? |
 
 
 ## Notarization of apps

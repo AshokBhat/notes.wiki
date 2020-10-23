@@ -5,7 +5,6 @@
 * Built to run on top of the [[ROCm]] software stack!
 
 ### Contents of 1.0
-
 * Deep Convolution Solvers  optimized for both forward and backward propagation
 * Optimized Convolutions including [[Winograd]] and FFT transformations
 * Optimized [[GEMM]]’s for Deep Learning
