@@ -1,6 +1,6 @@
 ## InfiniBand (IB) 
 * Computer networking communications standard
-* Used in high-performance computing 
+* Used in HPC
 * Data interconnect both among and within computers
 
 ### Characterstics

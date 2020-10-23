@@ -1,5 +1,5 @@
 ## Xen 
-* Open source [[hypervisor]] platform                             
+* Open source [[hypervisor]] platform
 
 ## See also  
 * [[VMware-ESXi]] - Type-1 bare-metal hypervisor from [[VMWare]]

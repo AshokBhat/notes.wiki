@@ -4,7 +4,7 @@
 * Raised $60 million so far
 
 ## Product  
-
+* Tensor Streaming Processor
 
 ## See Also  
 * [[Habana Labs]]
