@@ -5,7 +5,6 @@
 ## Future versions
 | Code name |  Version numbers |Initial release date |   API level|
 |-|-|-|-|
-| Android R ||2020*||
 | Android S ||2021*||
 | Android T ||2022*||
 
@@ -30,12 +29,13 @@
 | Nougat | 7.0 – 7.1.2 | August 22, 2016 | 24 – 25 | 
 | Oreo | 8.0 – 8.1 | August 21, 2017 | 26 – 27 | 
 | Pie | 9 | August 6, 2018 | 28 | 
-| Android 10 (Q) | 10 | September 3, 2019 | 29 | 
+| Android 10 | 10 | September 3, 2019 | 29 | 
+| Android 11 | 11 | September 8, 2020 | 30 | 
 ## LLVM toolchains
 |Android|Release|LLVM top-of-trunk| LLVM top-of-trunk commit date|
 |-|-|-|-|
-|Android 10 (Q)| 2019| llvm-svn: 353983| Feb 13, 2019|
-|Android 11 (R)?| 2020?| llvm-svn: 383902| Feb 7, 2020 |
+|Android 10 | 2019| llvm-svn: 353983| Feb 13, 2019|
+|Android 11 | 2020| llvm-svn: 383902| Feb 7, 2020 |
 |Android 12 (S)?| 2021?| llvm-svn: ?| ? |
 |Android 13 (T)?| 2022?| llvm-svn: ?| ? |
 

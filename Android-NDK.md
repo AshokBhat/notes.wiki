@@ -41,15 +41,26 @@
 * Release (r21b) - Apr 20
 * Release (r21c) - May 20
 * Release (r21d) - June 20
+* Source: https://android-developers.googleblog.com/2019/10/introducing-ndk-r21-our-first-long-term.html
 
-### Upcoming release NDK r22 (Not LTS)
+### Upcoming release NDK r22 
+* [[LLVM]] - r399163b (the master branch as of 13 July 2020).
+* Branch - https://android.googlesource.com/platform/ndk/+log/refs/heads/ndk-release-r22
+
 |Release|Expected Release Date|
 |-|-|
-|Beta 1	|Q3 2020|
+|Beta 1	|Q4 2020|
 |RC 1	|TBD|
 |Release|TBD|
+
+### Mapping rev to LLVM hash
+* In llvm-tools repo
+	* python3 git_llvm_rev.py --llvm_dir <path to llvm git project> --rev r<revision>
+* In llvm repo
+   * git log <hash provided by git_llvm_rev.py script>
 
 ## See also
 * [[Android]]
 * [[Android Studio]]
 * https://android.googlesource.com/platform/ndk/+/master/docs/Roadmap.md
+
