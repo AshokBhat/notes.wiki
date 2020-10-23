@@ -18,7 +18,6 @@
 
 
 ## Usage in Apple devices
-Keep these rules in mind when looking for possible issues in your code:
 * Return addresses are signed 
     - with a key that’s unique per process, 
     - using a salt derived from the stack pointer.

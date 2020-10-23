@@ -3,6 +3,7 @@
 * 16-bit floating-point format
 * Format: 1 bit sign, 8 bit exponent, 7 bit mantissa
 * Better suited for deep learning than [[FP16]]
+
 ## Support 
 * By [[Intel]], [[Arm]], [[NVIDIA]] and [[Google]] TPU
 

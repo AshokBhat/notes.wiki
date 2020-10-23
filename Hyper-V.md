@@ -1,5 +1,5 @@
 ## Hyper-V 
-* Microsoft's [[hypervisor]] platform                             
+* Microsoft's [[hypervisor]] platform
 
 ## See also  
 * [[VMware-ESXi]] - Type-1 bare-metal hypervisor from [[VMWare]]

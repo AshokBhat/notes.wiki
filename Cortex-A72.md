@@ -1,5 +1,5 @@
 ## About
-* [[Arm]] core aimed at mobile/server segments
+* [[Arm]] core aimed at mobile and server segments
 * Launched in 2015
 
 ## Features
