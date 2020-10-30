@@ -46,6 +46,7 @@
 ### Upcoming release NDK r22 
 * [[LLVM]] - r399163b (the master branch as of 13 July 2020).
 * Branch - https://android.googlesource.com/platform/ndk/+log/refs/heads/ndk-release-r22
+* Details - https://github.com/android/ndk/wiki/Changelog-r22
 
 |Release|Expected Release Date|
 |-|-|
@@ -54,6 +55,8 @@
 |Release|TBD|
 
 ### Mapping rev to LLVM hash
+* LLVM version available in https://android.googlesource.com/platform/ndk/+/refs/heads/master/ndk/toolchains.py
+
 * In llvm-tools repo
 	* python3 git_llvm_rev.py --llvm_dir <path to llvm git project> --rev r<revision>
 * In llvm repo

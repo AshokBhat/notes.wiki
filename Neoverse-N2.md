@@ -5,15 +5,15 @@
 ## Features
 |Feature|Feature tag |GCC flag|LLVM flag|
 |-|-|-|-|
-|[[Armv8.5-A]]| |AARCH64_FL_FOR_ARCH8_5||
-|SVE|FEAT_SVE| AARCH64_FL_SVE| |
-|Random number generator|FEAT_RNG| AARCH64_FL_RNG ||
-|Memory tagging extension|FEAT_MTE| AARCH64_FL_MEMTAG||
-|FP16|FEAT_FP16| AARCH64_FL_F16| |
-|BF16 |FEAT_BF16| AARCH64_FL_BF16||
+|[[Armv8.5-A]]             | |AARCH64_FL_FOR_ARCH8_5||
+|SVE                       |FEAT_SVE| AARCH64_FL_SVE| |
+|Random number generator   |FEAT_RNG| AARCH64_FL_RNG ||
+|Memory tagging extension  |FEAT_MTE| AARCH64_FL_MEMTAG||
+|FP16                      |FEAT_FP16| AARCH64_FL_F16| |
+|BF16                      |FEAT_BF16| AARCH64_FL_BF16||
 |Int8 Matrix Multiplication|FEAT_I8MM|AARCH64_FL_I8MM ||
-|SVE2|FEAT_SVE2| AARCH64_FL_SVE2 || 
-|SVE2 Bit Permute|FEAT_SVE_BitPerm| AARCH64_FL_SVE2_BITPERM ||
+|SVE2                      |FEAT_SVE2| AARCH64_FL_SVE2 || 
+|SVE2 Bit Permute          |FEAT_SVE_BitPerm| AARCH64_FL_SVE2_BITPERM ||
 
 Sources: 
 1. GCC N2 patch - https://gcc.gnu.org/pipermail/gcc-patches/2020-September/554738.html

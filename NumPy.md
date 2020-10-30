@@ -10,6 +10,8 @@
 ## Versions
 |Version|Date|Notes|
 |-|-|-|
+|1.19.3| Oct,2020| Python 3.9 binaries|
+|1.19.2| Sep 10,2020| AArch64 fixes|
 |1.19.0| June 20,2020| AArch64 support|
 |1.19.0rc2 | Jun 1, 2020 | |
 |1.19.0rc1 | May 18, 2020| |

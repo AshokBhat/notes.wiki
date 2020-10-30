@@ -1,5 +1,6 @@
 ## About
-* Linear Algebra PACKage
+* [[Linear Algebra]] PACKage
+
 ## FAQs
 - Who is behind LAPACK?
   - Hosted at `netlib`
