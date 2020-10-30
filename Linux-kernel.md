@@ -11,8 +11,8 @@
 ### LTS releases
 |Version|Date|Latest version|Projected EOL| SLTS|
 |-|-|-|-|-|
-|5.4 | 2019-11-24 |5.4.13  | Dec 2021|:x:|
-|4.19| 2018-10-22 |4.19.97 | Dec 2020|:heavy_check_mark:|
+|5.4 | 2019-11-24 |5.4.13  | Dec 2025|:x:|
+|4.19| 2018-10-22 |4.19.97 | Dec 2024|:heavy_check_mark:|
 |4.14| 2017-11-12 |4.14.166| Jan 2024|:x:|
 |4.9 | 2016-12-11 |4.9.210 | Jan 2023|:x:|
 |4.4 | 2016-01-10 |4.4.210 | Feb 2022|:heavy_check_mark:|
