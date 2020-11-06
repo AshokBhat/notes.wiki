@@ -9,28 +9,18 @@
 * [[Tesla|NVidia Tesla]], GPGPU for high-end image generation applications in professional and scientific fields
 * [[DGX|Nvidia DGX]] - Nvidia produced servers and workstations - GPGPU to accelerate deep learning applications
 
-### Revenue per segment
-Nov 2019 - Quarterly update
-
-|Segment | Revenue | Trend (yoy)|
-|-|-|-|
-|Overall|$2.56 billion|-8%|
-|Gaming|$1.66 billion|-6%|
-|Data center|$726 million|-8%|
-|Professional Visualisation Segment |$324 million|+6%|
-|Automotive|$162 million||
-
 ### Development boards
 * [[Nvidia Jetson]] - For embedded segments
 
 ### GPU Microarchitectures
 | Micro-architecture | Released | Segment|
 |-|-|-|
-|[[Maxwell (microarchitecture)]] | Apr 2014 | General purpose|
-|[[Pascal (microarchitecture)]] | Apr 2016 | For consumer|
-|[[Volta (microarchitecture)]] | Dec 2017 | For servers and datacenters|
-|[[Turing (microarchitecture)]] | Sep 2018 | General purpose|
-|[[Ampere (microarchitecture)]] | 2020?| |
+|Maxwell | 2014 | General purpose|
+|Pascal  | 2016 | For consumer|
+|Volta   | 2017 | For servers and datacenters|
+|Turing  | 2018 | General purpose|
+|Ampere  | 2020 | All |
+|Hopper  | ?    ||
 
 ### CPU Microarchitectures
 |CPU|Architecture|Launched| Process |
