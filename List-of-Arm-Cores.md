@@ -29,6 +29,7 @@
 |   [[Arm]] |   [[Cortex-A76]]  |   2018    |   [[ARMv8.2-A]]   |Big core, Enyo|
 |   [[Arm]] |   [[Cortex-A77]]  |   2019    |   [[ARMv8.2-A]]   |Big core, Deimos|
 |   [[Arm]] |   [[Cortex-A78]]  |   2020    |   [[ARMv8.2-A]]   |Big core, Hercules|
+|   [[Arm]] |   Cortex-A78C |   2020    |   [[ARMv8.2-A]]   |Big core|
 |   [[Arm]] |   Cortex-X1   |   2020    |   [[ARMv8.2-A]]   |Big core, Hera|
 |   [[Arm]] |   Matterhorn  |   2021?   |  ?  [[MTE]] |Big core |
 |   [[Arm]] |   Makalu      |   2022?   |   (AArch64 only) |Big core|
