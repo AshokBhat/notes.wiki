@@ -10,5 +10,4 @@
 |bionic|[[BSD License]]|Android|Google|
 
 ## See also
-* [[Arm Optimized Routines]]
 * [[libc]] : [[glibc]] | [[llvm libc]] | [[newlib]] | [[musl]] | [[bionic]]

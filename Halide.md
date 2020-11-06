@@ -2,6 +2,12 @@
 * A language for fast, portable computation on images and tensors
 * Embedded in [[C++]]
 * Allows algorithm and implementation details to be separated, making to easier to tune to a platform.
+
+## Repository
+* https://github.com/halide/Halide
+* Aim to release new versions of Halide at the same cadence as [[LLVM]] (every six months or so)
+* Version number based on LLVM version
+
 ### Example
 
 ```
@@ -28,5 +34,10 @@ Func halide_blur(Func in) f
 * What is the key innovation?
 * Where is it used?
 * What does it use for underlying technology?
+
+## Users
+* Adobe for Photoshop
+* Google for Pixel
+
 ## See also
 * [[LLVM]] 

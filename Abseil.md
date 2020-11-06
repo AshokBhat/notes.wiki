@@ -1,6 +1,6 @@
 ## About
 * Open-source collection of C++ libraries (compliant to [[C++11]]) 
-* From the most fundamental pieces of Google’s internal codebase
+* From the most fundamental pieces of Google's internal codebase
 * Nuts-and-bolts that underpin almost everything Google runs
 * Designed to augment the C++ standard library
 * Developed and maintained by [[Google]]

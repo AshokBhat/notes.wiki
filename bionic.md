@@ -5,5 +5,4 @@
 * Goals: BSD, small size and speed
 
 ## See also
-* [[Arm Optimized Routines]]
 * [[libc]] : [[glibc]] | [[llvm libc]] | [[newlib]] | [[musl]] | [[bionic]]
