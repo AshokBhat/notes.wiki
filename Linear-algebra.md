@@ -7,3 +7,4 @@ A branch of mathematics concerning
 - and their representations through matrices and vector spaces
 
 ## See also
+* [[BLAS]]

@@ -1,9 +1,10 @@
 ## About
-- Free and open-source, monolithic, Unix-like operating system kernel
-- Conceived and created in 1991 by [[Linus Torvalds]]
-- Leading open-source project with contributors worldwide
-- Day-to-day development discussions take place on the Linux kernel mailing list (LKML)
-- [[GPLv2 license |GPL license]]
+* Free and open-source, monolithic, Unix-like operating system kernel
+* Conceived and created in 1991 by [[Linus Torvalds]]
+* Leading open-source project with contributors worldwide
+* Day-to-day development discussions take place on the Linux kernel mailing list (LKML)
+* [[GPLv2 license |GPL license]]
+
 ## Releases
 ### SLTS
 * Super-long-term support (SLTS) kernel, with planned support for at least ten years
@@ -19,6 +20,7 @@
 |3.16| 2014-08-03 |3.16.81 | Jun 2020|:x:|
 
 ### Recent releases
+
 |Version|Date|Notes|
 |-|-|-|
 |5.7  |31 May 2020 (63 days)||
@@ -40,7 +42,6 @@
 * May or may not be based on those maintained by kernel developers
 * Not hosted at kernel.org 
 * Not supported by kernel developers
-
 
 ## See also
 * [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] | [[OpenSUSE]] | [[SLES]] | [[Debian]] | [[Ubuntu]]
