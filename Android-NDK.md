@@ -54,6 +54,10 @@
 |RC 1	|TBD|
 |Release|TBD|
 
+### Release R23
+* Master is the r23 canary as per an [NDK commit](https://android.googlesource.com/platform/ndk/+/e252ca54824904300113edb736c3ea918b9777be)
+* clang version - clang-r399163b - as per https://android.googlesource.com/platform/ndk/+/refs/heads/master/ndk/toolchains.py
+
 ### Mapping rev to LLVM hash
 * LLVM version available in https://android.googlesource.com/platform/ndk/+/refs/heads/master/ndk/toolchains.py
 
