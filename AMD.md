@@ -10,7 +10,7 @@
 |Memory channels|8|8|8||
 |Memory frequency|2666|3200|3200||
 |Peak CPU freq (Ghz)||3.1|||
-|Release date|2017|2019|2020?|2022?|
+|Release date|2017|2019|2020/21?|2022?|
 |Cores|8-32|8-64| 64||
 |SMT|2|2|2||
 
