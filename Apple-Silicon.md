@@ -1,9 +1,9 @@
-## Software availablity
+## Software availability
+* https://doesitarm.com/
 * https://github.com/ThatGuySam/doesitarm
 
 ## Rosetta2
 * Ahead-of-time binary translation system
-* x86-64 software => AArch64
 * Performance - As per Anandtech report, SPEC CPU benchmarks are at mostly 70-80% of their native performance.
 
 ## Resources
