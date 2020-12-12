@@ -51,7 +51,7 @@
 |Release|Expected Release Date|
 |-|-|
 |Beta 1	|Q4 2020|
-|RC 1	|TBD|
+|RC 1	|Q4 2020|
 |Release|TBD|
 
 ### Release R23
