@@ -19,20 +19,19 @@
 * [[AHCI]]
 * [[Amazon]] | [[Amazon EC2]] | [[Amazon Linux 2]] | [[Amazon Machine Image]]
 * [[AMD]]
-* [[Ampere Computing]] | [[Ampere uarch]]
+* [[Ampere Computing]]
 * [[Anaconda]]
 * [[Android]] | [[Android NDK]] | [[Android Studio]]
 * [[AndroidNN]]
 * [[AOT compilation]]
 * [[Apache Foundation]] | [[Apache License]]
 * [[API]]
-* [[Apple]]
-* [[Arm]] | [[Arm Compute Library]] | [[Arm Embedded Toolchain]] | [[Arm Optimized Routines]]
-* [[ArmNN]]
+* [[Apple]] | [[Apple Accelerate]] | [[Apple Silicon]]
+* [[Arm]] | [[Arm Compute Library]] | [[Arm Intrinsic List]] | [[Arm Optimized Routines]]
 * [[ARMv6 M]]
 * [[ARMv7 M]] | [[ARMv7 R]]
 * [[ARMv7E M]]
-* [[ARMv8 M]] | [[ARMv8 R]] | [[ARMv8.0 A]] | [[ARMv8.1 A]] | [[ARMv8.1 M]] | [[ARMv8.2 A]] | [[ARMv8.3 A]] | [[ARMv8.4 A]] | [[ARMv8.5 A]] | [[ARMv8.6 A]]
+* [[ARMv8 M]] | [[ARMv8 R]] | [[ARMv8.0 A]] | [[ARMv8.1 A]] | [[ARMv8.1 M]] | [[ARMv8.2 A]] | [[ARMv8.3 A]] | [[ARMv8.4 A]] | [[ARMv8.5 A]] | [[ARMv8.6 A]] | [[ARMv8.7 A]]
 * [[ATLAS]]
 * [[AWS]] | [[AWS Elastic Inference]] | [[AWS Graviton]] | [[AWS Inferentia]] | [[AWS IoT Greengrass]] | [[AWS Lambda]] | [[AWS SageMaker]]
 
@@ -40,7 +39,6 @@
 ## B
 * [[Bazel]]
 * [[bazelisk]]
-* [[benchdnn]]
 * [[Bfloat16]]
 * [[binutils]]
 * [[bionic]]
@@ -54,7 +52,6 @@
 
 ## C
 * [[C]] | [[C++]] | [[C++11]] | [[C++14]] | [[C++17]] | [[C++20]]
-* [[Caffe]]
 * [[Canonical]]
 * [[CentOS]]
 * [[Chris Lattner]]
@@ -77,13 +74,13 @@
 * [[CuBlas]]
 * [[CUDA]]
 * [[cuDNN]]
+* [[CXL]]
 
 
 ## D
-* [[Data formats]] | [[Data Parallel C++]]
+* [[Data Parallel C++]]
 * [[Debian]]
 * [[Dhrystone]]
-* [[DNNL]]
 * [[Docker]]
 * [[Drone.io]]
 
@@ -99,13 +96,14 @@
 * [[Facebook]]
 * [[Fedora]]
 * [[FFmpeg]]
+* [[Flang]]
 * [[FLOPS]]
 * [[Fortran]]
 * [[FP16]]
 * [[FP32]]
 * [[Free Software Foundation]]
 * [[FreeBSD]]
-* [[Fujitsu]]
+* [[Fujitsu]] | [[Fujitsu A64FX]]
 
 
 ## G
@@ -113,6 +111,7 @@
 * [[gdb]]
 * [[Geekbench]]
 * [[GEMM]]
+* [[Git]]
 * [[glibc]]
 * [[GNU toolchain]]
 * [[Go]]
@@ -140,11 +139,10 @@
 ## I
 * [[i2c]]
 * [[IaaS]]
-* [[ILSVRC]]
 * [[Inference engine]]
 * [[Infiniband]]
 * [[INT8]]
-* [[Intel]] | [[Intel Optimised TensorFlow]]
+* [[Intel]]
 * [[Intermediate Representation]]
 * [[IronPython]]
 
@@ -184,7 +182,7 @@
 * [[Liviu Ionescu]]
 * [[lld]]
 * [[LLDB]]
-* [[LLVM]] | [[LLVM AArch64]] | [[LLVM Foundation]] | [[LLVM on WoA]] | [[LLVM versions]]
+* [[LLVM]] | [[LLVM 11.0]] | [[LLVM Foundation]] | [[LLVM on WoA]] | [[LLVM versions]]
 * [[llvm libc]]
 * [[LMBench]]
 
@@ -193,7 +191,6 @@
 * [[MacOS]]
 * [[make]]
 * [[Marvell]]
-* [[Maxwell uarch]]
 * [[MCUXpresso SDK]]
 * [[Memory Sanitizer]]
 * [[Micro Bit]]
@@ -203,19 +200,15 @@
 * [[MIT License]]
 * [[MKL]] | [[MKL DNN]]
 * [[MLIR]]
-* [[MobileNets]]
 * [[MPI]]
 * [[MTE]]
 * [[musl]]
-* [[MXNet]]
 
 
 ## N
-* [[NCHW]]
-* [[Neoverse N1]]
+* [[Neoverse N1]] | [[Neoverse N2]] | [[Neoverse V1]]
 * [[newlib]]
 * [[NGINX]]
-* [[NHWC]]
 * [[Node.js]]
 * [[NUMA]]
 * [[Numerical linear algebra]]
@@ -229,9 +222,8 @@
 ## O
 * [[Octane]]
 * [[OneAPI]]
-* [[OneDNN]] | [[OneDNN AArch64]] | [[OneDNN GEMM]]
+* [[OneDNN]]
 * [[ONNX]]
-* [[OpenAI]]
 * [[OpenBLAS]]
 * [[OpenChain]]
 * [[OpenCL]]
@@ -250,7 +242,6 @@
 * [[PAC]]
 * [[Packet.net]]
 * [[Pandas]]
-* [[Pascal uarch]]
 * [[PCIe]]
 * [[Permissive license]]
 * [[Phoronix]]
@@ -268,6 +259,7 @@
 
 ## Q
 * [[QEMU]]
+* [[Qualcomm]]
 
 
 ## R
@@ -276,9 +268,7 @@
 * [[Raspberry Pi]]
 * [[Raspbian]]
 * [[readthedocs.io]]
-* [[Recurrent neural network]]
 * [[Red Hat]] | [[Red Hat Developer Toolset]]
-* [[Regression analysis]]
 * [[RHEL]]
 * [[ROCm]]
 * [[Rust]]
@@ -294,7 +284,6 @@
 * [[SoC design]]
 * [[SPE]]
 * [[SPEC]] | [[SPEC CPU]] | [[SPEC CPU 2006]] | [[SPEC CPU 2017]] | [[SPEC MPI 2007]] | [[SPEC OMP 2012]]
-* [[Statistical classification]]
 * [[SUSE]]
 * [[SYCL]]
 
@@ -304,17 +293,13 @@
 * [[tcmalloc]]
 * [[template]]
 * [[Tensor]] | [[Tensor Processing Unit]]
-* [[TensorFlow]] | [[TensorFlow Benchmarking]] | [[TensorFlow Lite]] | [[TensorFlow Versions]] | [[TensorFlow XLA]]
+* [[TensorFlow]]
 * [[TensorRT]]
 * [[TF A]]
 * [[TFLOPS]]
-* [[TFRT]]
 * [[Thread Sanitizer]]
 * [[TOPS]]
-* [[TorchServe]]
 * [[Travis]]
-* [[Turing uarch]]
-* [[TVM]]
 
 
 ## U
@@ -331,12 +316,11 @@
 * [[virtualenv]]
 * [[Visual Studio Code]]
 * [[VMware]] | [[VMware ESXi]]
-* [[Volta uarch]]
 
 
 ## W
+* [[Windows on Arm]]
 * [[Winograd]]
-* [[WorksOnArm]]
 
 
 ## X
