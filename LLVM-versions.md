@@ -17,6 +17,7 @@
 ### Minor/update Releases
 |Version|Date|
 |-|-|
+|11.0.1  | Jan 21? |
 |10.0.1  | 12 Aug 2020 |
 | 9.0.1  | 20 Dec 2019 |
 | 8.0.1  | 19 Jul 2019 |
