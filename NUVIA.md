@@ -2,6 +2,7 @@
 * Founded in 2019 by former [[Apple]] & [[Google]] chip architects
 * $53M Series A funding from Dell Technologies Capital and others.
 * $240M Series B funding in Sep 2020 from many including Fidelity, Blackrock, Temasek...
+* Qualcomm to acquire NUVIA for $1.4B in a cash deal.
 
 ## Founders
 * John Bruno, Manu Gulati and Gerard Williams III 
