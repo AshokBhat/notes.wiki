@@ -19,6 +19,9 @@
 ### openSUSE Factory
 * Unstable rolling development codebase for Tumbleweed
 
+### openSUSE Arm Architecture support
+* https://en.opensuse.org/ARM_architecture_support
+
 ## See also
 * [[Fedora]] | [[RHEL]] | [[CentOS]]  | [[Amazon Linux 2]] 
 * [[OpenSUSE]] | [[SLES]] 
