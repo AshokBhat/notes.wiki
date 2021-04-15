@@ -15,4 +15,4 @@ Sources:
 * [Marvell ThunderX3 GA cancelled - ServeTheHome](https://www.servethehome.com/impact-of-marvell-thunderx3-general-purpose-skus-canceled/)
 ## See also
 * x86 CPU : [[Intel]] | [[AMD]]
-* [[Arm]] CPU: [[AWS]] | [[Marvell]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere|Ampere Computing]] | [[Nuvia]]
+* [[Arm]] CPU: [[AWS]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere|Ampere Computing]]
