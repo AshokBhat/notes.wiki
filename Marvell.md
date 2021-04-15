@@ -6,7 +6,7 @@
 |-|-|-|-|-|-|
 |Thunder X1|48 cores|[[ARMv8.0-A]]||28nm|2014|
 |Thunder X2|16-32 cores|[[ARMv8.1-A]]||14nm-16nm|2018|
-|Thunder X3|<96 cores|[[ARMv8.3-A]]+||7nm|GA Cancelled|
+|Thunder X3|<96 cores|[[ARMv8.3-A]]+||7nm| GA Cancelled|
 |Thunder X4|||||GA Cancelled|
 
 Sources:
