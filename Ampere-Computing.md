@@ -6,7 +6,7 @@
 ## Products
 |SoC name | Altra | Altra Max | Future|
 |-|-|-|-|
-|Code name|QuickSilver|||
+|Code name|QuickSilver|Mystique |Siryn|
 |Num cores |80|128||
 |Process|7nm|7nm|5nm|
 |Core|[[Neoverse N1]] |[[Neoverse N1]]||
