@@ -8,8 +8,6 @@
 | [[Arm]]     | Poseidon        | 2022+?   |  ?            ||
 | [[Marvell]] | ThunderX        | 2014     | [[ARMv8.1-A]] ||
 | [[Marvell]] | ThunderX2       | 2018     | [[ARMv8.1-A]] ||
-| [[Marvell]] | ThunderX3       | 2020?    | [[ARMv8.3-A]] ||
-| [[Marvell]] | ThunderX4       | ?        | ?             ||
 | [[Fujitsu]] | [[Fujitsu A64FX]]| 2019    | [[ARMv8.2-A]] ||
 | [[Huawei]]  | KunPeng 920     | 2019     | [[ARMv8.2-A]] || 
 
