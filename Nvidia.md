@@ -28,11 +28,11 @@
 | Denver | [[ARMv8.0-A]]| 2014 ||
 | Carmel | [[ARMv8.2-A]]| 2018| TSMC 12nm|
 
-## NVIDIA software
-* NGC - Nvidia GPU cloud - GPU-Optimized Software - DL, ML and HPC Workflows
-
 ## Server CPUs
 * [[Grace]] CPU
+
+## NVIDIA software
+* NGC - Nvidia GPU cloud - GPU-Optimized Software - DL, ML and HPC Workflows
 
 ## Other hardware companies
 * [[Intel]] | [[AMD]] | [[Arm]] | [[NVIDIA]]
