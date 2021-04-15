@@ -11,8 +11,8 @@
 ![](http://3s81si1s5ygj3mzby34dq6qf-wpengine.netdna-ssl.com/wp-content/uploads/2021/04/nvidia-gtc-2021-grace-node-architecture.jpg)
 
 ## Deployment
-### “Alps” supercomputer 
-* At Swiss National Supercomputing Center 
+### Alps supercomputer 
+* At Swiss National Supercomputing Center  (CSCS)
 * In early 2023
 * Grace Arm server CPU + future Nvidia GPU accelerator
 * 20 exaflops of AI performance
