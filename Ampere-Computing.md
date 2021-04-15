@@ -11,7 +11,7 @@
 |Process|7nm|7nm|5nm|
 |Core|[[Neoverse N1]] |[[Neoverse N1]]||
 |Sampling|Q1 CY20|Q4 CY20| Taped out in 2020|
-|Production|Mid 2020|Volume in 2021||
+|Production|2020|Volume in 2021||
 
 ### Altra portfolio
 ![](https://hexus.net/media/uploaded/2020/6/d71e7221-0133-4b64-8d69-6952a28a1364.png)
