@@ -11,7 +11,7 @@
 |Process|7nm|7nm|5nm|
 |Core|[[Neoverse N1]] |[[Neoverse N1]]||
 |Sampling|Q1 CY20|Q4 CY20| Taped out in 2020|
-|Production|2020|Volume in 2021||
+|Production|2020|Volume in 2021|2022 |
 
 ### Altra portfolio
 ![](https://hexus.net/media/uploaded/2020/6/d71e7221-0133-4b64-8d69-6952a28a1364.png)
@@ -29,9 +29,11 @@
 * [Ampere Altra™ - Industry’s First 80-Core Server Processor Unveiled][3]
 * [Ampere Altra Max processors with 128 cores announced][4]
 * [Ampere starts shipping 80-core server CPU, Microsoft samples Arm chip][5]
+* [Ampere steams ahead with Arm server chips][6]
 
 [1]:https://www.datacenterknowledge.com/hardware/ampere-gears-launch-7nm-80-core-arm-chip-cloud-data-centers
 [2]:https://www.anandtech.com/show/15253/80core-n1-nextgen-ampere-quicksilver-the-antigraviton2
 [3]:https://amperecomputing.com/ampere-altra-industrys-first-80-core-server-processor-unveiled/
 [4]:https://hexus.net/tech/news/cpu/143683-ampere-altra-max-processors-128-cores-announced/
 [5]:https://www.datacenterdynamics.com/en/news/ampere-starts-shipping-80-core-server-cpu-microsoft-samples-arm-chip/
+[6]:https://www.nextplatform.com/2021/01/19/ampere-steams-ahead-with-arm-server-chips/
