@@ -11,6 +11,7 @@
 | [[Fujitsu]] | [[Fujitsu A64FX]]| 2019    | [[ARMv8.2-A]] ||
 | [[Huawei]]  | KunPeng 920     | 2019     | [[ARMv8.2-A]] || 
 
+
 ### Mobile/Client cores
 |   Vendor  |   Core            | Released  |   Architecture    | Comments |
 |   ------  |   ------          | --------- |   ----------------|----------|
