@@ -5,6 +5,7 @@
 ## Features
 |Feature|Feature tag |GCC flag|LLVM flag|
 |-|-|-|-|
+|[[Armv9.0-A]] | |||
 |[[Armv8.5-A]]             | |AARCH64_FL_FOR_ARCH8_5|ARMV8_5A|
 |SVE                       |FEAT_SVE| AARCH64_FL_SVE| AArch64::AEK_SVE|
 |Random number generator   |FEAT_RNG| AARCH64_FL_RNG ||
