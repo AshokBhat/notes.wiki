@@ -17,10 +17,10 @@
 |SVE2 Bit Permute          |FEAT_SVE_BitPerm| AARCH64_FL_SVE2_BITPERM |AArch64::AEK_SVE2BITPERM|
 
 Sources: 
+1. https://developer.arm.com/ip-products/processors/neoverse/neoverse-n2
 1. GCC N2 patch - https://gcc.gnu.org/pipermail/gcc-patches/2020-September/554738.html
 1. LLVM N2 patch - https://github.com/llvm/llvm-project/commit/2b6691894ab671706051a6d7ef54571546c20d3b
 1. https://developer.arm.com/architectures/cpu-architecture/a-profile/exploration-tools/feature-names-for-a-profile
-
 
 ## Hardware
 * 
