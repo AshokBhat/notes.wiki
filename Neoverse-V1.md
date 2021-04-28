@@ -34,10 +34,12 @@ Sources:
 1. GCC V1 patch - https://gcc.gnu.org/pipermail/gcc-patches/2020-September/554610.html
 1. https://developer.arm.com/ip-products/processors/neoverse/neoverse-v1
 1. https://developer.arm.com/architectures/cpu-architecture/a-profile/exploration-tools/feature-names-for-a-profile
+1. https://www.arm.com/company/news/2021/04/transforming-compute-for-next-generation-infrastructure
 
-
-## Hardware
-* 
+## Licensees 
+* SiPearl - EU
+* Ministry of Electronics and Information Technology (MeitY) - India.
+* ETRI - South Korea 
 
 ## See also  
 * [[List of Arm Cores]]
