@@ -18,6 +18,9 @@
 * Armv8.6 bfloat/int8 matmul instructions
 * Armv8.6 Data Gather Hints (DGH)
 * Armv8.6 Pointer Authentication Enhancements
+Sources: 
+1. https://developer.arm.com/ip-products/processors/neoverse/neoverse-v1
+
 ## GCC flags
 |Feature|Feature tag |GCC flag|LLVM flag|
 |-|-|-|-|
@@ -32,14 +35,15 @@
 
 Sources: 
 1. GCC V1 patch - https://gcc.gnu.org/pipermail/gcc-patches/2020-September/554610.html
-1. https://developer.arm.com/ip-products/processors/neoverse/neoverse-v1
 1. https://developer.arm.com/architectures/cpu-architecture/a-profile/exploration-tools/feature-names-for-a-profile
-1. https://www.arm.com/company/news/2021/04/transforming-compute-for-next-generation-infrastructure
 
 ## Licensees 
 * SiPearl - EU
 * Ministry of Electronics and Information Technology (MeitY) - India.
 * ETRI - South Korea 
+
+Sources: 
+1. https://www.arm.com/company/news/2021/04/transforming-compute-for-next-generation-infrastructure
 
 ## See also  
 * [[List of Arm Cores]]
