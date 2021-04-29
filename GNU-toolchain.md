@@ -30,11 +30,11 @@ See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatib
 |Tool|[[GCC]]|[[GDB]]|[[glibc]]|[[binutils]]|
 |-|-|-|-|-|
 |Next release|-|-|-|-|
-|Version|GCC 11.1| GDB 11.1| glibc 2.34 | binutils 2.36|
+|Version|GCC 11.1| GDB 11.1| glibc 2.34 | binutils 2.37|
 |Date|May 21  | TBC  | Aug 21     | ?       |
 |Last release|-|-|-|-|
-|Version|GCC 10.1| GDB 10.1 | glibc 2.33 | binutils 2.35|
-|Date   |May 20  | Oct 20  | Feb 21     | Jul 20       |
+|Version|GCC 10.1| GDB 10.1 | glibc 2.33 | binutils 2.36|
+|Date   |May 20  | Oct 20  | Feb 21     | 24 Jan 2021    |
 
 ## See also
 * [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]] | [[libstdc++]]
