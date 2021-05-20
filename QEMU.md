@@ -6,6 +6,7 @@
 ## Releases
 |Releases|Date|Notes|
 |-|-|-|
+|v6.1|Aug 2021?|[Arm changes](https://wiki.qemu.org/ChangeLog/6.1#Arm) BF16?|
 |v6.0.0|Apr 2021|[Arm changes](https://wiki.qemu.org/ChangeLog/6.0#Arm)|
 |v5.2.0|Dec 2020|[Arm changes](https://wiki.qemu.org/ChangeLog/5.2#Arm)|
 |v5.1.0|Aug 2020|[Arm changes](https://wiki.qemu.org/ChangeLog/5.1#Arm)|
