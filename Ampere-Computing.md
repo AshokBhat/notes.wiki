@@ -9,7 +9,7 @@
 |Code name|QuickSilver|Mystique |Siryn|
 |Num cores |80|128||
 |Process|7nm|7nm|5nm|
-|Core|[[Neoverse N1]] |[[Neoverse N1]]||
+|Core|[[Neoverse N1]] |[[Neoverse N1]]|Custom core|
 |Sampling|Q1 CY20|Q4 CY20| Taped out in 2020|
 |Production|2020|Volume in 2021|2022 |
 
