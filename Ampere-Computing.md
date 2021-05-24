@@ -1,7 +1,7 @@
 ## About
 * Fabless semiconductor company 
 * Designs ARM-based server SoC
-* Potential deployments - Oracle, Microsoft
+* Deployments - Oracle, Microsoft,ByteDance and Tencent Cloud
 
 ## Products
 |SoC name | Altra | Altra Max | Future|
