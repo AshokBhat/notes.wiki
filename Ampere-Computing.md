@@ -16,7 +16,7 @@
 ### Altra portfolio
 ![](https://hexus.net/media/uploaded/2020/6/d71e7221-0133-4b64-8d69-6952a28a1364.png)
 ### Roadmap
-![Ampere Roadmap](https://hexus.net/media/uploaded/2020/6/4e58cd21-cf87-4117-bba2-3e207c206fdf.png)
+![Ampere Roadmap](https://images.anandtech.com/doci/16684/AmpereStrategyRoadmapFinal_5.png)
 
 ## See also
 * x86 CPU : [[Intel]] | [[AMD]]
