@@ -26,16 +26,15 @@
 * Roughly every 6 months
 * Release manager - Hans Wennborg (Google)
 ### Timelines
-| RC | 12 (Apr 21)| 11 (Sep 20)| 10 (Mar 20)|9 (Sep 19)|8 (Mar 19) | 7 (Sep 18)|
-|-|-|-|-|-|-|-|
-|RC1| 28 Jan|28 Jul|30 Jan|29 Jul|30 Jan|03 Aug|
-|RC2| 24 Feb|20 Aug|13 Feb|14 Aug|07 Feb|22 Aug|
-|RC3| 10 Mar|22 Sep|04 Mar|30 Aug|27 Feb|10 Sep|
-|RC4| 01 Apr|28 Sep|13 Mar|10 Sep|08 Mar|    NA|
-|RC5| 07 Apr|30 Sep|19 Mar|13 Sep|12 Mar|    NA|
-|RC6|    NA |07 Oct|23 Mar|17 Sep|    NA|    NA|
-|Rel| 14 Apr|12 Oct|24 Mar|19 Sep|20 Mar|19 Sep|
-
+| RC | 13 | 12 (Apr 21)| 11 (Sep 20)| 10 (Mar 20)|9 (Sep 19)|8 (Mar 19) | 7 (Sep 18)|
+|-|-|-|-|-|-|-|-|
+|RC1|04 Aug|28 Jan|28 Jul|30 Jan|29 Jul|30 Jan|03 Aug|
+|RC2||24 Feb|20 Aug|13 Feb|14 Aug|07 Feb|22 Aug|
+|RC3||10 Mar|22 Sep|04 Mar|30 Aug|27 Feb|10 Sep|
+|RC4||01 Apr|28 Sep|13 Mar|10 Sep|08 Mar|    NA|
+|RC5||07 Apr|30 Sep|19 Mar|13 Sep|12 Mar|    NA|
+|RC6||   NA |07 Oct|23 Mar|17 Sep|    NA|    NA|
+|Rel||14 Apr|12 Oct|24 Mar|19 Sep|20 Mar|19 Sep|
 
 ## Dot releases
 * Stable release manager (X.n): Tom Stellard (Red Hat)
