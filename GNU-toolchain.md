@@ -24,8 +24,6 @@
 |SLES 12|4.8|2.19 (Feb 14)||
 |Amazon Linux 2|7.3|2.26 (Aug 17)|2.29.1|
 
-See also https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Linux_compatibility_matrix
-
 ## Releases
 |Tool|[[GCC]]|[[GDB]]|[[glibc]]|[[binutils]]|
 |-|-|-|-|-|
