@@ -5,6 +5,7 @@
 |Version|Date|
 |-|-|
 | binutils-2.37    | 2021-07-18|
+| binutils-2.36.1  | 2021-02-06|
 | binutils-2.36    | 2021-01-24|
 | binutils-2.35    | 2020-07-24|
 | binutils-2.34    | 2020-02-01|
