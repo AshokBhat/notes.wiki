@@ -1,22 +1,23 @@
 ## Graviton series
 * First-generation  - a1
 * Second-generation - m6g, c6g, r6g
+* Third-generation - c7g
 
 ### Graviton 1 vs 2 Specification
-| Area | Graviton A1 | Graviton 2|
-|-|-|-|
-|Instances|a1|m6g, c6g, r6g|
-|vCPUs|16|64|
-|Process|16nm|7nm|
-|Transistors|~5 billion|~30 billion|
-|Core|[[Cortex A72]]|[[Neoverse N1]]|
-|Memory channels||8 DDR4-3200 channels|
-|L2 cache per core |0.5MB? | 1MB|
-|L3 cache| | 32MB|
-|PCIe lanes| | 64 PCIe4 |
-|EBS bandwidth|3.5Gbps|18Gbps|
-|Networking bandwidth|10Gbps|25Gbps |
-|Memory| up to 32GB |up to 512GB|
+| Area | Graviton A1 | Graviton 2| Graviton 3|
+|-|-|-|-|
+|Instances|a1|m6g, c6g, r6g|c7g|
+|vCPUs|16|64|64|
+|Process|16nm|7nm|5nm|
+|Transistors|~5 billion|~30 billion|50 billion|
+|Core|[[Cortex A72]]|[[Neoverse N1]]|?|
+|Memory channels||8 DDR4-3200 channels| DDR5 |
+|L2 cache per core |0.5MB? | 1MB|?|
+|L3 cache| | 32MB|?
+|PCIe lanes| | 64 PCIe4 | PCIe5|
+|EBS bandwidth|3.5Gbps|18Gbps||
+|Networking bandwidth|10Gbps|25Gbps ||
+|Memory| up to 32GB |up to 512GB||
 
 ### Performance comparison
 | Area | Graviton A1 | Graviton 2|
