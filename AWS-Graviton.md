@@ -9,9 +9,9 @@
 |Instances|a1|m6g, c6g, r6g|c7g|
 |vCPUs|16|64|64|
 |Process|16nm|7nm|5nm|
-|Transistors|~5 billion|~30 billion|50 billion|
+|Transistors|~5 billion|~30 billion|~50 billion|
 |Core|[[Cortex A72]]|[[Neoverse N1]]|?|
-|Memory channels||8 DDR4-3200 channels| DDR5 |
+|Memory channels||8 DDR4-3200 channels| 8 DDR5-4800 channels  |
 |L2 cache per core |0.5MB? | 1MB|?|
 |L3 cache| | 32MB|?
 |PCIe lanes| | 64 PCIe4 | PCIe5|
