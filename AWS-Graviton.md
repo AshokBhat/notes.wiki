@@ -41,6 +41,7 @@
 ### Graviton3 - Launch slides
 ![Memory](https://3s81si1s5ygj3mzby34dq6qf-wpengine.netdna-ssl.com/wp-content/uploads/2021/12/aws-graviton3-memory-bandwidth.jpg)
 ![ML Inference](https://3s81si1s5ygj3mzby34dq6qf-wpengine.netdna-ssl.com/wp-content/uploads/2021/12/aws-graviton3-ml-performance.jpg)
+![vs Graviton2](https://i2.wp.com/semianalysis.com/wp-content/uploads/2021/12/7.jpg?w=2048&ssl=1)
 
 ## See also
 * [[AWS SageMaker]] | [[AWS Lambda]]
