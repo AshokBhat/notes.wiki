@@ -38,9 +38,9 @@
 * During the free-trial period, customers who run a t4g.micro instance will automatically get 750 free hours per month deducted from their monthly bill through Dec 2020
 
 ### Graviton2 - SPEC CPU 2017 
-![SPEC CPU 2017](https://zdnet1.cbsistatic.com/hub/i/2019/11/30/3d951e9e-d550-4fb0-8ea4-dd74ee8627e6/17ba97951b8e4876f35ebadf1d31e10d/aws-graviton-spec1.png)
+![SPEC CPU 2017](https://www.zdnet.com/a/img/resize/c8d21a32975059f2d97431256ce0aa3095eb255d/2019/11/30/3d951e9e-d550-4fb0-8ea4-dd74ee8627e6/aws-graviton-spec1.png?fit=bounds&auto=webp)
 ### Graviton2 Machine Learning
-![ML](https://zdnet3.cbsistatic.com/hub/i/2019/11/30/907edb6a-fc9b-4629-9ef2-29ba30a784c1/804e95f2459dd42460353d4d3482a12d/aws-graviton-spec-5.png)
+![ML](https://www.zdnet.com/a/img/resize/877fb92adea34c7e33f30da4759422aab2af7aaf/2019/11/30/907edb6a-fc9b-4629-9ef2-29ba30a784c1/aws-graviton-spec-5.png?fit=bounds&auto=webp)
 
 ### Graviton2 - Target segments
 > "We're going big for our customers and our internal workloads," said Raj Pai, vice president of AWS EC2.
