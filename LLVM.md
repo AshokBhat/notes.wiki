@@ -52,6 +52,7 @@
 ## Linux distribution versions
 |Distro|LLVM|Notes|
 |-|-|-|
+|[[RHEL]] 9|?|
 |[[RHEL]] 8|8.0|
 |[[CentOS]] 8|8.0.1|
 |[[Ubuntu]] 22.04|14.0?|
