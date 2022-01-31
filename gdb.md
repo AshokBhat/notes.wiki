@@ -4,7 +4,8 @@
 ## Versions
 |Release |Release date|Notes|
 |-|-|-|
-| GDB 11.1? | 2021?|  |
+| GDB 11.2  | 2022-01-16|  |
+| GDB 11.1  | 2021-09-13|  |
 | GDB 10.2  | 2021-04-25| Slipped from original Feb 2021|
 | GDB 10.1  | 2020-10-24| Slipped from original Aug 2020|
 | GDB 9.2   | 2020-05-23| Minor corrective release |
