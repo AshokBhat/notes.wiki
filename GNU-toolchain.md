@@ -29,11 +29,11 @@
 |Tool|[[GCC]]|[[GDB]]|[[glibc]]|[[binutils]]|
 |-|-|-|-|-|
 |Next release|-|-|-|-|
-|Version|GCC 12.1| GDB 11.1| glibc 2.35 | binutils 2.38|
-|Date|May 22  | TBC  | Feb 22     | ?       |
+|Version|GCC 12.1| GDB 12.x| glibc 2.35 | binutils 2.38|
+|Date|May 22  | TBC  | Feb 22 | ?  |
 |Last release|-|-|-|-|
-|Version|GCC 11.1| GDB 10.1 | glibc 2.34 | binutils 2.37|
-|Date   |May 21  | Oct 20  | Aug 21     | Jun 2021    |
+|Version|GCC 11.1| GDB 11.2 | glibc 2.34 | binutils 2.37|
+|Date   |May 21  | Sep 21  | Aug 21     | Jun 21    |
 
 ## See also
 * [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]] | [[libstdc++]]
