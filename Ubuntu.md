@@ -9,14 +9,21 @@
 * Long-term support (LTS) releases every two years
 
 ## Releases
-* Latest: 20.04
-* LTS: 20.04 LTS
 ### LTS Release history
+#### 22.04 LTS
+|Version|Code name|Release|End of Standard Support|End of Life| GCC|
+|-|-|-|-|-|-|
+|Ubuntu 22.04   LTS|Jammy Jellyfish  |Apr, 22?|Apr 27|TBA| GCC 11.3?|
+
 #### 20.04 LTS
 |Version|Code name|Release|End of Standard Support|End of Life| GCC|
 |-|-|-|-|-|-|
+|Ubuntu 20.04.4 LTS|Focal Fossa  |Aug 06, 20|Apr 2025|TBA| GCC 9.3|
+|Ubuntu 20.04.3 LTS|Focal Fossa  |Aug 06, 20|Apr 2025|TBA| GCC 9.3|
+|Ubuntu 20.04.2 LTS|Focal Fossa  |Aug 06, 20|Apr 2025|TBA| GCC 9.3|
 |Ubuntu 20.04.1 LTS|Focal Fossa  |Aug 06, 20|Apr 2025|TBA| GCC 9.3|
 |Ubuntu 20.04   LTS|Focal Fossa  |Apr 23, 20|Apr 2025|TBA| GCC 9.3|
+
 #### 18.04 LTS
 |Version|Code name|Release|End of Standard Support|End of Life|
 |-|-|-|-|-|
