@@ -42,6 +42,7 @@
 ![Memory](https://3s81si1s5ygj3mzby34dq6qf-wpengine.netdna-ssl.com/wp-content/uploads/2021/12/aws-graviton3-memory-bandwidth.jpg)
 ![ML Inference](https://3s81si1s5ygj3mzby34dq6qf-wpengine.netdna-ssl.com/wp-content/uploads/2021/12/aws-graviton3-ml-performance.jpg)
 ![vs Graviton2](https://i2.wp.com/semianalysis.com/wp-content/uploads/2021/12/7.jpg?w=2048&ssl=1)
+![Bert uplift](https://scr3.golem.de/screenshots/2203/AWS-Graviton3-Deep-Dive/thumb620/Graviton3-15.png)
 
 ## See also
 * [[AWS SageMaker]] | [[AWS Lambda]]
