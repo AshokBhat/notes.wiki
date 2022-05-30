@@ -1,4 +1,4 @@
-## About
+## LTO
 * Link Time Optimization
 
 ### Pros
