@@ -2,5 +2,5 @@
 * Link Time Optimization
 
 ## See also
-* [[GNU]]
+* [[GNU Toolchain]]
 * [[LLVM]]
