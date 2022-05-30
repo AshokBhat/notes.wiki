@@ -12,6 +12,7 @@
 ## ThinLTO
 * New approach designed to scale like a non-LTO build, while retaining most of the performance achievement of full LTO.
 * Support in LLVM since 4.0 release.
+* Resources: http://blog.llvm.org/2016/06/thinlto-scalable-and-incremental-lto.html
 
 <img src="https://1.bp.blogspot.com/-n15XLWlQoJE/V18v5zSXCGI/AAAAAAAAMgc/5utJmweTI8QoqCbfruf-LHLHyY7ij-UVgCKgB/s640/Screen%2BShot%2B2016-06-13%2Bat%2B3.12.16%2BPM.png" width=480>
 
