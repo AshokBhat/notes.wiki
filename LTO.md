@@ -9,6 +9,10 @@
 * Not scalable in time or memory
 * Prevents fast incremental compiles.
 
+### Usage
+* Starting Linux 5.12, Clang LTO-optimized kernel builds for greater performance and enabling additional functionality like CFI.
+* [[RHEL]]9 enables LTO by default in userspace.
+
 ## ThinLTO
 * New approach designed to scale like a non-LTO build, while retaining most of the performance achievement of full LTO.
 * Support in LLVM since 4.0 release.
