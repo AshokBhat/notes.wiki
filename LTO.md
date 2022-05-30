@@ -20,6 +20,7 @@
 * [[Linux kernel]] - Starting Linux 5.12, Clang LTO-optimized kernel builds are enabled.
 * [[RHEL]] - Starting RHEL 9, LTO enabled by default in userspace.
 * [[Android]] - Starting 2018, Google Pixel devices runs major kernel versions with LTO+CFI.
+* Microsoft Windows heavily utilizes both LTO and [[PGO]]
 
 ### Also known as 
 * LTCG, WPA/WPO/IPA
