@@ -12,6 +12,7 @@
 ### Usage
 * Starting Linux 5.12, Clang LTO-optimized kernel builds for greater performance and enabling additional functionality like CFI.
 * [[RHEL]]9 enables LTO by default in userspace.
+* Android - Pixel devices runs major kernel versions with LTO+CFI since 2018.
 
 ## ThinLTO
 * New approach designed to scale like a non-LTO build, while retaining most of the performance achievement of full LTO.
