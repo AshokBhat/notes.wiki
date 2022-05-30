@@ -1,5 +1,6 @@
-## LTO
-* Link Time Optimization
+## LTO (Link Time Optimization)
+
+<img src="https://4.bp.blogspot.com/--p7jPdTVaxI/V19BygsO0aI/AAAAAAAAMhg/aJSiVLqd30AFDXPyQqZkQFaKPohsfNHwgCKgB/s640/Screen%2BShot%2B2016-06-13%2Bat%2B4.28.25%2BPM.png" width=480>
 
 ### Pros
 * Better runtime performance through whole-program analysis and cross-module optimization. 
@@ -8,15 +9,11 @@
 * Not scalable in time or memory
 * Prevents fast incremental compiles.
 
-### Architecture
-<img src="https://4.bp.blogspot.com/--p7jPdTVaxI/V19BygsO0aI/AAAAAAAAMhg/aJSiVLqd30AFDXPyQqZkQFaKPohsfNHwgCKgB/s640/Screen%2BShot%2B2016-06-13%2Bat%2B4.28.25%2BPM.png" width=640>
-
 ## ThinLTO
 * New approach designed to scale like a non-LTO build, while retaining most of the performance achievement of full LTO.
 * Support in LLVM since 4.0 release.
 
-### Architecture
-<img src="https://1.bp.blogspot.com/-n15XLWlQoJE/V18v5zSXCGI/AAAAAAAAMgc/5utJmweTI8QoqCbfruf-LHLHyY7ij-UVgCKgB/s640/Screen%2BShot%2B2016-06-13%2Bat%2B3.12.16%2BPM.png" width=640>
+<img src="https://1.bp.blogspot.com/-n15XLWlQoJE/V18v5zSXCGI/AAAAAAAAMgc/5utJmweTI8QoqCbfruf-LHLHyY7ij-UVgCKgB/s640/Screen%2BShot%2B2016-06-13%2Bat%2B3.12.16%2BPM.png" width=480>
 
 ## See also
 * [[GNU Toolchain]]
