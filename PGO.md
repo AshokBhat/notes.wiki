@@ -5,6 +5,8 @@
 * Drive inlining decisions (inline hot paths, ignore cold paths)
 * Intra-function Code layout
 
+<img src="https://1.bp.blogspot.com/-6dDeIoVTc6I/YaeTFMkR_TI/AAAAAAAABwM/MzIaqq7XtHseXAYVnOnfuspjnsgm-y-NQCLcBGAsYHQ/w548-h365/image2.png">
+
 ## Usage
 ### Microsoft
 * Microsoft Windows heavily utilizes both [[LTO]] and PGO
