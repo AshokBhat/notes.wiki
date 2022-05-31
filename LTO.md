@@ -1,25 +1,14 @@
 ## LTO (Link Time Optimization)
 
-<img src="https://4.bp.blogspot.com/--p7jPdTVaxI/V19BygsO0aI/AAAAAAAAMhg/aJSiVLqd30AFDXPyQqZkQFaKPohsfNHwgCKgB/s640/Screen%2BShot%2B2016-06-13%2Bat%2B4.28.25%2BPM.png" width=480>
+<img src="https://1.bp.blogspot.com/-TJ_rYc42VWI/YaeXP883q1I/AAAAAAAABwU/1LWmjCYSuVYWj3Ou2IzSpWM4dnmH877XQCLcBGAsYHQ/w577-h384/image4.png" width=480>
 
-### Features
-* Compile the entire module/binary at once
-* Inline across CPP files
-* Interprocedural analysis and optimization
-* Optimize using “whole program view
-
-### Pros
-* Better runtime performance through whole-program analysis and cross-module optimization. 
-
-### Cons
-* Monolithic LTO implements this by merging all input into a single module
-* Not scalable in time or memory
-* Prevents fast incremental compiles.
+* Advantages - Reduced binary size and higher performance.
+* Disadvantages - Longer link time (even incremental), more memory usage
 
 ### Usage
 * [[Linux kernel]] - Starting Linux 5.12, Clang LTO-optimized kernel builds are enabled.
-* [[RHEL]] - Starting RHEL 9, LTO enabled by default in userspace.
-* [[Android]] - Starting 2018, Google Pixel devices runs major kernel versions with LTO+CFI.
+* [[RHEL]] - Starting RHEL 9, LTO is enabled by default in userspace.
+* [[Android]] - Starting in 2018, Google Pixel devices run major kernel versions with LTO+CFI.
 * Microsoft Windows heavily utilizes both LTO and [[PGO]]
 
 ### Also known as 
@@ -30,7 +19,10 @@
 * Support in LLVM since 4.0 release.
 * Resources: http://blog.llvm.org/2016/06/thinlto-scalable-and-incremental-lto.html
 
-<img src="https://1.bp.blogspot.com/-n15XLWlQoJE/V18v5zSXCGI/AAAAAAAAMgc/5utJmweTI8QoqCbfruf-LHLHyY7ij-UVgCKgB/s640/Screen%2BShot%2B2016-06-13%2Bat%2B3.12.16%2BPM.png" width=480>
+<img src="https://1.bp.blogspot.com/-owYckDrSAr0/YaeXesh7WjI/AAAAAAAABwY/hrvwTy6onlsfxevg-r1Qcu6fh_84s2hbQCLcBGAsYHQ/w608-h405/image3.png" width=480>
+
+### Usage
+* [[Google]] Chrome team uses ThinLTO on MacOS (running on Apple hardware) and Windows builds.
 
 ## See also
 * [[GNU Toolchain]]
