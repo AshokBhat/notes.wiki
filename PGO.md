@@ -15,6 +15,13 @@
 * Uses PGO on x86
 * https://blog.chromium.org/2020/08/chrome-just-got-faster-with-profile.html
 
+### Apple
+* Apple uses [[LTO]] extensively internally
+* Typically 10% faster than executables from regular Release builds
+* Multiplies with [[PGO]]
+* Reduces code size when optimizing for size
+* https://devstreaming-cdn.apple.com/videos/wwdc/2016/405i2ilotov3bazyei1/405/405_whats_new_in_llvm.pdf (Slide 107)
+
 ## See also
 * [[GNU Toolchain]]
 * [[LLVM]]
