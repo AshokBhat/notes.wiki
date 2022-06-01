@@ -4,13 +4,13 @@
 * Deployments - Oracle, Microsoft,ByteDance and Tencent Cloud
 
 ## Products
-|SoC name | Altra | Altra Max | Future|
+|SoC name | Altra | Altra Max | Ampere One|
 |-|-|-|-|
 |Code name|QuickSilver|Mystique |Siryn|
 |Num cores |80|128||
 |Process|7nm|7nm|5nm|
 |Core|[[Neoverse N1]] |[[Neoverse N1]]|Custom core|
-|Sampling|Q1 CY20|Q4 CY20| 2021?|
+|Sampling|Q1 CY20|Q4 CY20| 2022?|
 |Production|2020|2021|2022? |
 
 ### Altra portfolio
@@ -30,6 +30,7 @@
 * [Ampere Altra Max processors with 128 cores announced][4]
 * [Ampere starts shipping 80-core server CPU, Microsoft samples Arm chip][5]
 * [Ampere steams ahead with Arm server chips][6]
+* [Ampere Samples Next-Gen 5nm CPU With DDR5, PCIe 5.0 Support][7]
 
 [1]:https://www.datacenterknowledge.com/hardware/ampere-gears-launch-7nm-80-core-arm-chip-cloud-data-centers
 [2]:https://www.anandtech.com/show/15253/80core-n1-nextgen-ampere-quicksilver-the-antigraviton2
@@ -37,3 +38,4 @@
 [4]:https://hexus.net/tech/news/cpu/143683-ampere-altra-max-processors-128-cores-announced/
 [5]:https://www.datacenterdynamics.com/en/news/ampere-starts-shipping-80-core-server-cpu-microsoft-samples-arm-chip/
 [6]:https://www.nextplatform.com/2021/01/19/ampere-steams-ahead-with-arm-server-chips/
+[7]:https://www.tomshardware.com/uk/news/ampere-samples-next-gen-5nm-cpu-with-ddr5-pcie-50-support
