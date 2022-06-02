@@ -21,7 +21,7 @@
 * 900 GB/s coherent interface, 7X faster than PCIe Gen 5
 
 ## Deployment
-### Alps supercomputer 
+### CSCS Alps supercomputer 
 * At Swiss National Supercomputing Center  (CSCS)
 * In early 2023
 * Grace Arm server CPU + Hopper Nvidia GPU 
@@ -32,6 +32,7 @@
 * Grace Arm server CPU + Hopper Nvidia GPU 
 * HPE Cray system
 * In early 2023.
+* 10 exaflops of AI performance
 
 
 ## See also
