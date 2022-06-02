@@ -3,9 +3,9 @@
 * Target segment: HPC, AI in data-centers
 
 ### Specification
-* Next-generation Arm Neoverse Cores
+* Armv9 Neoverse Core
 * DDR5 with 500 GB/sec of bandwidth
-* native NVLink 4.0 ports
+* Native NVLink 4.0 ports
 
 ## Grace Hopper Superchip
 * Grace CPU (72 Armv9 CPU core) and Hopper GPU
