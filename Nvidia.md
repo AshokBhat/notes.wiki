@@ -20,7 +20,8 @@
 |Volta   | 2017 | For servers and datacenters|
 |Turing  | 2018 | General purpose|
 |Ampere  | 2020 | All |
-|Hopper  | ?    ||
+|Hopper  | 2022 | All|
+
 
 ### CPU Microarchitectures
 |CPU|Architecture|Launched| Process |
@@ -30,6 +31,9 @@
 
 ## Server CPUs
 * [[Grace]] CPU
+
+## Roadmap 
+<img src="https://6lli539m39y3hpkelqsm3c2fg-wpengine.netdna-ssl.com/wp-content/uploads/2022/05/Nvidia-roadmap-slide-May-2022-768x457.png">
 
 ## NVIDIA software
 * NGC - Nvidia GPU cloud - GPU-Optimized Software - DL, ML and HPC Workflows
