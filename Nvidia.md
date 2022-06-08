@@ -22,6 +22,10 @@
 |Ampere  | 2020 | All |
 |Hopper  | 2022 | All|
 
+#### Hopper
+* GA: Q3, 2022
+* Transformer Engines to accelerate ML - Expected to have 6x improvement in performance for transformers-based networks.
+* TSMC 4nm
 
 ### CPU Microarchitectures
 |CPU|Architecture|Launched| Process |
@@ -36,7 +40,7 @@
 <img src="https://6lli539m39y3hpkelqsm3c2fg-wpengine.netdna-ssl.com/wp-content/uploads/2022/05/Nvidia-roadmap-slide-May-2022-768x457.png">
 
 ## NVIDIA software
-* NGC - Nvidia GPU cloud - GPU-Optimized Software - DL, ML and HPC Workflows
+* NGC - Nvidia GPU cloud - GPU-Optimized Software - DL, ML, and HPC Workflows
 
 ## Other hardware companies
 * [[Intel]] | [[AMD]] | [[Arm]] | [[NVIDIA]]
