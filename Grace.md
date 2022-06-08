@@ -1,6 +1,7 @@
 ## About
 * [[NVIDIA]] Grace Arm server CPU 
 * Target segment: HPC, AI in data-centers
+* General availablity: H1, 2023
 
 ### Specification
 * Armv9 Neoverse Core
