@@ -18,7 +18,8 @@
 |RHEL 7|4.8.x|2.17 (Feb 13)|2.27|
 |CentOS 8|8.1.1|2.28 (Aug 18)|2.30|
 |CentOS 7|4.8.5|2.17 (Feb 13)|2.27|
-|Ubuntu 22.04|11?|Feb 22?|?|
+|Ubuntu 24.04|13?|Feb 24?|?|
+|Ubuntu 22.04|11.2.0|2.35 (Feb 22)|?|
 |Ubuntu 20.04|9.3.0|2.31 (Feb 20)|2.34|
 |Ubuntu 18.04|7.3.0|2.27 (Feb 18)|2.30|
 |Ubuntu 16.04|5.3.1|2.23 (Feb 16)|2.26|
@@ -30,11 +31,11 @@
 |Tool|[[GCC]]|[[GDB]]|[[glibc]]|[[binutils]]|
 |-|-|-|-|-|
 |Next release|-|-|-|-|
-|Version|GCC 12.1| GDB 12.x| glibc 2.35 | binutils 2.38|
-|Date|May 22  | TBC  | Feb 22 | ?  |
+|Version|GCC 13.1| GDB 13.x| glibc 2.36 | binutils 2.39|
+|Date|May 23  | TBC  | Aug 22 | ?  |
 |Last release|-|-|-|-|
-|Version|GCC 11.1| GDB 11.2 | glibc 2.34 | binutils 2.37|
-|Date   |May 21  | Sep 21  | Aug 21     | Jun 21    |
+|Version|GCC 12.1| GDB 12.1 | glibc 2.35 | binutils 2.38|
+|Date   |May 22  | May 22  | Feb 22     | ?   |
 
 ## See also
 * [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]] | [[libstdc++]]
