@@ -18,6 +18,7 @@
 ### Major Releases
 |Release |Release date|Notes|
 |-|-|-|
+| GCC 12.1 | 2022-05-06| |
 | GCC 11.1 | 2021-04-27| |
 | GCC 10.1 | 2020-05-07| |
 | GCC 9.1  | 2019-05-03| |
