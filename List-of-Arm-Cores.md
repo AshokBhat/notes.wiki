@@ -5,8 +5,8 @@
 | [[Arm]]     | [[Neoverse-E1]] | 2019     | [[ARMv8.2-A]] |
 | [[Arm]]     | [[Neoverse-N1]] | 2019     | [[ARMv8.2-A]] |[[AWS Graviton]], Ampere Altra|
 | [[Arm]]     | [[Neoverse-V1]] | 2020     | [[ARMv8.4-A]] | SVE 2x256, BF16, up-to 96 cores|
-| [[Arm]]     | [[Neoverse-N2]] | 2021     |  ?            | SVE2 2x128, BF16, up-to 128 cores|
-| [[Arm]]     | [[Neoverse-V2]] | 2022     |  ?            | ?|
+| [[Arm]]     | [[Neoverse-N2]] | 2021     |  [[ARMv9.0-A]] | SVE2 2x128, BF16, up-to 128 cores|
+| [[Arm]]     | [[Neoverse-V2]] | 2022     |  ARMv9.0-A ?| SVE2 4x128, BF16, up-to 128 cores|
 | [[Arm]]     | Poseidon        | 2022+?   |  ?            ||
 | [[Marvell]] | ThunderX        | 2014     | [[ARMv8.1-A]] ||
 | [[Marvell]] | ThunderX2       | 2018     | [[ARMv8.1-A]] ||
