@@ -2,10 +2,26 @@
 * 
 ## Key software
 ### [[zlib]]
+* Popular
+* Not actively maintained 
+* Forks - Forks by Intel,. CloudFlare  and zlib-ng.
+* ZLIB License.
+
 ### [[gzip]]
+* GPLv-3
+
 ### [[zstd]]
+* https://github.com/facebook/zstd
+* BSD License
+
 ### [[snappy]]
+* By Google
+* https://github.com/google/snappy
+* BSD-type license
+
 ### [[lz4]]
+* https://github.com/lz4/lz4
+* BSD 2-Clause license
 
 ## See also
 
