@@ -2,26 +2,26 @@
 * Compression and Decompression Software Libraries.
 
 ## Key software
-### [[zlib]]
+### zlib
 * Popular
 * Not actively maintained 
 * Forks - Forks by Intel,. CloudFlare  and zlib-ng.
 * ZLIB License.
 
-### [[gzip]]
+### gzip
 * GPLv-3
 
-### [[zstd]]
+### zstd
 * https://github.com/facebook/zstd
 * BSD License
 * Better compression than LZ4 but slower.
 
-### [[snappy]]
+### Snappy
 * By Google
 * https://github.com/google/snappy
 * BSD-type license
 
-### [[lz4]]
+### LZ4
 * https://github.com/lz4/lz4
 * BSD 2-Clause license
 
