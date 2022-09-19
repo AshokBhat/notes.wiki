@@ -14,6 +14,8 @@
 |Cores|8-32|8-64| 64|96?|
 |SMT|2|2|2|2||
 
+## Roadmap
+![](https://cdn.wccftech.com/wp-content/uploads/2022/06/2022-06-10_2-36-14-1030x579.png)
 
 ## See Also
 * x86 CPU : [[Intel]] | [[AMD]]
