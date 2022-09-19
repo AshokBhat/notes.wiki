@@ -13,6 +13,7 @@
 ### [[zstd]]
 * https://github.com/facebook/zstd
 * BSD License
+* Better compression than LZ4 but slower.
 
 ### [[snappy]]
 * By Google
