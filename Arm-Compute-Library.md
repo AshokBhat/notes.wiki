@@ -6,7 +6,7 @@
 ### ML related functions 
 * H/S[[GEMM]] (Half and Single precision General Matrix Multiply)
 
-CNN building blocks 
+#### CNN building blocks 
 * Activation Function
 * Convolution
 * Fully connected
