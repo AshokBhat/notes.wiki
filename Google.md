@@ -4,7 +4,7 @@
 
 ## Key open source projects
 * [[TensorFlow]]
-* [[TCMalloc]]
+* [[tcmalloc]]
 * [[Snappy]]
 * [[Abseil]]
 
