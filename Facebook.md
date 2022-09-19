@@ -1,6 +1,6 @@
 ## About
-* US based Social Media company
+* US based social-media company
+* Renamed as Meta
 
 ## See Also
-* [[PyTorch]]
 * [[Google]]
