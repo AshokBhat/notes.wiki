@@ -4,9 +4,9 @@
 
 ## Key open source projects
 * [[TensorFlow]]
-* TCMalloc
-* Snappy
-* Abseil
+* [[TCMalloc]]
+* [[Snappy]]
+* [[Abseil]]
 
 ## See also 
 * [[Facebook]]
