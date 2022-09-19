@@ -11,15 +11,6 @@
 * [[Facebook]] operated both PyTorch and [[Caffe]]2, but models defined by the two frameworks were mutually incompatible. 
 * Caffe2 was merged into PyTorch at the end of March 2018.
 
-## Versions
-|Version |Date|
-|-|-|
-| V1.5.0 | 04/20|
-| v1.4.0 | 01/20|
-| v1.3.0 | 10/19|
-| v1.2.0 | 08/19|
-| v1.1.0 | 05/19|
-
 ### Release cycle
 * 90 day release cycle (major releases)
 
@@ -31,5 +22,4 @@ Source: https://www.cnbc.com/2018/11/15/microsoft-allies-with-facebook-on-pytorc
 Source: https://syncedreview.com/2019/12/10/japanese-unicorn-preferred-networks-migrates-its-dl-platform-to-pytorch/
 
 ## See also
-* Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
-* [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
+* Frameworks: [[TensorFlow]] | [[PyTorch]] | [[ONNX]]
