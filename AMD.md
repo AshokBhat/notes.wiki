@@ -4,14 +4,15 @@
 |Characterstics|Naples|Rome|Milan|Genoa|Turin|
 |-|-|-|-|-|-|
 |uArch|Zen|Zen2|Zen3|Zen4|?|
-|Process|14nm|7nm|7nm+|5nm?|
-|PCIe |3.0|4.0|4.0|5.0?|
+|Process|14nm|7nm|7nm+|5nm|
+|PCIe |3.0|4.0|4.0|5.0|
 |PCIe Lanes|128|128|128|128|?|
-|Memory channels|8|8|8|12|12?|
+|Memory channels|8|8|8|12||
+|Memory type||||DDR5||
 |Memory frequency|2666|3200|3200|||
 |Peak CPU freq (Ghz)|3.8|3.9|4.1|||
-|Release date|2017|2019|2021|2022?|
-|Cores|8-32|8-64| 64|96?|
+|Release date|2017|2019|2021|2022|
+|Cores|8-32|8-64| 64|96|
 |SMT|2|2|2|2||
 
 ## Roadmap
