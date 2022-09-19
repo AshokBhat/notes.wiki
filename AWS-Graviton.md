@@ -51,5 +51,5 @@
 
 ## Other CPU vendors
 * x86 CPU : [[Intel]] | [[AMD]]
-* [[Arm]] CPU: [[AWS]] | [[Marvell]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere|Ampere Computing]]
+* [[Arm]] CPU: [[AWS]] | [[Marvell]] | [[Fujitsu]] | [[NVIDIA]] | [[Ampere|Ampere Computing]]
 
