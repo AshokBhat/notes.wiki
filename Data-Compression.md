@@ -1,5 +1,6 @@
 ## About
-* 
+* Compression and Decompression Software Libraries.
+
 ## Key software
 ### [[zlib]]
 * Popular
