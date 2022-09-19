@@ -20,7 +20,7 @@
 
 ## See Also
 * x86 CPU : [[Intel]] | [[AMD]]
-* [[Arm]] CPU: [[AWS]] | [[Marvell]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere|Ampere Computing]] | [[Nuvia]]
+* [[Arm]] CPU: [[AWS]] | [[Marvell]] | [[Fujitsu]] | [[NVIDIA]] | [[Ampere|Ampere Computing]]
 
 ## Resources
 * [System Validation at ARM: Enabling our Partners to Build Better Systems](https://community.arm.com/developer/ip-products/processors/b/processors-ip-blog/posts/system-validation-at-arm-enabling-our-partners-to-build-better-systems)
