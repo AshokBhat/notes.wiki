@@ -20,7 +20,7 @@
 
 ## See also
 * x86 CPU : [[Intel]] | [[AMD]]
-* [[Arm]] CPU: [[AWS]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere|Ampere Computing]] 
+* [[Arm]] CPU: [[AWS]] | [[Marvell]] | [[Fujitsu]] | [[NVIDIA]] | [[Ampere|Ampere Computing]]
 * [[List of Arm cores]]
 
 ## References
