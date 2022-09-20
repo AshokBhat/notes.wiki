@@ -3,11 +3,12 @@
 
 ## Key terms
 * JVM    : Java virtual machine
-* JDK    : Java developement kit
+* JDK    : Java development kit
 * JRE    : Java runtime environment
-![](https://static.javatpoint.com/images/jdk2.png)
 * Hotspot: JIT compiler in OpenJDK
 * OpenJDK: Open source implementation of Java Standard
+
+![](https://static.javatpoint.com/images/jdk2.png)
 
 ## Key tools
 * JDK: Oracle JDK (commercial), OpenJDK
