@@ -5,18 +5,16 @@
 ## Features
 * TBD
 
-
 ## GCC flags
 |Feature|Feature tag |GCC flag|LLVM flag|
 |-|-|-|-|
-|[[Armv8.4-A]]| |AARCH64_FL_FOR_ARCH8_4||
-|SVE|FEAT_SVE| AARCH64_FL_SVE| |
+|[[Armv9.0-A]]| |AARCH64_FL_FOR_ARCH9||
+|SVE2 Bit Perm|FEAT_SVE_BitPerm| AARCH64_FL_SVE2_BITPERM | |
 |Random number generator|FEAT_RNG| AARCH64_FL_RNG ||
-|FP16|FEAT_FP16| AARCH64_FL_F16| |
 |BF16 |FEAT_BF16| AARCH64_FL_BF16||
 |Int8 Matrix Multiplication|FEAT_I8MM|AARCH64_FL_I8MM ||
-|Statistical Profiling Extension (SPE)|FEAT_SPE|AARCH64_FL_PROFILE|-|
-|Speculative Store Bypass Safe Instruction|FEAT_SSBS|AARCH64_FL_SSBS|-|
+|Memory Tagging Extension|FEAT_I8MM|AARCH64_FL_MEMTAG ||
+|Statistical Profiling Extension|FEAT_SPE|AARCH64_FL_PROFILE||
 
 Sources: 
 1. GCC V2 patch - https://gcc.gnu.org/pipermail/gcc-patches/2022-March/591849.html
