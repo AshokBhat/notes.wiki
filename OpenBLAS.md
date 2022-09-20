@@ -4,7 +4,7 @@
 
 ## Usage
 * Scientific Libraries: [[NumPy]] to accelerate BLAS.
-* ML Frameworks - PyTorch.
+* ML Frameworks - [[PyTorch]]
 
 ## See also
 * [[Eigen]] | [[BLIS]] | [[MKL]] | [[OpenBLAS]] | [[cuBLAS]]
