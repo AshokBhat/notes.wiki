@@ -5,6 +5,7 @@
 ## Usage
 * Scientific Libraries: [[NumPy]] to accelerate BLAS.
 * ML Frameworks - [[PyTorch]]
+* HPC : Part of NVIDIA HPC SDK
 
 ## See also
 * [[Eigen]] | [[BLIS]] | [[MKL]] | [[OpenBLAS]] | [[cuBLAS]]
