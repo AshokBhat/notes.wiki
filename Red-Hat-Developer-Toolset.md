@@ -17,6 +17,8 @@
 ### Versions
 |Version|Date| GCC version |
 |-|-|-|
+|DTS 11.0| | gcc 11.2.1|
+|DTS 10.1| | gcc 10.2.1|
 |DTS 9.1| May 2020| gcc 9.3.1|
 |DTS 9.0| Dec 2019| gcc 9.1.1|
 |DTS 8.0| Nov 2018| gcc 8.2.1|
