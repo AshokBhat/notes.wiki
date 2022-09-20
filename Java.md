@@ -26,7 +26,7 @@
 |Java SE 8 LTS |Mar 14|Jan 19 for Oracle (commercial) <br> Dec 20 for Oracle (personal use) <br> Jun 23 for Amazon Corretto 
 |Java SE 11 LTS|Sep 18|Aug 24 for Amazon Corretto |
 |Java SE 17 LTS|Sep 21|TBA|
-
+|Java SE 21 LTS|Sep 23|TBA|
 
 ## See also
 * [[Python]] | [[R]] | [[Rust]] | [[Java]] | [[Javascript]] | [[C]] | [[C++]] | [[Julia]] | [[Go]]
