@@ -1,7 +1,6 @@
 ## About
-* Free community-supported Linux distribution
+* Previously free community-supported Linux distribution
 * Compatible with [[Red Hat Enterprise Linux (RHEL) | RHEL]]
-* Part of [[Red Hat]], but independent under a CentOS governing board
 * In December 2020, Red Hat unilaterally terminated CentOS development.
 * In response, CentOS founder Gregory Kurtzer created the [[Rocky Linux]]
 
