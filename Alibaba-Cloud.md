@@ -6,6 +6,7 @@
 
 ## EC2 instances
 * Arm: ECS g8m (See [[Yitian]])
+* Intel: ECS g7 (Intel Xeon Ice Lake processors)
 
 ## See also
 
