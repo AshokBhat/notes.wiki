@@ -5,7 +5,7 @@
 * Used in more than 200 countries and regions. 
 
 ## EC2 instances
-* ECS g8m (ARM) Instance
+* Arm: ECS g8m (See [[Yitian]])
 
 ## See also
-* [[Yitian]]
+
