@@ -23,8 +23,6 @@
 * Experience with video codecs (H.264, HEVC, VP9, AV1, VVC) and audio codecs (AAC, OPUS, MP3)
 * Experience with video containers and transmission protocols (FLV, RTMP, MPEG TS, MP4, HLS, WebRTC, DASH , CMAF )
 * Experience with objective and subjective video quality assessment (PSNR, SSIM, VMAF, MOS , etc )
-* Experience with Twitch, either as a viewer or creator
-* Passion for gaming and live video streaming
 
 ## See also
 * [[YouTube]] | [[NetFlix]]
