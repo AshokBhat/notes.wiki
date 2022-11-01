@@ -10,4 +10,4 @@
 * MongoDB Atlas - On-demand fully managed service
 
 ## See also
-* 
+* [[NoSQL]]
