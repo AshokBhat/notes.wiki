@@ -1,5 +1,10 @@
 ## About
 * Open Source RDBMS 
+* Database system used on the web, runs on a server.
+* Fast, reliable, and easy to use
+* Uses standard SQL
+* Free to download and use
+* Developed, distributed, and supported by Oracle Corporation
 
 ## Editions
 * MySQL Community Server - Open Source
