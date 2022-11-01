@@ -11,7 +11,7 @@
 |x.3 release    |2019-02-22|2020-03-12|2021-04-08|2022-04-21|-|-|
 |x.4 release    |2020-03-04|2021-06-01|2022-06-28|-|-|-|
 |x.5 release    |2021-05-14|2022-05-27|-|-|-|-|
-|Retired        |-|-|-|-|-|-|
+|Retired        |Yes|Yes|-|-|-|-|
 
 
 ## Release
@@ -54,7 +54,7 @@
 | GCC 6.3 | 2016-12-21| |
 | GCC 5.3 | 2015-12-04| |
 |-|-|-|
-| GCC 12.2| tbc| |
+| GCC 12.2 | 2022-08-19| |
 | GCC 11.2 | 2021-07-28| |
 | GCC 10.2 | 2020-06-23| |
 | GCC 9.2  | 2019-08-12| |
@@ -73,10 +73,3 @@
 ## See also
 * [[GNU Toolchain]] : [[gcc]] | [[glibc]] | [[binutils]] | [[gdb]] | [[libstdc++]]
 * [[LLVM Toolchain|llvm]]: [[clang]] | [[llvm libc]] | [[lldb]] | [[lld]] | [[libc++]]
-[GCC 10.4](https://gcc.gnu.org/gcc-10/)	June 28, 2022
-[GCC 9.5](https://gcc.gnu.org/gcc-9/)	May 27, 2022
-[GCC 12.1](https://gcc.gnu.org/gcc-12/)	May 6, 2022
-[GCC 11.3](https://gcc.gnu.org/gcc-11/)	April 21, 2022
-[GCC 11.2](https://gcc.gnu.org/gcc-11/)	July 28, 2021
-[GCC 9.4](https://gcc.gnu.org/gcc-9/)	June 1, 2021
-[GCC 8.5](https://gcc.gnu.org/gcc-8/)	May 14, 2021
