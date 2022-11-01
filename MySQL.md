@@ -1,6 +1,6 @@
 ## About
-* Open Source RDBMS 
-* Database system used on the web, runs on a server.
+* De-facto standard database system for web sites with HUGE volumes of both data and end-users 
+* Runs on a server.
 * Fast, reliable, and easy to use
 * Uses standard SQL
 * Free to download and use
