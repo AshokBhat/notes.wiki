@@ -1,5 +1,6 @@
 ## About
 * De-facto standard database system for web sites with HUGE volumes of both data and end-users 
+* Part of [[LAMP]] stack.
 * Runs on a server.
 * Fast, reliable, and easy to use
 * Uses standard SQL
