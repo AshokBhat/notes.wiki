@@ -1,4 +1,6 @@
 ## About
+* Open Source RDBMS 
+
 ## Editions
 * MySQL Community Server - Open Source
 * MySQL Enterprise - Proprietary 
@@ -11,4 +13,4 @@
 * Forked due to concerns over its acquisition by Oracle
 
 ## See also
-* MariaDB
+* [[MariaDB]]
