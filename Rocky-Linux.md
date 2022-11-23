@@ -3,7 +3,7 @@
 * Binary-compatible release with [[RHEL]]
 
 ## History
-* In December 2020, Red Hat unilaterally terminated CentOS development.
+* In December 2020, [[Red Hat]] unilaterally terminated CentOS development.
 * In response, [[CentOS]] founder Gregory Kurtzer created the Rocky Linux
 
 ## Releases
