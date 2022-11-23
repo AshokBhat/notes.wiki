@@ -23,10 +23,11 @@ Sources:
 
 ## Hardware
 * Marvell Octeon
+* Alibaba Yitian 710
 
 Sources: 
 1. https://www.arm.com/company/news/2021/04/transforming-compute-for-next-generation-infrastructure
-
+1. https://developer.aliyun.com/article/1082384
 
 ## See also  
 * [[List of Arm Cores]]
