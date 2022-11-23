@@ -17,14 +17,5 @@
 |9.0|x86-64, ARM64, ppc64le, s390x | 9.0 | 2022-07-14 
 |9.1|x86-64, ARM64, ppc64le, s390x | 9.1 | TBD
 
-
-
 ## See also
 * [[RHEL]] | [[CentOS]]
-
-
-
-
-
-
-2022-11-14[[27]](https://en.wikipedia.org/wiki/Rocky_Linux#cite_note-Rocky_Linux_8.7_Release_Announcement-27)	2022-11-09[[24]](https://en.wikipedia.org/wiki/Rocky_Linux#cite_note-Red_Hat_Enterprise_Linux_Release_Dates-24)
