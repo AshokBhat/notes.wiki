@@ -11,9 +11,9 @@
 |Version|Date|[[OpenBLAS]] | Notes|
 |-|-|-|-|
 |1.25.0|Jun 2023?||
-|1.24.0|Dec 2022|0.3.21 based|
-|1.23.0|Jun 2022|0.3.20 based|
-|1.22.0|Dec 2021|0.3.18 based|
+|1.24.0|Dec 2022|0.3.21 (Aug 22)|
+|1.23.0|Jun 2022|0.3.20 (Feb 22)|
+|1.22.0|Dec 2021|0.3.18 (Oct 21)|
 |1.21.0|Jun 2021|0.3.13 dev based|
 |1.20.0|Jan 2021|0.3.13 dev based|
 |1.19.0|Jun 2020|| AArch64 support|
