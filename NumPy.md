@@ -23,7 +23,7 @@
 ### AArch64 support
 * First in numpy 1.19
 
-### OpenBLAS depedendency
+### OpenBLAS dependency
 * Described in https://github.com/numpy/numpy/blob/main/tools/openblas_support.py
 
 ## See also
