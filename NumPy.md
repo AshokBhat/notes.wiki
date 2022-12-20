@@ -8,17 +8,17 @@
 - Rely on [[BLAS]] and [[LAPACK]] for efficient linear algebra computations
 
 ## Versions
-|Version|Date|Notes|
-|-|-|-|
+|Version|Date|OpenBLAS | Notes|
+|-|-|-|-|
 |1.25.0|Jun 2023?||
-|1.24.0|Dec 2022||
-|1.23.0|Jun 2022||
-|1.22.0|Dec 2021||
-|1.21.0|Jun 2021||
-|1.20.0|Jan 2021||
-|1.19.0|Jun 2020| AArch64 support|
-|1.18.0|Dec 2019| |
-|1.17.0|Jul 2019| |
+|1.24.0|Dec 2022|0.3.21 based|
+|1.23.0|Jun 2022|0.3.20 based|
+|1.22.0|Dec 2021|0.3.18 based|
+|1.21.0|Jun 2021|0.3.13 dev based|
+|1.20.0|Jan 2021|0.3.13 dev based|
+|1.19.0|Jun 2020|| AArch64 support|
+|1.18.0|Dec 2019||
+|1.17.0|Jul 2019||
 
 ### AArch64 support
 * First in numpy 1.19
