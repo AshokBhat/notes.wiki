@@ -8,7 +8,7 @@
 - Rely on [[BLAS]] and [[LAPACK]] for efficient linear algebra computations
 
 ## Versions
-|Version|Date|OpenBLAS | Notes|
+|Version|Date|[[OpenBLAS]] | Notes|
 |-|-|-|-|
 |1.25.0|Jun 2023?||
 |1.24.0|Dec 2022|0.3.21 based|
