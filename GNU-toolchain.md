@@ -13,6 +13,7 @@
 ## Linux distribution versions
 |Distro|GCC|glibc|binutils|
 |-|-|-|-|
+|RHEL Next|14?|?|?|
 |RHEL 9|11.2.x|2.34 (?)|2.35.2|
 |RHEL 8|8.2|2.28 (Aug 18)|2.30|
 |RHEL 7|4.8.x|2.17 (Feb 13)|2.27|
