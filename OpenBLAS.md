@@ -10,6 +10,8 @@
 ## Releases
 |Version | Release| Description|
 |-|-|-|
+|v0.3.23 | Apr 2023 |
+|v0.3.22 | Mar 2023|
 |v0.3.21 | Aug 2022|
 |v0.3.20 | Feb 2022|
 |v0.3.19 | Dec 2021|
