@@ -1,9 +1,11 @@
 ## About
-* Benchmarking tool
+* Multi-threaded open source benchmarking tool for Linux systems
 
 ## Details
-* An open-source, multi-threaded benchmarking tool designed for Linux systems
+* GNU General Public License v2.0.
 * C binary and uses LuaJIT scripts to execute benchmarks.
+
+## What can be benchmarked?
 * To benchmark a variety of system components, including CPU, memory, I/O, and database performance.
 
 ## Highlights
