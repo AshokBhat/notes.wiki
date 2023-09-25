@@ -1,6 +1,6 @@
 ## Intel
 
-### Microarchitectures
+### Microarchitectures (Performance series)
 |Code Name| Process | Launched | Max Xeon Cores |  Products |
 |-|-|-|-|-|
 |Haswell  | 22nm | 2014/2015 | 18 | Xeon E7 v3, Xeon E5 v3, Xeon E3 v3|
@@ -12,7 +12,12 @@
 |Sapphire Rapids |10nm++ | 2023 |60|Xeon series <br> 1-8 sockets <br> + VNNI, + [[bfloat16]], + AMX|
 |Emerald Rapids| Intel 7| 2023? |64|Xeon series |  
 |Granite Rapids | Intel 3 | 2024? |86|Xeon series |
-|Seirra Forrest | ? | 2024? |288|Xeon series |
+
+### Microarchitectures (Efficiency series)
+|Code Name| Process | Launched | Max Xeon Cores |  Products |
+|-|-|-|-|-|
+|Sierra Forrest | ? | 2024? |288|Xeon series |
+|Clearwater Forrest | ? | 2025? ||Xeon series |
 
 
 ## Microarchitecture roadmap
