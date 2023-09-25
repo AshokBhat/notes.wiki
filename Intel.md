@@ -10,14 +10,14 @@
 |Cooper Lake SP| 14nm++ | H1, 2020 | 28|Xeon series <br> 4-8 sockets <br> + VNNI, + [[bfloat16]] |
 |Ice Lake SP | 10nm+| 2021 | 40 |Xeon series <br> 1-2 sockets <br> + VNNI|
 |Sapphire Rapids |10nm++ | 2023 |60|Xeon series <br> 1-8 sockets <br> + VNNI, + [[bfloat16]], + AMX|
-|Emerald Rapids| Intel 7| 2023? |64|Xeon series |  
+|Emerald Rapids| Intel 7| Dec 2023 |64|Xeon series |  
 |Granite Rapids | Intel 3 | 2024? |86|Xeon series |
 
 ### Microarchitectures (Efficiency series)
 |Code Name| Process | Launched | Max Xeon Cores |  Products |
 |-|-|-|-|-|
-|Sierra Forrest | ? | 2024? |288|Xeon series |
-|Clearwater Forrest | ? | 2025? ||Xeon series |
+|Sierra Forrest | Intel 3 | H1, 2024 |288|Xeon series |
+|Clearwater Forrest | Intel 18A | 2025? ||Xeon series |
 
 
 ## Microarchitecture roadmap
