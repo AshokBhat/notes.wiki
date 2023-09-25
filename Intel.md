@@ -20,16 +20,16 @@
 |Clearwater Forrest | Intel 18A | 2025? ||Xeon series |
 
 
-## Microarchitecture roadmap
-![intel-xeon-roadmap](https://images.anandtech.com/doci/14314/intel-xeon-roadmap_575px.png)
-## Process roadmap
-![Process Roadmap](https://images.anandtech.com/doci/14314/intel-process-roadmap_575px.png)
-## Cloud offerings
-![intel-cloud-roadmap](https://images.anandtech.com/doci/14314/intel-cloud-roadmap_575px.png)
+## Microarchitecture variants
+![](https://images.anandtech.com/doci/20034/HotChips%202023%20Press%20Briefing%20Final__05_575px.png)
+![](https://images.anandtech.com/doci/20034/HotChips%202023%20Press%20Briefing%20Final__08_575px.png)
+![](https://images.anandtech.com/doci/20034/HotChips%202023%20Press%20Briefing%20Final__07_575px.png)
+![](https://images.anandtech.com/doci/20034/HotChips%202023%20Press%20Briefing%20Final__12_575px.png)
 
 ## Intel Developer Cloud
+* cloud.intel.com
 * Hosted by Intel
-* Access to latest Intel CPU, GPU and AI accelerator
+* Access to the latest Intel CPU, GPU, and AI accelerator
 
 ## Other hardware companies
 * [[AMD]] | [[Arm]]
