@@ -5,8 +5,8 @@
 |-|-|-|-|-|-|
 |-|Haswell  | 22nm | 2014/2015 | 18 | Xeon E7 v3, Xeon E5 v3, Xeon E3 v3|
 |-|Broadwell  | 14nm | 2016| 24|  Xeon E3 v4, Xeon E5 v4 |
-|-|Skylake-SP | 14nm+|2017 | 28|  Xeon Bronze, Xeon Silver <br> Xeon Gold, and Xeon Platinum|
-|-|Cascade Lake-SP | 14nm+  |  2019| 28| Xeon series <br> + VNNI|
+|1st |Skylake-SP | 14nm+|2017 | 28|  Xeon Bronze, Xeon Silver <br> Xeon Gold, and Xeon Platinum|
+|2nd |Cascade Lake-SP | 14nm+  |  2019| 28| Xeon series <br> + VNNI|
 |-|Cooper Lake SP| 14nm++ | H1, 2020 | 28|Xeon series <br> 4-8 sockets <br> + VNNI, + [[bfloat16]] |
 |3rd |Ice Lake SP | 10nm+| 2021 | 40 |Xeon series <br> 1-2 sockets <br> + VNNI|
 |4th |Sapphire Rapids |10nm++ | 2023 |60|Xeon series <br> 1-8 sockets <br> + VNNI, + [[bfloat16]], + AMX|
