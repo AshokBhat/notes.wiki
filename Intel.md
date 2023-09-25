@@ -27,5 +27,9 @@
 ## Cloud offerings
 ![intel-cloud-roadmap](https://images.anandtech.com/doci/14314/intel-cloud-roadmap_575px.png)
 
+## Intel Developer Cloud
+* Hosted by Intel
+* Access to latest Intel CPU, GPU and AI accelerator
+
 ## Other hardware companies
 * [[AMD]] | [[Arm]]
