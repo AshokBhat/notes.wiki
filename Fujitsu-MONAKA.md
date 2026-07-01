@@ -4,6 +4,8 @@
 * Based on Arm ISA
 
 ## Details
-![alt](https://www.techpowerup.com/img/CJ9p2RTOMImXjkbK.jpg)
+![Fujitsu Monaka](https://www.techpowerup.com/img/CJ9p2RTOMImXjkbK.jpg)
+![Fujitsu Monaka Target](https://www.techpowerup.com/img/lpcCGuw5n9QfRqcs.jpg)
+
 ## See also 
 * [[Fujitsu A64FX]]
