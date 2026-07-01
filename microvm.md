@@ -1,7 +1,7 @@
 ## About
-* Lightweight virtual machine
+* Lightweight [[virtual machine]]
 * Provides hardware-level isolation 
-* Container-like startup speed
+* [[Container]]-like startup speed
 
 ## See also
-
+* [[Container]] | [[Firecracker]]
