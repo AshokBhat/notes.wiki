@@ -1,5 +1,7 @@
 ## About
-* Computing benchmark
+* Suite of simple, portable benchmarks
+* Compares different  systems performance
+* Free software, covered by the GNU General Public License. 
 
 ## Details
 ### Bandwidth Benchmarks
