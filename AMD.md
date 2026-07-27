@@ -7,7 +7,7 @@ uArch | Zen 4 | Zen 5 / Zen 5c | Zen 6 / Zen 6c
 Process | TSMC 5nm (IOD 6nm) | TSMC 4nm (Zen 5), 3nm (Zen 5c) | TSMC 2nm (N2)
 Socket | SP5 | SP5 | SP7?
 PCIe | Gen5 | Gen5 | Gen6?
-PCIe Lanes | 128 | 128 | 128?
+PCIe Lanes | 128 | 128 | 128
 Memory Channels | 12 | 12 | 16
 Memory Type | DDR5 | DDR5 | DDR5 RDIMM + MRDIMM
 Max Memory Speed (MT/s) | DDR5-4800 | DDR5-6400 | DDR5-8000/12800
