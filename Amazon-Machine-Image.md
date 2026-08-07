@@ -16,11 +16,11 @@ AMIs are commonly backed by [[Amazon EBS]] snapshots.
 
 AMIs are available for operating systems including:
 
-- [[Amazon Linux 2023]]
-- [[Red Hat Enterprise Linux]]
+- Amazon Linux 2023]]
+- [[RHEL]]
 - [[Ubuntu]]
-- [[SUSE Linux Enterprise Server]]
-- [[Windows Server]]
+- [[SLES]]
+- Windows Server
 - Other supported Linux distributions
 
 ## Types
@@ -28,11 +28,11 @@ AMIs are available for operating systems including:
 - **Public** — available to AWS users
 - **Private** — available only to the owning account
 - **Shared** — shared with specific AWS accounts or organizations
-- **AWS Marketplace** — commercial or third-party images available through [[AWS Marketplace]]
+- **AWS Marketplace** — commercial or third-party images available through AWS Marketplace
 
 ## See also
 
 - [[Amazon EC2]] | [[Amazon EBS]]
-- [[Amazon Linux 2023]] | [[AWS Marketplace]]
+- [[Amazon Linux]] 
 - [[AWS Graviton]] | [[AWS]]
 
