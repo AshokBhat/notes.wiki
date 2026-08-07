@@ -40,7 +40,7 @@
 
 ## Cloud
 * Vendors: [[AWS]] | [[Microsoft Azure]] | [[Google Cloud]]
-* Linux distributions: [[RHEL]] | [[SLES]] | [[CentOS]] | [[Fedora]] | [[OpenSUSE]] | [[Ubuntu]] | [[Amazon Linux 2]]
+* Linux distributions: [[RHEL]] | [[SLES]] | [[CentOS]] | [[Fedora]] | [[OpenSUSE]] | [[Ubuntu]] | [[Amazon Linux]]
 * [[Container]]s: [[Docker]] | [[Kubernetes]] | [[KVM]]
 
 ### AWS
