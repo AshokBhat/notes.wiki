@@ -1,8 +1,8 @@
 ### About 
 - **Arm Confidential Compute Architecture (CCA)** provides hardware-backed confidential computing on [[Armv9-A]]
-- Protects workload code and data from privileged software such as the host [[OS]] and [[Hypervisor]]
+- Protects workload code and data from privileged software such as the host OS and [[Hypervisor]]
 - Introduces isolated execution environments called **Realms**
-- Built on [[RME]] and supports [[Attestation]]
+- Built on [[RME]] and supports Attestation
 
 ## Components
 - **Realm** — isolated environment for confidential workloads
@@ -33,7 +33,7 @@
                                              |  Guest / App    |
                                              +-----------------+
 
-                    [[RME]] provides hardware isolation
+                    RME provides hardware isolation
 
 ```
 ## See also
