@@ -15,25 +15,6 @@ Release | 2022 | Oct 2024 | 2026
 Core Count | 16–96 (128 Bergamo) | 8–128 (Zen 5), 8–192 (Zen 5c) | Up to 96 (Zen 6), up to 256 (Zen 6c)
 SMT | 2 | 2 | 2
 
-
-### EPYC Cloud Native roadmap
-|Characterstics|Bergamo|
-|-|-|
-|uArch|Zen4C
-|Process|4nm
-|PCIe |Gen5
-|PCIe Lanes|160?
-|Memory channels|12
-|Memory type|DDR5
-|Memory frequency|?
-|Peak CPU freq (Ghz)|?
-|Release date|2023?
-|Cores|128
-|SMT|2?
-
-## Roadmap
-![](https://cdn.wccftech.com/wp-content/uploads/2022/06/2022-06-10_2-36-14-1030x579.png)
-
 ## See Also
 * x86 CPU : [[Intel]] | [[AMD]]
 * [[Arm]] CPU: [[AWS]] | [[Marvell]] | [[Fujitsu]] | [[NVIDIA]] | [[Ampere|Ampere Computing]]
