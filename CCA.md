@@ -12,6 +12,7 @@
 - **RSI** — Realm Service Interface; interface from a Realm to RMM
 
 ## Architecture
+```
 
                          +----------------+
                          |   Root World   |
@@ -34,5 +35,6 @@
 
                     [[RME]] provides hardware isolation
 
+```
 ## See also
 
