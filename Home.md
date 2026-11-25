@@ -5,11 +5,6 @@
 * [[GPU]] : [[AMD]] | [[NVIDIA]]
 * Connectors: [[PCIe]] | [[NVLink]] | [[Infiniband]] | [[Ethernet]]
 
-### Arm Architecture
-* A profile : [[ARMv8.0-A]] | [[ARMv8.1-A]] | [[ARMv8.2-A]] | [[ARMv8.3-A]] | [[ARMv8.4-A]] | [[ARMv8.5-A]] | [[ARMv8.6-A]] | [[ARMv8.7-A]]
-* R profile : [[ARMv7-R]] | [[ARMv8-R]]
-* M profile : [[ARMv6-M]] | [[ARMv7-M]] | [[ARMv7E-M]] | [[ARMv8-M]] |  [[ARMv8.1-M]]
-
 ## Languages and tools
 * Languages : [[Python]] | [[R]] | [[Rust]] | [[Java]] | [[Javascript]] | [[C]] | [[C++]] | [[Julia]] | [[Go]]
 * Compiler : [[GNU Toolchain]] | [[LLVM]] 
