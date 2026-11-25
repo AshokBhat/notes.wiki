@@ -2,7 +2,7 @@
 * Arm architecture feature introduced in 2022
 * To change memory access permissions from userspace (EL0) without system calls or TLB invalidations
 
-## Linux Kernel
+## Linux Kernel Usage
 * Implements the [[Memory Protection Keys|MPK]] Linux syscall.
 
 ## Stage 1 vs Stage 2 POE
