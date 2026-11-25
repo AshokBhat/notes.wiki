@@ -1,5 +1,5 @@
-## Arm Permission Overlay Extension
-* Introduced in 2022
+## Permission Overlay Extension (POE)
+* Arm architecture feature introduced in 2022
 * Intra-process memory protection
 * Lets software change memory access permissions from userspace (EL0) without system calls or TLB invalidations
 * To constrain permissions on memory regions. 
