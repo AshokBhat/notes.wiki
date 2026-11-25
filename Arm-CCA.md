@@ -6,10 +6,10 @@
 
 ## Components
 - **Realm** — isolated environment for confidential workloads
-- **RME** — Realm Management Extension; hardware architecture enabling CCA isolation
-- **RMM** — Realm Management Monitor; firmware that manages and isolates Realms
-- **RMI** — Realm Management Interface; interface from the host/hypervisor to RMM
-- **RSI** — Realm Service Interface; interface from a Realm to RMM
+- **RME** — **R**ealm **M**anagement **E**xtension; hardware architecture enabling CCA isolation
+- **RMM** — **R**ealm **M**anagement **M**onitor; firmware that manages and isolates Realms
+- **RMI** — **R**ealm **M**anagement **I**nterface; interface from the host/hypervisor to RMM
+- **RSI** — **R**ealm **S**ervice **I**nterface; interface from a Realm to RMM
 
 ## Architecture
 ```
